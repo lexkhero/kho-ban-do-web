@@ -1,0 +1,44 @@
+{
+  "name": "XaNghiaHung",
+  "scope": {
+    "type": "commune",
+    "signature": "commune:2288"
+  },
+  "level": null,
+  "version": 1,
+  "hash": "c9f2b59ee6308da209deb5ca7e31949890394cffb9710c7226cd705fad0ab3f6",
+  "createdAt": "2026-09-22T04:39:58.893Z",
+  "updatedAt": "2026-10-15T02:46:28.456Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 1,
+  "points": null,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/XaNghiaHung.js",
+      "size": 118098,
+      "url": "js/data-map/XaNghiaHung.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_XaNghiaHung.js",
+      "size": 66420,
+      "url": "js/data-map/ConvertToaDo_XaNghiaHung.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/XaNghiaHung.js",
+      "size": 51657,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/XaNghiaHung.js"
+    }
+  },
+  "download": "download/XaNghiaHung.zip",
+  "stale": false,
+  "units": [
+    {
+      "id": 2288,
+      "name": "Xã Nghĩa Hưng",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    }
+  ]
+}

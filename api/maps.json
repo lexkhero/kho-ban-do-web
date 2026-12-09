@@ -1,0 +1,221 @@
+{
+  "generatedAt": "2026-12-09T03:17:16.601Z",
+  "layout": {
+    "geojson": "js/data-map/{n}.js",
+    "convert": "js/data-map/ConvertToaDo_{n}.js",
+    "mapael": "lib/jQuery-Mapael-2.2.0/js/maps/{n}.js"
+  },
+  "count": 6,
+  "maps": [
+    {
+      "name": "VietNam",
+      "scope": {
+        "type": "country",
+        "signature": "country"
+      },
+      "level": 7,
+      "version": 1,
+      "hash": "68580e4cdf9a228f5a68922b2906bb4595a9d5c535d7e0a63f31563a873c66f8",
+      "createdAt": "2026-12-09T02:28:24.723Z",
+      "updatedAt": "2026-12-09T02:28:24.722Z",
+      "unitsCapturedAt": null,
+      "unitCount": 34,
+      "points": 52775,
+      "complete": true,
+      "files": {
+        "geojson": {
+          "path": "js/data-map/VietNam.js",
+          "size": 5612755,
+          "url": "js/data-map/VietNam.js"
+        },
+        "convert": {
+          "path": "js/data-map/ConvertToaDo_VietNam.js",
+          "size": 2631773,
+          "url": "js/data-map/ConvertToaDo_VietNam.js"
+        },
+        "mapael": {
+          "path": "lib/jQuery-Mapael-2.2.0/js/maps/VietNam.js",
+          "size": 843087,
+          "url": "lib/jQuery-Mapael-2.2.0/js/maps/VietNam.js"
+        }
+      },
+      "download": "download/VietNam.zip",
+      "stale": false
+    },
+    {
+      "name": "PhuongTruongVinh",
+      "scope": {
+        "type": "commune",
+        "signature": "commune:2357"
+      },
+      "level": 12,
+      "version": 1,
+      "hash": "9f86e3220b3484dc871d49774356576cc5d515f6dce31ddb132ab69c31d1e46f",
+      "createdAt": "2026-10-15T06:37:10.078Z",
+      "updatedAt": "2026-10-15T06:37:10.076Z",
+      "unitsCapturedAt": null,
+      "unitCount": 1,
+      "points": 412,
+      "complete": true,
+      "files": {
+        "geojson": {
+          "path": "js/data-map/PhuongTruongVinh.js",
+          "size": 36435,
+          "url": "js/data-map/PhuongTruongVinh.js"
+        },
+        "convert": {
+          "path": "js/data-map/ConvertToaDo_PhuongTruongVinh.js",
+          "size": 23935,
+          "url": "js/data-map/ConvertToaDo_PhuongTruongVinh.js"
+        },
+        "mapael": {
+          "path": "lib/jQuery-Mapael-2.2.0/js/maps/PhuongTruongVinh.js",
+          "size": 7192,
+          "url": "lib/jQuery-Mapael-2.2.0/js/maps/PhuongTruongVinh.js"
+        }
+      },
+      "download": "download/PhuongTruongVinh.zip",
+      "stale": false
+    },
+    {
+      "name": "TinhNgheAn",
+      "scope": {
+        "type": "province",
+        "signature": "province:6"
+      },
+      "level": 12,
+      "version": 1,
+      "hash": "f51c169c726d003d0e0870905fa114f0a3a9a5358caaf0efc5e90b8902dce397",
+      "createdAt": "2026-10-15T04:16:04.034Z",
+      "updatedAt": "2026-10-15T04:16:04.033Z",
+      "unitsCapturedAt": null,
+      "unitCount": 130,
+      "points": 122491,
+      "complete": true,
+      "files": {
+        "geojson": {
+          "path": "js/data-map/TinhNgheAn.js",
+          "size": 12748635,
+          "url": "js/data-map/TinhNgheAn.js"
+        },
+        "convert": {
+          "path": "js/data-map/ConvertToaDo_TinhNgheAn.js",
+          "size": 5621513,
+          "url": "js/data-map/ConvertToaDo_TinhNgheAn.js"
+        },
+        "mapael": {
+          "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhNgheAn.js",
+          "size": 1754401,
+          "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhNgheAn.js"
+        }
+      },
+      "download": "download/TinhNgheAn.zip",
+      "stale": false
+    },
+    {
+      "name": "PhuongCuaLo",
+      "scope": {
+        "type": "commune",
+        "signature": "commune:1175"
+      },
+      "level": 18,
+      "version": 1,
+      "hash": "d9434da7dd33b175efc9191cd0032592300430fde60bb5489af1f4c022eaf5a2",
+      "createdAt": "2026-10-15T03:16:50.836Z",
+      "updatedAt": "2026-10-15T03:16:50.835Z",
+      "unitsCapturedAt": null,
+      "unitCount": 1,
+      "points": 1175,
+      "complete": true,
+      "files": {
+        "geojson": {
+          "path": "js/data-map/PhuongCuaLo.js",
+          "size": 103410,
+          "url": "js/data-map/PhuongCuaLo.js"
+        },
+        "convert": {
+          "path": "js/data-map/ConvertToaDo_PhuongCuaLo.js",
+          "size": 63594,
+          "url": "js/data-map/ConvertToaDo_PhuongCuaLo.js"
+        },
+        "mapael": {
+          "path": "lib/jQuery-Mapael-2.2.0/js/maps/PhuongCuaLo.js",
+          "size": 15949,
+          "url": "lib/jQuery-Mapael-2.2.0/js/maps/PhuongCuaLo.js"
+        }
+      },
+      "download": "download/PhuongCuaLo.zip",
+      "stale": false
+    },
+    {
+      "name": "XaNghiaHung",
+      "scope": {
+        "type": "commune",
+        "signature": "commune:2288"
+      },
+      "level": null,
+      "version": 1,
+      "hash": "c9f2b59ee6308da209deb5ca7e31949890394cffb9710c7226cd705fad0ab3f6",
+      "createdAt": "2026-09-22T04:39:58.893Z",
+      "updatedAt": "2026-10-15T02:46:28.456Z",
+      "unitsCapturedAt": "2026-10-15",
+      "unitCount": 1,
+      "points": null,
+      "complete": true,
+      "files": {
+        "geojson": {
+          "path": "js/data-map/XaNghiaHung.js",
+          "size": 118098,
+          "url": "js/data-map/XaNghiaHung.js"
+        },
+        "convert": {
+          "path": "js/data-map/ConvertToaDo_XaNghiaHung.js",
+          "size": 66420,
+          "url": "js/data-map/ConvertToaDo_XaNghiaHung.js"
+        },
+        "mapael": {
+          "path": "lib/jQuery-Mapael-2.2.0/js/maps/XaNghiaHung.js",
+          "size": 51657,
+          "url": "lib/jQuery-Mapael-2.2.0/js/maps/XaNghiaHung.js"
+        }
+      },
+      "download": "download/XaNghiaHung.zip",
+      "stale": false
+    },
+    {
+      "name": "TpVinh",
+      "scope": {
+        "type": "group",
+        "signature": "group:1175,2291,2293,2294,2296,2357,2358,2359,2360,2361"
+      },
+      "level": null,
+      "version": 1,
+      "hash": "a44a5d2f23675da95b088709af6420169ae58c41c2029bb665086fdee70cab27",
+      "createdAt": "2026-01-13T07:15:38.919Z",
+      "updatedAt": "2026-10-15T02:37:47.581Z",
+      "unitsCapturedAt": "2026-10-15",
+      "unitCount": 10,
+      "points": null,
+      "complete": true,
+      "files": {
+        "geojson": {
+          "path": "js/data-map/TpVinh.js",
+          "size": 516715,
+          "url": "js/data-map/TpVinh.js"
+        },
+        "convert": {
+          "path": "js/data-map/ConvertToaDo_TpVinh.js",
+          "size": 159723,
+          "url": "js/data-map/ConvertToaDo_TpVinh.js"
+        },
+        "mapael": {
+          "path": "lib/jQuery-Mapael-2.2.0/js/maps/TpVinh.js",
+          "size": 41359,
+          "url": "lib/jQuery-Mapael-2.2.0/js/maps/TpVinh.js"
+        }
+      },
+      "download": "download/TpVinh.zip",
+      "stale": false
+    }
+  ]
+}

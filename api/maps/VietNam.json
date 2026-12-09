@@ -1,0 +1,275 @@
+{
+  "name": "VietNam",
+  "scope": {
+    "type": "country",
+    "signature": "country"
+  },
+  "level": 7,
+  "version": 1,
+  "hash": "68580e4cdf9a228f5a68922b2906bb4595a9d5c535d7e0a63f31563a873c66f8",
+  "createdAt": "2026-12-09T02:28:24.723Z",
+  "updatedAt": "2026-12-09T02:28:24.722Z",
+  "unitsCapturedAt": null,
+  "unitCount": 34,
+  "points": 52775,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/VietNam.js",
+      "size": 5612755,
+      "url": "js/data-map/VietNam.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_VietNam.js",
+      "size": 2631773,
+      "url": "js/data-map/ConvertToaDo_VietNam.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/VietNam.js",
+      "size": 843087,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/VietNam.js"
+    }
+  },
+  "download": "download/VietNam.zip",
+  "stale": false,
+  "units": [
+    {
+      "id": 1,
+      "name": "Tỉnh Lào Cai",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 2,
+      "name": "Tỉnh Lai Châu",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 3,
+      "name": "Tỉnh Điện Biên",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 4,
+      "name": "Tỉnh Quảng Trị",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 5,
+      "name": "Tỉnh Hưng Yên",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 6,
+      "name": "Tỉnh Nghệ An",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 7,
+      "name": "Tỉnh Hà Tĩnh",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 8,
+      "name": "Tỉnh Gia Lai",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 9,
+      "name": "Tỉnh Đắk Lắk",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 10,
+      "name": "Tỉnh Lâm Đồng",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 11,
+      "name": "Tỉnh Lạng Sơn",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 12,
+      "name": "Thành Phố Huế",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 13,
+      "name": "Tỉnh Thanh Hóa",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 14,
+      "name": "Tỉnh Quảng Ngãi",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 15,
+      "name": "Thành Phố Đồng Nai",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 16,
+      "name": "Tỉnh Sơn La",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 17,
+      "name": "Tỉnh Tây Ninh",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 18,
+      "name": "Tỉnh Cao Bằng",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 19,
+      "name": "Tỉnh Tuyên Quang",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 20,
+      "name": "Tỉnh Bắc Ninh",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 21,
+      "name": "Tỉnh Thái Nguyên",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 22,
+      "name": "Tỉnh Phú Thọ",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 23,
+      "name": "Thành Phố Hà Nội",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 24,
+      "name": "Tỉnh Ninh Bình",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 25,
+      "name": "Thành Phố Cần Thơ",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 26,
+      "name": "Tỉnh Vĩnh Long",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 27,
+      "name": "Tỉnh Đồng Tháp",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 28,
+      "name": "Tỉnh Cà Mau",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 29,
+      "name": "Tỉnh Quảng Ninh",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 30,
+      "name": "Thành Phố Hải Phòng",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 31,
+      "name": "Thành Phố Đà Nẵng",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 32,
+      "name": "Tỉnh Khánh Hòa",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 33,
+      "name": "Thành Phố Hồ Chí Minh",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    },
+    {
+      "id": 34,
+      "name": "Tỉnh An Giang",
+      "kind": "P",
+      "provinceId": 0,
+      "provinceName": "Việt Nam"
+    }
+  ]
+}

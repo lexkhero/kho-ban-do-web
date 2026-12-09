@@ -1,0 +1,44 @@
+{
+  "name": "PhuongTruongVinh",
+  "scope": {
+    "type": "commune",
+    "signature": "commune:2357"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "9f86e3220b3484dc871d49774356576cc5d515f6dce31ddb132ab69c31d1e46f",
+  "createdAt": "2026-10-15T06:37:10.078Z",
+  "updatedAt": "2026-10-15T06:37:10.076Z",
+  "unitsCapturedAt": null,
+  "unitCount": 1,
+  "points": 412,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/PhuongTruongVinh.js",
+      "size": 36435,
+      "url": "js/data-map/PhuongTruongVinh.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_PhuongTruongVinh.js",
+      "size": 23935,
+      "url": "js/data-map/ConvertToaDo_PhuongTruongVinh.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/PhuongTruongVinh.js",
+      "size": 7192,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/PhuongTruongVinh.js"
+    }
+  },
+  "download": "download/PhuongTruongVinh.zip",
+  "stale": false,
+  "units": [
+    {
+      "id": 2357,
+      "name": "Phường Trường Vinh",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    }
+  ]
+}

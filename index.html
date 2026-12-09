@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Công cụ tạo dữ liệu bản đồ</title>
+    <link rel="icon" href="data:,">
+
+    <link href="lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="lib/leaflet/leaflet.css" rel="stylesheet" />
+    <link href="css/tool.css" rel="stylesheet" />
+</head>
+
+<body>
+
+    <header class="app-header">
+        <div class="brand">
+            <span class="brand-mark"><i class="fa-solid fa-draw-polygon"></i></span>
+            <div>
+                <h1>Công cụ tạo dữ liệu bản đồ</h1>
+                <p>Ranh giới xã/phường từ Vietbando &rarr; GeoJSON + Mapael</p>
+            </div>
+        </div>
+
+        <nav class="app-tabs" role="tablist" aria-label="Chức năng">
+            <button type="button" role="tab" class="app-tab" data-tab="list" id="tabBtnList" aria-controls="tab-list">
+                <i class="fa-regular fa-rectangle-list"></i> Bản đồ có sẵn <span class="count" id="mapCount">0</span>
+            </button>
+            <button type="button" role="tab" class="app-tab" data-tab="create" id="tabBtnCreate" aria-controls="tab-create">
+                <i class="fa-solid fa-plus"></i> Tạo bản đồ mới
+            </button>
+        </nav>
+
+        <div class="server-status" id="serverStatus" title="Trạng thái máy chủ cục bộ">
+            <span class="dot"></span><span class="txt">Đang kết nối…</span>
+        </div>
+    </header>
+
+    <div class="offline-banner" id="offlineBanner" hidden>
+        <i class="fa-solid fa-triangle-exclamation"></i>
+        <div>
+            <strong>Chưa kết nối được máy chủ cục bộ.</strong>
+            Chạy <code>START_TOOL.bat</code> (hoặc <code>node server.js</code> trong thư mục dự án) rồi mở
+            <code>http://localhost:5055</code>. Trình duyệt không gọi thẳng được Vietbando nên cần máy chủ này làm cầu nối.
+        </div>
+        <button type="button" class="btn btn-sm btn-outline-light" id="btnRetryServer">Thử lại</button>
+    </div>
+
+    <main class="app-main">
+
+        <!-- ===================== TAB 1: DANH SÁCH BẢN ĐỒ ===================== -->
+        <section id="tab-list" class="tab-pane-x" role="tabpanel" aria-labelledby="tabBtnList" hidden>
+            <div class="list-toolbar">
+                <label class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search" id="mapSearch" placeholder="Tìm theo tên bản đồ hoặc xã/phường…" autocomplete="off">
+                </label>
+                <select id="mapSort" class="form-select form-select-sm sort-select" aria-label="Sắp xếp">
+                    <option value="recent">Mới cập nhật</option>
+                    <option value="name">Tên A → Z</option>
+                    <option value="units">Nhiều đơn vị nhất</option>
+                </select>
+                <button type="button" class="btn btn-sm btn-light" id="btnReloadMaps" title="Quét lại thư mục dự án">
+                    <i class="fa-solid fa-rotate"></i> Quét lại
+                </button>
+                <button type="button" class="btn btn-sm btn-primary ms-auto" data-goto="create">
+                    <i class="fa-solid fa-plus"></i> Tạo bản đồ mới
+                </button>
+            </div>
+
+            <div id="mapGrid" class="map-grid" aria-live="polite"></div>
+            <div id="mapEmpty" class="empty-state" hidden></div>
+        </section>
+
+        <!-- ===================== TAB 2: TẠO BẢN ĐỒ ===================== -->
+        <section id="tab-create" class="tab-pane-x" role="tabpanel" aria-labelledby="tabBtnCreate" hidden>
+            <div class="create-layout">
+
+                <!-- Cột trái: biểu mẫu -->
+                <div class="panel form-panel">
+                    <ol class="steps">
+
+                        <li class="step">
+                            <div class="step-head"><span class="step-no">1</span><h2>Chọn tỉnh / thành phố</h2></div>
+                            <div class="combo" id="cbProvince"></div>
+                            <div class="bulk-bar">
+                                <button type="button" class="btn btn-sm btn-outline-primary" id="btnCountry" disabled title="Ghép ranh giới của toàn bộ tỉnh/thành thành một bản đồ cả nước">
+                                    <i class="fa-solid fa-earth-asia"></i> Vẽ bản đồ cả nước Việt Nam
+                                </button>
+                            </div>
+                        </li>
+
+                        <li class="step">
+                            <div class="step-head"><span class="step-no">2</span><h2>Chọn xã / phường</h2>
+                                <span class="hint">chọn một hoặc nhiều để gộp thành một bản đồ</span></div>
+                            <div class="combo" id="cbCommune"></div>
+                            <div class="bulk-bar" id="bulkBar" hidden>
+                                <button type="button" class="btn btn-sm btn-outline-primary" id="btnSelectAll"></button>
+                                <button type="button" class="btn btn-sm btn-light" id="btnClearAll"><i class="fa-solid fa-xmark"></i> Bỏ chọn tất cả</button>
+                            </div>
+                            <div id="selectedChips" class="chips" aria-live="polite"></div>
+                        </li>
+
+                        <li class="step">
+                            <div class="step-head"><span class="step-no">3</span><h2>Thiết lập</h2></div>
+                            <label class="field-label" for="mapName">Tên bản đồ <span class="hint">(tên file, không dấu)</span></label>
+                            <input type="text" id="mapName" class="form-control" spellcheck="false" autocomplete="off" placeholder="VD: XaNghiaHung">
+                            <div id="mapNameMsg" class="field-msg"></div>
+
+                            <label class="field-label mt-3" for="levelSel">Độ chi tiết ranh giới</label>
+                            <select id="levelSel" class="form-select">
+                                <option value="18">Cao nhất (level 18) - đầy đủ điểm</option>
+                                <option value="15">Cao (level 15)</option>
+                                <option value="12">Vừa (level 12) - file nhẹ hơn</option>
+                                <option value="9">Thấp (level 9) - rất nhẹ, góc cạnh</option>
+                                <option value="7">Rất thấp (level 7) - dùng cho bản đồ cả nước</option>
+                            </select>
+                            <div id="levelMsg" class="field-msg"></div>
+
+                            <div class="file-plan" id="filePlan"></div>
+                        </li>
+                    </ol>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-primary btn-lg w-100" id="btnFetch" disabled>
+                            <i class="fa-solid fa-cloud-arrow-down"></i> Lấy ranh giới &amp; xem trước
+                        </button>
+                        <div class="units-info" id="unitsInfo"></div>
+                    </div>
+                </div>
+
+                <!-- Cột phải: xem trước -->
+                <div class="panel preview-panel" id="previewPanel">
+                    <div class="preview-empty" id="previewEmpty">
+                        <div class="illus"><i class="fa-solid fa-draw-polygon"></i></div>
+                        <h3>Chưa có bản xem trước</h3>
+                        <p>Chọn tỉnh và xã/phường ở bên trái, rồi bấm <strong>Lấy ranh giới</strong>.<br>
+                            Hình dạng ranh giới và nội dung các file sẽ hiện ở đây trước khi ghi vào dự án.</p>
+                    </div>
+
+                    <div class="preview-loading" id="previewLoading" hidden>
+                        <div class="spinner-border text-primary" role="status"></div>
+                        <div id="loadingText">Đang lấy ranh giới…</div>
+                        <div class="progress" style="height:6px;width:260px"><div class="progress-bar" id="loadingBar" style="width:0"></div></div>
+                    </div>
+
+                    <div class="preview-content" id="previewContent" hidden>
+                        <div class="preview-top">
+                            <div class="svg-wrap" id="previewSvgWrap"></div>
+                            <div class="preview-side">
+                                <h3 id="pvTitle"></h3>
+                                <dl class="stat-grid" id="pvStats"></dl>
+                                <div class="unit-table-wrap"><table class="unit-table" id="pvUnits"></table></div>
+                            </div>
+                        </div>
+
+                        <div class="file-tabs">
+                            <div class="file-tab-bar" role="tablist" id="fileTabBar"></div>
+                            <div class="file-actions">
+                                <button type="button" class="btn btn-sm btn-light" id="btnCopyFile"><i class="fa-regular fa-copy"></i> Sao chép</button>
+                                <button type="button" class="btn btn-sm btn-light" id="btnDownloadFile"><i class="fa-solid fa-download"></i> Tải về</button>
+                            </div>
+                            <pre class="code-view" id="codeView" tabindex="0"></pre>
+                        </div>
+
+                        <div class="save-bar" id="saveBar">
+                            <div class="save-msg" id="saveMsg"></div>
+                            <div class="save-buttons">
+                                <button type="button" class="btn btn-light" id="btnResetPreview">Chọn lại</button>
+                                <button type="button" class="btn btn-success btn-lg" id="btnSave">
+                                    <i class="fa-solid fa-floppy-disk"></i> Tạo file &amp; thêm vào danh sách
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="preview-done" id="previewDone" hidden></div>
+                </div>
+            </div>
+
+            <footer class="units-footer">
+                <span id="unitsMeta"></span>
+                <a class="btn btn-link btn-sm p-0" href="api/maps.json" target="_blank" rel="noopener" title="API cho dự án khác lấy file bản đồ"><i class="fa-solid fa-plug"></i> Tài liệu API</a>
+                <button type="button" class="btn btn-link btn-sm p-0" id="btnRefreshUnits">
+                    <i class="fa-solid fa-rotate"></i> Cập nhật danh sách đơn vị từ Vietbando
+                </button>
+            </footer>
+        </section>
+    </main>
+
+    <!-- ===================== MODAL CHI TIẾT BẢN ĐỒ ===================== -->
+    <div class="modal fade" id="detailModal" tabindex="-1" aria-labelledby="detailTitle" aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <h5 class="modal-title" id="detailTitle"></h5>
+                        <div class="modal-sub" id="detailSub"></div>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="detail-layout">
+                        <div class="detail-map">
+                            <div class="view-tabs-bar" id="detailViewBar" hidden>
+                                <div class="view-tabs" role="tablist" id="detailViewTabs">
+                                    <button type="button" role="tab" class="view-tab" data-view="leaflet"><i class="fa-solid fa-map"></i> Leaflet</button>
+                                    <button type="button" role="tab" class="view-tab" data-view="mapael"><i class="fa-solid fa-draw-polygon"></i> Mapael</button>
+                                </div>
+                            </div>
+                            <div class="detail-leaflet" id="detailMapContainer" role="region" aria-label="Bản đồ ranh giới"></div>
+                            <div class="detail-map-note" id="detailMapNote"></div>
+                        </div>
+                        <div class="detail-info">
+                            <h6>Đơn vị trong bản đồ</h6>
+                            <ul class="unit-list" id="detailUnits"></ul>
+                            <h6>File</h6>
+                            <ul class="file-list" id="detailFiles"></ul>
+                            <h6>Cách dùng trong trang</h6>
+                            <div class="snippet-head">
+                                <div class="snippet-tabs" role="tablist" id="snippetTabs">
+                                    <button type="button" role="tab" class="snippet-tab" data-kind="mapael">Mapael</button>
+                                    <button type="button" role="tab" class="snippet-tab" data-kind="leaflet">Leaflet</button>
+                                </div>
+                                <button type="button" class="btn btn-sm btn-light" id="btnCopySnippet"><i class="fa-regular fa-copy"></i> Sao chép</button>
+                            </div>
+                            <div class="snippet-desc" id="snippetDesc"></div>
+                            <pre class="snippet" id="detailSnippet"></pre>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-primary me-auto" id="btnRegen" hidden><i class="fa-solid fa-rotate"></i> Tạo lại từ Vietbando</button>
+                    <a class="btn btn-primary" id="btnDownloadZip" href="#" download hidden title="Tải các file của bản đồ (.zip, giữ cấu trúc thư mục dự án)"><i class="fa-solid fa-download"></i> Tải file bản đồ (.zip)</a>
+                    <button type="button" class="btn btn-light" data-bs-dismiss="modal">Đóng</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="toasts" id="toasts" aria-live="polite"></div>
+
+    <script src="lib/jquery/dist/jquery.min.js"></script>
+    <script src="lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/jQuery-Mapael-2.2.0/raphael.min.js"></script>
+    <script src="lib/jQuery-Mapael-2.2.0/js/jquery.mapael.js"></script>
+    <script src="lib/leaflet/leaflet.js"></script>
+    <script src="js/BoundaryCanvas.js"></script>
+    <script src="js/static-shim.js"></script>
+    <script src="js/tool/map-builder.js"></script>
+    <script src="js/tool/app.js"></script>
+</body>
+
+</html>

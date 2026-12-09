@@ -1,0 +1,211 @@
+{
+  "capturedAt": "2026-10-15",
+  "provinceCount": 34,
+  "communeCount": 3321,
+  "provinces": [
+    {
+      "id": 1,
+      "adminId": "15",
+      "name": "Tỉnh Lào Cai",
+      "communeCount": 99
+    },
+    {
+      "id": 2,
+      "adminId": "12",
+      "name": "Tỉnh Lai Châu",
+      "communeCount": 38
+    },
+    {
+      "id": 3,
+      "adminId": "11",
+      "name": "Tỉnh Điện Biên",
+      "communeCount": 45
+    },
+    {
+      "id": 4,
+      "adminId": "44",
+      "name": "Tỉnh Quảng Trị",
+      "communeCount": 78
+    },
+    {
+      "id": 5,
+      "adminId": "33",
+      "name": "Tỉnh Hưng Yên",
+      "communeCount": 104
+    },
+    {
+      "id": 6,
+      "adminId": "40",
+      "name": "Tỉnh Nghệ An",
+      "communeCount": 130
+    },
+    {
+      "id": 7,
+      "adminId": "42",
+      "name": "Tỉnh Hà Tĩnh",
+      "communeCount": 69
+    },
+    {
+      "id": 8,
+      "adminId": "52",
+      "name": "Tỉnh Gia Lai",
+      "communeCount": 135
+    },
+    {
+      "id": 9,
+      "adminId": "66",
+      "name": "Tỉnh Đắk Lắk",
+      "communeCount": 102
+    },
+    {
+      "id": 10,
+      "adminId": "68",
+      "name": "Tỉnh Lâm Đồng",
+      "communeCount": 124
+    },
+    {
+      "id": 11,
+      "adminId": "20",
+      "name": "Tỉnh Lạng Sơn",
+      "communeCount": 65
+    },
+    {
+      "id": 12,
+      "adminId": "46",
+      "name": "Thành Phố Huế",
+      "communeCount": 40
+    },
+    {
+      "id": 13,
+      "adminId": "38",
+      "name": "Tỉnh Thanh Hóa",
+      "communeCount": 166
+    },
+    {
+      "id": 14,
+      "adminId": "51",
+      "name": "Tỉnh Quảng Ngãi",
+      "communeCount": 96
+    },
+    {
+      "id": 15,
+      "adminId": "75",
+      "name": "Thành Phố Đồng Nai",
+      "communeCount": 95
+    },
+    {
+      "id": 16,
+      "adminId": "14",
+      "name": "Tỉnh Sơn La",
+      "communeCount": 75
+    },
+    {
+      "id": 17,
+      "adminId": "80",
+      "name": "Tỉnh Tây Ninh",
+      "communeCount": 96
+    },
+    {
+      "id": 18,
+      "adminId": "04",
+      "name": "Tỉnh Cao Bằng",
+      "communeCount": 56
+    },
+    {
+      "id": 19,
+      "adminId": "08",
+      "name": "Tỉnh Tuyên Quang",
+      "communeCount": 124
+    },
+    {
+      "id": 20,
+      "adminId": "24",
+      "name": "Tỉnh Bắc Ninh",
+      "communeCount": 99
+    },
+    {
+      "id": 21,
+      "adminId": "19",
+      "name": "Tỉnh Thái Nguyên",
+      "communeCount": 92
+    },
+    {
+      "id": 22,
+      "adminId": "25",
+      "name": "Tỉnh Phú Thọ",
+      "communeCount": 148
+    },
+    {
+      "id": 23,
+      "adminId": "01",
+      "name": "Thành Phố Hà Nội",
+      "communeCount": 126
+    },
+    {
+      "id": 24,
+      "adminId": "37",
+      "name": "Tỉnh Ninh Bình",
+      "communeCount": 129
+    },
+    {
+      "id": 25,
+      "adminId": "92",
+      "name": "Thành Phố Cần Thơ",
+      "communeCount": 103
+    },
+    {
+      "id": 26,
+      "adminId": "86",
+      "name": "Tỉnh Vĩnh Long",
+      "communeCount": 124
+    },
+    {
+      "id": 27,
+      "adminId": "82",
+      "name": "Tỉnh Đồng Tháp",
+      "communeCount": 102
+    },
+    {
+      "id": 28,
+      "adminId": "96",
+      "name": "Tỉnh Cà Mau",
+      "communeCount": 64
+    },
+    {
+      "id": 29,
+      "adminId": "22",
+      "name": "Tỉnh Quảng Ninh",
+      "communeCount": 54
+    },
+    {
+      "id": 30,
+      "adminId": "31",
+      "name": "Thành Phố Hải Phòng",
+      "communeCount": 114
+    },
+    {
+      "id": 31,
+      "adminId": "48",
+      "name": "Thành Phố Đà Nẵng",
+      "communeCount": 94
+    },
+    {
+      "id": 32,
+      "adminId": "56",
+      "name": "Tỉnh Khánh Hòa",
+      "communeCount": 65
+    },
+    {
+      "id": 33,
+      "adminId": "79",
+      "name": "Thành Phố Hồ Chí Minh",
+      "communeCount": 168
+    },
+    {
+      "id": 34,
+      "adminId": "91",
+      "name": "Tỉnh An Giang",
+      "communeCount": 102
+    }
+  ]
+}

@@ -1,0 +1,947 @@
+{
+  "name": "TinhNgheAn",
+  "scope": {
+    "type": "province",
+    "signature": "province:6"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "f51c169c726d003d0e0870905fa114f0a3a9a5358caaf0efc5e90b8902dce397",
+  "createdAt": "2026-10-15T04:16:04.034Z",
+  "updatedAt": "2026-10-15T04:16:04.033Z",
+  "unitsCapturedAt": null,
+  "unitCount": 130,
+  "points": 122491,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhNgheAn.js",
+      "size": 12748635,
+      "url": "js/data-map/TinhNgheAn.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhNgheAn.js",
+      "size": 5621513,
+      "url": "js/data-map/ConvertToaDo_TinhNgheAn.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhNgheAn.js",
+      "size": 1754401,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhNgheAn.js"
+    }
+  },
+  "download": "download/TinhNgheAn.zip",
+  "stale": false,
+  "units": [
+    {
+      "id": 1175,
+      "name": "Phường Cửa Lò",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2352,
+      "name": "Phường Hoàng Mai",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2353,
+      "name": "Phường Quỳnh Mai",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2354,
+      "name": "Phường Tân Mai",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2356,
+      "name": "Phường Tây Hiếu",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2355,
+      "name": "Phường Thái Hòa",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2358,
+      "name": "Phường Thành Vinh",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2357,
+      "name": "Phường Trường Vinh",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2359,
+      "name": "Phường Vinh Hưng",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2361,
+      "name": "Phường Vinh Lộc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2360,
+      "name": "Phường Vinh Phú",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2259,
+      "name": "Xã An Châu",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2243,
+      "name": "Xã Anh Sơn",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2246,
+      "name": "Xã Anh Sơn Đông",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 142,
+      "name": "Xã Bắc Lý",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2265,
+      "name": "Xã Bạch Hà",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2263,
+      "name": "Xã Bạch Ngọc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2327,
+      "name": "Xã Bích Hào",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 652,
+      "name": "Xã Bình Chuẩn",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2350,
+      "name": "Xã Bình Minh",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2252,
+      "name": "Xã Cam Phục",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2328,
+      "name": "Xã Cát Ngạn",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2377,
+      "name": "Xã Châu Bình",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2309,
+      "name": "Xã Châu Hồng",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2253,
+      "name": "Xã Châu Khê",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2308,
+      "name": "Xã Châu Lộc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2304,
+      "name": "Xã Châu Tiến",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2272,
+      "name": "Xã Chiêu Lưu",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2249,
+      "name": "Xã Con Cuông",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2329,
+      "name": "Xã Đại Đồng",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2282,
+      "name": "Xã Đại Huệ",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2254,
+      "name": "Xã Diễn Châu",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2262,
+      "name": "Xã Đô Lương",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2326,
+      "name": "Xã Đông Hiếu",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2293,
+      "name": "Xã Đông Lộc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2351,
+      "name": "Xã Đông Thành",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2255,
+      "name": "Xã Đức Châu",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2349,
+      "name": "Xã Giai Lạc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2323,
+      "name": "Xã Giai Xuân",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2257,
+      "name": "Xã Hải Châu",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2296,
+      "name": "Xã Hải Lộc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2330,
+      "name": "Xã Hạnh Lâm",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2331,
+      "name": "Xã Hoa Quân",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2345,
+      "name": "Xã Hợp Minh",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2305,
+      "name": "Xã Hùng Chân",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2261,
+      "name": "Xã Hùng Châu",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2268,
+      "name": "Xã Hưng Nguyên",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2270,
+      "name": "Xã Hưng Nguyên Nam",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 657,
+      "name": "Xã Huồi Tụ",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 789,
+      "name": "Xã Hữu Khuông",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2273,
+      "name": "Xã Hữu Kiệm",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 366,
+      "name": "Xã Keng Đu",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2332,
+      "name": "Xã Kim Bảng",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2279,
+      "name": "Xã Kim Liên",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2271,
+      "name": "Xã Lam Thành",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 796,
+      "name": "Xã Lượng Minh",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2267,
+      "name": "Xã Lương Sơn",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2251,
+      "name": "Xã Mậu Thạch",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2260,
+      "name": "Xã Minh Châu",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2312,
+      "name": "Xã Minh Hợp",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2250,
+      "name": "Xã Môn Sơn",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2311,
+      "name": "Xã Mường Chọng",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2310,
+      "name": "Xã Mường Ham",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 598,
+      "name": "Xã Mường Lống",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2298,
+      "name": "Xã Mường Quàng",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2274,
+      "name": "Xã Mường Típ",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2275,
+      "name": "Xã Mường Xén",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 234,
+      "name": "Xã Mỹ Lý",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2276,
+      "name": "Xã Na Loi",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2277,
+      "name": "Xã Na Ngoi",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2278,
+      "name": "Xã Nậm Cắn",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2281,
+      "name": "Xã Nam Đàn",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2336,
+      "name": "Xã Nga My",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2291,
+      "name": "Xã Nghi Lộc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2284,
+      "name": "Xã Nghĩa Đàn",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2322,
+      "name": "Xã Nghĩa Đồng",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2324,
+      "name": "Xã Nghĩa Hành",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2288,
+      "name": "Xã Nghĩa Hưng",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2289,
+      "name": "Xã Nghĩa Khánh",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2286,
+      "name": "Xã Nghĩa Lâm",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2290,
+      "name": "Xã Nghĩa Lộc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2287,
+      "name": "Xã Nghĩa Mai",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2285,
+      "name": "Xã Nghĩa Thọ",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2245,
+      "name": "Xã Nhân Hòa",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2337,
+      "name": "Xã Nhôn Mai",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2292,
+      "name": "Xã Phúc Lộc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2344,
+      "name": "Xã Quan Thành",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2256,
+      "name": "Xã Quảng Châu",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2348,
+      "name": "Xã Quang Đồng",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2299,
+      "name": "Xã Quế Phong",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2303,
+      "name": "Xã Quỳ Châu",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2306,
+      "name": "Xã Quỳ Hợp",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2365,
+      "name": "Xã Quỳnh Anh",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2313,
+      "name": "Xã Quỳnh Lưu",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2316,
+      "name": "Xã Quỳnh Phú",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2317,
+      "name": "Xã Quỳnh Sơn",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2315,
+      "name": "Xã Quỳnh Tam",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2318,
+      "name": "Xã Quỳnh Thắng",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2314,
+      "name": "Xã Quỳnh Văn",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2333,
+      "name": "Xã Sơn Lâm",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2334,
+      "name": "Xã Tam Đồng",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2307,
+      "name": "Xã Tam Hợp",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2338,
+      "name": "Xã Tam Quang",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2339,
+      "name": "Xã Tam Thái",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2321,
+      "name": "Xã Tân An",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2258,
+      "name": "Xã Tân Châu",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2319,
+      "name": "Xã Tân Kỳ",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2320,
+      "name": "Xã Tân Phú",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2295,
+      "name": "Xã Thần Lĩnh",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2248,
+      "name": "Xã Thành Bình Thọ",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2283,
+      "name": "Xã Thiên Nhẫn",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2300,
+      "name": "Xã Thông Thụ",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2266,
+      "name": "Xã Thuần Trung",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2325,
+      "name": "Xã Tiên Đồng",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2301,
+      "name": "Xã Tiền Phong",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2302,
+      "name": "Xã Tri Lễ",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2294,
+      "name": "Xã Trung Lộc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2340,
+      "name": "Xã Tương Dương",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2280,
+      "name": "Xã Vạn An",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2347,
+      "name": "Xã Vân Du",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2264,
+      "name": "Xã Văn Hiến",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2297,
+      "name": "Xã Văn Kiều",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2346,
+      "name": "Xã Vân Tụ",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2247,
+      "name": "Xã Vĩnh Tường",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2335,
+      "name": "Xã Xuân Lâm",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2341,
+      "name": "Xã Yên Hòa",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2342,
+      "name": "Xã Yên Na",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2343,
+      "name": "Xã Yên Thành",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2269,
+      "name": "Xã Yên Trung",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2244,
+      "name": "Xã Yên Xuân",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    }
+  ]
+}

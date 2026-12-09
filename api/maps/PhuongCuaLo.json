@@ -1,0 +1,44 @@
+{
+  "name": "PhuongCuaLo",
+  "scope": {
+    "type": "commune",
+    "signature": "commune:1175"
+  },
+  "level": 18,
+  "version": 1,
+  "hash": "d9434da7dd33b175efc9191cd0032592300430fde60bb5489af1f4c022eaf5a2",
+  "createdAt": "2026-10-15T03:16:50.836Z",
+  "updatedAt": "2026-10-15T03:16:50.835Z",
+  "unitsCapturedAt": null,
+  "unitCount": 1,
+  "points": 1175,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/PhuongCuaLo.js",
+      "size": 103410,
+      "url": "js/data-map/PhuongCuaLo.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_PhuongCuaLo.js",
+      "size": 63594,
+      "url": "js/data-map/ConvertToaDo_PhuongCuaLo.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/PhuongCuaLo.js",
+      "size": 15949,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/PhuongCuaLo.js"
+    }
+  },
+  "download": "download/PhuongCuaLo.zip",
+  "stale": false,
+  "units": [
+    {
+      "id": 1175,
+      "name": "Phường Cửa Lò",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    }
+  ]
+}

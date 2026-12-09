@@ -1,0 +1,107 @@
+{
+  "name": "TpVinh",
+  "scope": {
+    "type": "group",
+    "signature": "group:1175,2291,2293,2294,2296,2357,2358,2359,2360,2361"
+  },
+  "level": null,
+  "version": 1,
+  "hash": "a44a5d2f23675da95b088709af6420169ae58c41c2029bb665086fdee70cab27",
+  "createdAt": "2026-01-13T07:15:38.919Z",
+  "updatedAt": "2026-10-15T02:37:47.581Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 10,
+  "points": null,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TpVinh.js",
+      "size": 516715,
+      "url": "js/data-map/TpVinh.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TpVinh.js",
+      "size": 159723,
+      "url": "js/data-map/ConvertToaDo_TpVinh.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TpVinh.js",
+      "size": 41359,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TpVinh.js"
+    }
+  },
+  "download": "download/TpVinh.zip",
+  "stale": false,
+  "units": [
+    {
+      "id": 2358,
+      "name": "Phường Thành Vinh",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2357,
+      "name": "Phường Trường Vinh",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2359,
+      "name": "Phường Vinh Hưng",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2361,
+      "name": "Phường Vinh Lộc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2360,
+      "name": "Phường Vinh Phú",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 1175,
+      "name": "Phường Cửa Lò",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2296,
+      "name": "Xã Hải Lộc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2294,
+      "name": "Xã Trung Lộc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2291,
+      "name": "Xã Nghi Lộc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    },
+    {
+      "id": 2293,
+      "name": "Xã Đông Lộc",
+      "kind": "W",
+      "provinceId": 6,
+      "provinceName": "Tỉnh Nghệ An"
+    }
+  ]
+}
