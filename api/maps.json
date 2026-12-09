@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T03:51:11.168Z",
+  "generatedAt": "2026-12-09T04:00:43.377Z",
   "layout": {
     "geojson": "js/data-map/{n}.js",
     "convert": "js/data-map/ConvertToaDo_{n}.js",
@@ -8,34 +8,70 @@
   "count": 39,
   "maps": [
     {
+      "name": "TinhKhanhHoa",
+      "scope": {
+        "type": "province",
+        "signature": "province:32"
+      },
+      "level": 12,
+      "version": 3,
+      "hash": "970d75b7341a4d8d79e10bfec48a6107ce75b0a78a8d6cf430919f604cdbda43",
+      "createdAt": "2026-12-09T03:48:25.103Z",
+      "updatedAt": "2026-12-09T03:59:45.457Z",
+      "unitsCapturedAt": "2026-10-15",
+      "unitCount": 65,
+      "points": 73528,
+      "complete": true,
+      "files": {
+        "geojson": {
+          "path": "js/data-map/TinhKhanhHoa.js",
+          "size": 7677883,
+          "url": "js/data-map/TinhKhanhHoa.js"
+        },
+        "convert": {
+          "path": "js/data-map/ConvertToaDo_TinhKhanhHoa.js",
+          "size": 3516322,
+          "url": "js/data-map/ConvertToaDo_TinhKhanhHoa.js"
+        },
+        "mapael": {
+          "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhKhanhHoa.js",
+          "size": 1044233,
+          "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhKhanhHoa.js"
+        }
+      },
+      "download": "download/TinhKhanhHoa.zip",
+      "geojson": "api/maps/TinhKhanhHoa.geojson",
+      "stale": false
+    },
+    {
       "name": "ThanhPhoDaNang",
       "scope": {
         "type": "province",
         "signature": "province:31"
       },
       "level": 12,
-      "version": 1,
-      "hash": "8838b38bc3b5906e3ae8faf1bda73736a384c29783960ffb98d67b7e5a9cba96",
+      "version": 3,
+      "hash": "7f86b2221ef4a1d2b4f1311989dc6a2b9ee51e870d7030968616c9f603a8fc9a",
       "createdAt": "2026-12-09T03:49:14.465Z",
-      "updatedAt": "2026-12-09T03:49:14.443Z",
+      "updatedAt": "2026-12-09T03:59:40.691Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 94,
-      "points": 78291,
+      "points": 95800,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/ThanhPhoDaNang.js",
-          "size": 8152076,
+          "size": 9970584,
           "url": "js/data-map/ThanhPhoDaNang.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_ThanhPhoDaNang.js",
-          "size": 3612074,
+          "size": 4484160,
           "url": "js/data-map/ConvertToaDo_ThanhPhoDaNang.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoDaNang.js",
-          "size": 1080466,
+          "size": 1392589,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoDaNang.js"
         }
       },
@@ -113,42 +149,6 @@
       },
       "download": "download/ThanhPhoHoChiMinh.zip",
       "geojson": "api/maps/ThanhPhoHoChiMinh.geojson",
-      "stale": false
-    },
-    {
-      "name": "TinhKhanhHoa",
-      "scope": {
-        "type": "province",
-        "signature": "province:32"
-      },
-      "level": 12,
-      "version": 1,
-      "hash": "ffb301f61ed38b0df4a9ec93e3a0d7f82d6fa62f9bf95f1e6667ba2ed35d9cce",
-      "createdAt": "2026-12-09T03:48:25.103Z",
-      "updatedAt": "2026-12-09T03:48:25.081Z",
-      "unitsCapturedAt": "2026-10-15",
-      "unitCount": 65,
-      "points": 60274,
-      "complete": true,
-      "files": {
-        "geojson": {
-          "path": "js/data-map/TinhKhanhHoa.js",
-          "size": 6280150,
-          "url": "js/data-map/TinhKhanhHoa.js"
-        },
-        "convert": {
-          "path": "js/data-map/ConvertToaDo_TinhKhanhHoa.js",
-          "size": 2844655,
-          "url": "js/data-map/ConvertToaDo_TinhKhanhHoa.js"
-        },
-        "mapael": {
-          "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhKhanhHoa.js",
-          "size": 833797,
-          "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhKhanhHoa.js"
-        }
-      },
-      "download": "download/TinhKhanhHoa.zip",
-      "geojson": "api/maps/TinhKhanhHoa.geojson",
       "stale": false
     },
     {

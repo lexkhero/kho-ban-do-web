@@ -5,28 +5,28 @@
     "signature": "province:32"
   },
   "level": 12,
-  "version": 1,
-  "hash": "ffb301f61ed38b0df4a9ec93e3a0d7f82d6fa62f9bf95f1e6667ba2ed35d9cce",
+  "version": 3,
+  "hash": "970d75b7341a4d8d79e10bfec48a6107ce75b0a78a8d6cf430919f604cdbda43",
   "createdAt": "2026-12-09T03:48:25.103Z",
-  "updatedAt": "2026-12-09T03:48:25.081Z",
+  "updatedAt": "2026-12-09T03:59:45.457Z",
   "unitsCapturedAt": "2026-10-15",
   "unitCount": 65,
-  "points": 60274,
+  "points": 73528,
   "complete": true,
   "files": {
     "geojson": {
       "path": "js/data-map/TinhKhanhHoa.js",
-      "size": 6280150,
+      "size": 7677883,
       "url": "js/data-map/TinhKhanhHoa.js"
     },
     "convert": {
       "path": "js/data-map/ConvertToaDo_TinhKhanhHoa.js",
-      "size": 2844655,
+      "size": 3516322,
       "url": "js/data-map/ConvertToaDo_TinhKhanhHoa.js"
     },
     "mapael": {
       "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhKhanhHoa.js",
-      "size": 833797,
+      "size": 1044233,
       "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhKhanhHoa.js"
     }
   },
