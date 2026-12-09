@@ -1,0 +1,906 @@
+{
+  "name": "TinhLamDong",
+  "scope": {
+    "type": "province",
+    "signature": "province:10"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "7e67d21a24b39628c8cb974ae2153d7063af6a257f6076ef30c3e435a7a66e88",
+  "createdAt": "2026-12-09T03:47:06.960Z",
+  "updatedAt": "2026-12-09T03:47:06.913Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 124,
+  "points": 162823,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhLamDong.js",
+      "size": 16933612,
+      "url": "js/data-map/TinhLamDong.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhLamDong.js",
+      "size": 7475891,
+      "url": "js/data-map/ConvertToaDo_TinhLamDong.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLamDong.js",
+      "size": 2291943,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLamDong.js"
+    }
+  },
+  "download": "download/TinhLamDong.zip",
+  "geojson": "api/maps/TinhLamDong.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 3092,
+      "name": "Đặc Khu Phú Quý",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 354,
+      "name": "Phường 1 Bảo Lộc",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2438,
+      "name": "Phường 2 Bảo Lộc",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 355,
+      "name": "Phường 3 Bảo Lộc",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 356,
+      "name": "Phường B`Lao",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3082,
+      "name": "Phường Bắc Gia Nghĩa",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 358,
+      "name": "Phường Bình Thuận",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 344,
+      "name": "Phường Cam Ly - Đà Lạt",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3089,
+      "name": "Phường Đông Gia Nghĩa",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 357,
+      "name": "Phường Hàm Thắng",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3071,
+      "name": "Phường La Gi",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 345,
+      "name": "Phường Lâm Viên - Đà Lạt",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 347,
+      "name": "Phường Lang Biang - Đà Lạt",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3160,
+      "name": "Phường Mũi Né",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3086,
+      "name": "Phường Nam Gia Nghĩa",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3066,
+      "name": "Phường Phan Thiết",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3163,
+      "name": "Phường Phú Thủy",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3074,
+      "name": "Phường Phước Hội",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3166,
+      "name": "Phường Tiến Thành",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 305,
+      "name": "Phường Xuân Hương - Đà Lạt",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 346,
+      "name": "Phường Xuân Trường - Đà Lạt",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 279,
+      "name": "Xã Bắc Bình",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 148,
+      "name": "Xã Bắc Ruộng",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2436,
+      "name": "Xã Bảo Lâm 1",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 268,
+      "name": "Xã Bảo Lâm 2",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 269,
+      "name": "Xã Bảo Lâm 3",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 270,
+      "name": "Xã Bảo Lâm 4",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 271,
+      "name": "Xã Bảo Lâm 5",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 258,
+      "name": "Xã Bảo Thuận",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 1307,
+      "name": "Xã Cát Tiên",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 1306,
+      "name": "Xã Cát Tiên 2",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 274,
+      "name": "Xã Cát Tiên 3",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3135,
+      "name": "Xã Cư Jút",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3098,
+      "name": "Xã D`Ran",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 1475,
+      "name": "Xã Đạ Huoai",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 272,
+      "name": "Xã Đạ Huoai 2",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3095,
+      "name": "Xã Đạ Huoai 3",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2372,
+      "name": "Xã Đạ Tẻh",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2373,
+      "name": "Xã Đạ Tẻh 2",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 273,
+      "name": "Xã Đạ Tẻh 3",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 315,
+      "name": "Xã Đắk Mil",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 316,
+      "name": "Xã Đắk Sắk",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 317,
+      "name": "Xã Đắk Song",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3127,
+      "name": "Xã Đắk Wil",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 243,
+      "name": "Xã Đam Rông 1",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 251,
+      "name": "Xã Đam Rông 2",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3154,
+      "name": "Xã Đam Rông 3",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3158,
+      "name": "Xã Đam Rông 4",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2433,
+      "name": "Xã Di Linh",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2434,
+      "name": "Xã Đinh Trang Thượng",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 216,
+      "name": "Xã Đinh Văn Lâm Hà",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 208,
+      "name": "Xã Đơn Dương",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2551,
+      "name": "Xã Đông Giang",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 108,
+      "name": "Xã Đồng Kho",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 319,
+      "name": "Xã Đức An",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 314,
+      "name": "Xã Đức Lập",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 1480,
+      "name": "Xã Đức Linh",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 211,
+      "name": "Xã Đức Trọng",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 264,
+      "name": "Xã Gia Hiệp",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 281,
+      "name": "Xã Hải Ninh",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 293,
+      "name": "Xã Hàm Kiệm",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2559,
+      "name": "Xã Hàm Liêm",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 299,
+      "name": "Xã Hàm Tân",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 292,
+      "name": "Xã Hàm Thạnh",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2555,
+      "name": "Xã Hàm Thuận",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2553,
+      "name": "Xã Hàm Thuận Bắc",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 297,
+      "name": "Xã Hàm Thuận Nam",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 147,
+      "name": "Xã Hiệp Thạnh",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 253,
+      "name": "Xã Hòa Bắc",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2435,
+      "name": "Xã Hòa Ninh",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3157,
+      "name": "Xã Hòa Thắng",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 1481,
+      "name": "Xã Hoài Đức",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2557,
+      "name": "Xã Hồng Sơn",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 280,
+      "name": "Xã Hồng Thái",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3101,
+      "name": "Xã Ka Đô",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 326,
+      "name": "Xã Kiến Đức",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3143,
+      "name": "Xã Krông Nô",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2437,
+      "name": "Xã La Dạ",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3161,
+      "name": "Xã Lạc Dương",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 275,
+      "name": "Xã Liên Hương",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 286,
+      "name": "Xã Lương Sơn",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 238,
+      "name": "Xã Nam Ban Lâm Hà",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3138,
+      "name": "Xã Nam Đà",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3130,
+      "name": "Xã Nam Dong",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 236,
+      "name": "Xã Nam Hà Lâm Hà",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3145,
+      "name": "Xã Nâm Nung",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 1478,
+      "name": "Xã Nam Thành",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 301,
+      "name": "Xã Nghị Đức",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 327,
+      "name": "Xã Nhân Cơ",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 265,
+      "name": "Xã Ninh Gia",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3156,
+      "name": "Xã Phan Rí Cửa",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 284,
+      "name": "Xã Phan Sơn",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 217,
+      "name": "Xã Phú Sơn Lâm Hà",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 242,
+      "name": "Xã Phúc Thọ Lâm Hà",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3151,
+      "name": "Xã Quảng Hòa",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 323,
+      "name": "Xã Quảng Khê",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3106,
+      "name": "Xã Quảng Lập",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3148,
+      "name": "Xã Quảng Phú",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 267,
+      "name": "Xã Quảng Sơn",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 324,
+      "name": "Xã Quảng Tân",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 329,
+      "name": "Xã Quảng Tín",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 266,
+      "name": "Xã Quảng Trực",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 248,
+      "name": "Xã Sơn Điền",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2374,
+      "name": "Xã Sơn Mỹ",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 285,
+      "name": "Xã Sông Lũy",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 1483,
+      "name": "Xã Suối Kiết",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 322,
+      "name": "Xã Tà Đùng",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 215,
+      "name": "Xã Tà Hine",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3121,
+      "name": "Xã Tà Năng",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 241,
+      "name": "Xã Tân Hà Lâm Hà",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 300,
+      "name": "Xã Tân Hải",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 212,
+      "name": "Xã Tân Hội",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 298,
+      "name": "Xã Tân Lập",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 1485,
+      "name": "Xã Tân Minh",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 2561,
+      "name": "Xã Tân Thành",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 112,
+      "name": "Xã Tánh Linh",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 223,
+      "name": "Xã Thuận An",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 320,
+      "name": "Xã Thuận Hạnh",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 1482,
+      "name": "Xã Trà Tân",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 321,
+      "name": "Xã Trường Xuân",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 249,
+      "name": "Xã Tuy Đức",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3168,
+      "name": "Xã Tuy Phong",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 291,
+      "name": "Xã Tuyên Quang",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    },
+    {
+      "id": 3124,
+      "name": "Xã Vĩnh Hảo",
+      "kind": "W",
+      "provinceId": 10,
+      "provinceName": "Tỉnh Lâm Đồng"
+    }
+  ]
+}

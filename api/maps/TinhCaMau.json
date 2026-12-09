@@ -1,0 +1,486 @@
+{
+  "name": "TinhCaMau",
+  "scope": {
+    "type": "province",
+    "signature": "province:28"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "e4fd2ae81e79a52358fcc269155c364fecac2084457c7589718913da4fec6732",
+  "createdAt": "2026-12-09T03:48:11.661Z",
+  "updatedAt": "2026-12-09T03:48:11.650Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 64,
+  "points": 24986,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhCaMau.js",
+      "size": 2612531,
+      "url": "js/data-map/TinhCaMau.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhCaMau.js",
+      "size": 1159161,
+      "url": "js/data-map/ConvertToaDo_TinhCaMau.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhCaMau.js",
+      "size": 347443,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhCaMau.js"
+    }
+  },
+  "download": "download/TinhCaMau.zip",
+  "geojson": "api/maps/TinhCaMau.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 2920,
+      "name": "Phường An Xuyên",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2911,
+      "name": "Phường Bạc Liêu",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2917,
+      "name": "Phường Giá Rai",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2914,
+      "name": "Phường Hiệp Thành",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2933,
+      "name": "Phường Hòa Thành",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2944,
+      "name": "Phường Láng Tròn",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2931,
+      "name": "Phường Lý Văn Lâm",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2946,
+      "name": "Phường Tân Thành",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2942,
+      "name": "Phường Vĩnh Trạch",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2932,
+      "name": "Xã An Trạch",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2921,
+      "name": "Xã Biển Bạch",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2529,
+      "name": "Xã Cái Đôi Vàm",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2543,
+      "name": "Xã Cái Nước",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 479,
+      "name": "Xã Châu Thới",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 1015,
+      "name": "Xã Đá Bạc",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2204,
+      "name": "Xã Đầm Dơi",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2481,
+      "name": "Xã Đất Mới",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 869,
+      "name": "Xã Đất Mũi",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2894,
+      "name": "Xã Định Thành",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2935,
+      "name": "Xã Đông Hải",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2930,
+      "name": "Xã Gành Hào",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2948,
+      "name": "Xã Hồ Thị Kỷ",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2900,
+      "name": "Xã Hòa Bình",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2454,
+      "name": "Xã Hồng Dân",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2909,
+      "name": "Xã Hưng Hội",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2540,
+      "name": "Xã Hưng Mỹ",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2910,
+      "name": "Xã Khánh An",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2913,
+      "name": "Xã Khánh Bình",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2916,
+      "name": "Xã Khánh Hưng",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2908,
+      "name": "Xã Khánh Lâm",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2934,
+      "name": "Xã Long Điền",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2926,
+      "name": "Xã Lương Thế Trân",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2488,
+      "name": "Xã Năm Căn",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2906,
+      "name": "Xã Nguyễn Phích",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2531,
+      "name": "Xã Nguyễn Việt Khái",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 805,
+      "name": "Xã Ninh Quới",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2546,
+      "name": "Xã Ninh Thạnh Lợi",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 1006,
+      "name": "Xã Phan Ngọc Hiển",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2940,
+      "name": "Xã Phong Hiệp",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2928,
+      "name": "Xã Phong Thạnh",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2535,
+      "name": "Xã Phú Mỹ",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2533,
+      "name": "Xã Phú Tân",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2937,
+      "name": "Xã Phước Long",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2904,
+      "name": "Xã Quách Phẩm",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2919,
+      "name": "Xã Sông Đốc",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 938,
+      "name": "Xã Tạ An Khương",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2924,
+      "name": "Xã Tam Giang",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 1010,
+      "name": "Xã Tân Ân",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2537,
+      "name": "Xã Tân Hưng",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 1171,
+      "name": "Xã Tân Lộc",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 682,
+      "name": "Xã Tân Thuận",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 922,
+      "name": "Xã Tân Tiến",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2902,
+      "name": "Xã Thanh Tùng",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 1158,
+      "name": "Xã Thới Bình",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 980,
+      "name": "Xã Trần Phán",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 1110,
+      "name": "Xã Trần Văn Thời",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 1166,
+      "name": "Xã Trí Phải",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 997,
+      "name": "Xã U Minh",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2905,
+      "name": "Xã Vĩnh Hậu",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 783,
+      "name": "Xã Vĩnh Lộc",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2907,
+      "name": "Xã Vĩnh Lợi",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2903,
+      "name": "Xã Vĩnh Mỹ",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2939,
+      "name": "Xã Vĩnh Phước",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    },
+    {
+      "id": 2941,
+      "name": "Xã Vĩnh Thanh",
+      "kind": "W",
+      "provinceId": 28,
+      "provinceName": "Tỉnh Cà Mau"
+    }
+  ]
+}

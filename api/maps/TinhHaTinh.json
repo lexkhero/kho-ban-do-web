@@ -1,0 +1,521 @@
+{
+  "name": "TinhHaTinh",
+  "scope": {
+    "type": "province",
+    "signature": "province:7"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "02094665eec7b77b051bc299c23450c1c28c704934df9b2cacb8817603a9a308",
+  "createdAt": "2026-12-09T03:46:46.992Z",
+  "updatedAt": "2026-12-09T03:46:46.973Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 69,
+  "points": 49268,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhHaTinh.js",
+      "size": 5133544,
+      "url": "js/data-map/TinhHaTinh.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhHaTinh.js",
+      "size": 2272150,
+      "url": "js/data-map/ConvertToaDo_TinhHaTinh.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhHaTinh.js",
+      "size": 681671,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhHaTinh.js"
+    }
+  },
+  "download": "download/TinhHaTinh.zip",
+  "geojson": "api/maps/TinhHaTinh.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 2225,
+      "name": "Phường Bắc Hồng Lĩnh",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1274,
+      "name": "Phường Hà Huy Tập",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1207,
+      "name": "Phường Hải Ninh",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1279,
+      "name": "Phường Hoành Sơn",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1283,
+      "name": "Phường Nam Hồng Lĩnh",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1278,
+      "name": "Phường Sông Trí",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 87,
+      "name": "Phường Thành Sen",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1273,
+      "name": "Phường Trần Phú",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1277,
+      "name": "Phường Vũng Áng",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 53,
+      "name": "Xã Cẩm Bình",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 788,
+      "name": "Xã Cẩm Duệ",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1127,
+      "name": "Xã Cẩm Hưng",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1130,
+      "name": "Xã Cẩm Lạc",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1131,
+      "name": "Xã Cẩm Trung",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1119,
+      "name": "Xã Cẩm Xuyên",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1164,
+      "name": "Xã Can Lộc",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1180,
+      "name": "Xã Cổ Đạm",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 2363,
+      "name": "Xã Đan Hải",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1137,
+      "name": "Xã Đông Kinh",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1212,
+      "name": "Xã Đồng Lộc",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1117,
+      "name": "Xã Đồng Tiến",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1227,
+      "name": "Xã Đức Đồng",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 2227,
+      "name": "Xã Đức Minh",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 2226,
+      "name": "Xã Đức Quang",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1228,
+      "name": "Xã Đức Thịnh",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1220,
+      "name": "Xã Đức Thọ",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1149,
+      "name": "Xã Gia Hanh",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1253,
+      "name": "Xã Hà Linh",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1143,
+      "name": "Xã Hồng Lộc",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1181,
+      "name": "Xã Hương Bình",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1246,
+      "name": "Xã Hương Đô",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1240,
+      "name": "Xã Hương Khê",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1241,
+      "name": "Xã Hương Phố",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1229,
+      "name": "Xã Hương Sơn",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1265,
+      "name": "Xã Hương Xuân",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1234,
+      "name": "Xã Kim Hoa",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 65,
+      "name": "Xã Kỳ Anh",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 68,
+      "name": "Xã Kỳ Hoa",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 75,
+      "name": "Xã Kỳ Khang",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 82,
+      "name": "Xã Kỳ Lạc",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1720,
+      "name": "Xã Kỳ Thượng",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 70,
+      "name": "Xã Kỳ Văn",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 63,
+      "name": "Xã Kỳ Xuân",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1157,
+      "name": "Xã Lộc Hà",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1235,
+      "name": "Xã Mai Hoa",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1161,
+      "name": "Xã Mai Phụ",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 2191,
+      "name": "Xã Nghi Xuân",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1264,
+      "name": "Xã Phúc Trạch",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 2230,
+      "name": "Xã Sơn Giang",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 2231,
+      "name": "Xã Sơn Hồng",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1284,
+      "name": "Xã Sơn Kim 1",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1285,
+      "name": "Xã Sơn Kim 2",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1230,
+      "name": "Xã Sơn Tây",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 2229,
+      "name": "Xã Sơn Tiến",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1133,
+      "name": "Xã Thạch Hà",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 51,
+      "name": "Xã Thạch Khê",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1116,
+      "name": "Xã Thạch Lạc",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1156,
+      "name": "Xã Thạch Xuân",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1120,
+      "name": "Xã Thiên Cầm",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1236,
+      "name": "Xã Thượng Đức",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 2168,
+      "name": "Xã Tiên Điền",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1134,
+      "name": "Xã Toàn Lưu",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1176,
+      "name": "Xã Trường Lưu",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 2228,
+      "name": "Xã Tứ Mỹ",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1165,
+      "name": "Xã Tùng Lộc",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1152,
+      "name": "Xã Việt Xuyên",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1286,
+      "name": "Xã Vũ Quang",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1177,
+      "name": "Xã Xuân Lộc",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    },
+    {
+      "id": 1132,
+      "name": "Xã Yên Hòa",
+      "kind": "W",
+      "provinceId": 7,
+      "provinceName": "Tỉnh Hà Tĩnh"
+    }
+  ]
+}

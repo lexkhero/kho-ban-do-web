@@ -1,0 +1,416 @@
+{
+  "name": "TinhQuangNinh",
+  "scope": {
+    "type": "province",
+    "signature": "province:29"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "3aab24eade8cda51a61cfc9d7fdbe80bf91e531dfbbb619e2c343a3704045a32",
+  "createdAt": "2026-12-09T03:48:15.991Z",
+  "updatedAt": "2026-12-09T03:48:15.963Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 54,
+  "points": 76182,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhQuangNinh.js",
+      "size": 7968931,
+      "url": "js/data-map/TinhQuangNinh.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhQuangNinh.js",
+      "size": 3695407,
+      "url": "js/data-map/ConvertToaDo_TinhQuangNinh.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhQuangNinh.js",
+      "size": 1052283,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhQuangNinh.js"
+    }
+  },
+  "download": "download/TinhQuangNinh.zip",
+  "geojson": "api/maps/TinhQuangNinh.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 969,
+      "name": "Đặc khu Cô Tô",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1005,
+      "name": "Đặc khu Vân Đồn",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1962,
+      "name": "Phường An Sinh",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 951,
+      "name": "Phường Bãi Cháy",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1964,
+      "name": "Phường Bình Khê",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 964,
+      "name": "Phường Cẩm Phả",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 954,
+      "name": "Phường Cao Xanh",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1985,
+      "name": "Phường Cửa Ông",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1980,
+      "name": "Phường Đông Mai",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1963,
+      "name": "Phường Đông Triều",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1983,
+      "name": "Phường Hà An",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 2139,
+      "name": "Phường Hà Lầm",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1968,
+      "name": "Phường Hạ Long",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 953,
+      "name": "Phường Hà Tu",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1981,
+      "name": "Phường Hiệp Hòa",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1966,
+      "name": "Phường Hoàng Quế",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 960,
+      "name": "Phường Hoành Bồ",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 957,
+      "name": "Phường Hồng Gai",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 949,
+      "name": "Phường Liên Hòa",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1965,
+      "name": "Phường Mạo Khê",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 965,
+      "name": "Phường Móng Cái 1",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1975,
+      "name": "Phường Móng Cái 2",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1990,
+      "name": "Phường Móng Cái 3",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 962,
+      "name": "Phường Mông Dương",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 947,
+      "name": "Phường Phong Cốc",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 2490,
+      "name": "Phường Quang Hanh",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1982,
+      "name": "Phường Quảng Yên",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 2491,
+      "name": "Phường Tuần Châu",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1979,
+      "name": "Phường Uông Bí",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1978,
+      "name": "Phường Vàng Danh",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 950,
+      "name": "Phường Việt Hưng",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1977,
+      "name": "Phường Yên Tử",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1997,
+      "name": "Xã Ba Chẽ",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1995,
+      "name": "Xã Bình Liêu",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 971,
+      "name": "Xã Cái Chiên",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1270,
+      "name": "Xã Đầm Hà",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1996,
+      "name": "Xã Điền Xá",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 968,
+      "name": "Xã Đông Ngũ",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 974,
+      "name": "Xã Đường Hoa",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1953,
+      "name": "Xã Hải Hòa",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1955,
+      "name": "Xã Hải Lạng",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1989,
+      "name": "Xã Hải Ninh",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1960,
+      "name": "Xã Hải Sơn",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1958,
+      "name": "Xã Hoành Mô",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 676,
+      "name": "Xã Kỳ Thượng",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1959,
+      "name": "Xã Lục Hồn",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1956,
+      "name": "Xã Lương Minh",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1957,
+      "name": "Xã Quảng Đức",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1984,
+      "name": "Xã Quảng Hà",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1849,
+      "name": "Xã Quảng La",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1859,
+      "name": "Xã Quảng Tân",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1952,
+      "name": "Xã Thống Nhất",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1954,
+      "name": "Xã Tiên Yên",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    },
+    {
+      "id": 1961,
+      "name": "Xã Vĩnh Thực",
+      "kind": "W",
+      "provinceId": 29,
+      "provinceName": "Tỉnh Quảng Ninh"
+    }
+  ]
+}

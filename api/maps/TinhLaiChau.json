@@ -1,0 +1,304 @@
+{
+  "name": "TinhLaiChau",
+  "scope": {
+    "type": "province",
+    "signature": "province:2"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "f6784ee5761849ba0481831a6514a3a16446ed090631539a0fdd83e7228d5bf9",
+  "createdAt": "2026-12-09T03:46:33.059Z",
+  "updatedAt": "2026-12-09T03:46:33.038Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 38,
+  "points": 54354,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhLaiChau.js",
+      "size": 5650846,
+      "url": "js/data-map/TinhLaiChau.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhLaiChau.js",
+      "size": 2493502,
+      "url": "js/data-map/ConvertToaDo_TinhLaiChau.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLaiChau.js",
+      "size": 754496,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLaiChau.js"
+    }
+  },
+  "download": "download/TinhLaiChau.zip",
+  "geojson": "api/maps/TinhLaiChau.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 1124,
+      "name": "Phường Đoàn Kết",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1122,
+      "name": "Phường Tân Phong",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1072,
+      "name": "Xã Bản Bo",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1073,
+      "name": "Xã Bình Lư",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1107,
+      "name": "Xã Bum Nưa",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1129,
+      "name": "Xã Bum Tở",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1085,
+      "name": "Xã Dào San",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1090,
+      "name": "Xã Hồng Thu",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1096,
+      "name": "Xã Hua Bum",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1054,
+      "name": "Xã Khoen On",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1088,
+      "name": "Xã Khổng Lào",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1076,
+      "name": "Xã Khun Há",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1138,
+      "name": "Xã Lê Lợi",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1125,
+      "name": "Xã Mù Cả",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1071,
+      "name": "Xã Mường Khoa",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1602,
+      "name": "Xã Mường Kim",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1135,
+      "name": "Xã Mường Mô",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1112,
+      "name": "Xã Mường Tè",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1061,
+      "name": "Xã Mường Than",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1144,
+      "name": "Xã Nậm Cuổi",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1136,
+      "name": "Xã Nậm Hàng",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1141,
+      "name": "Xã Nậm Mạ",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1063,
+      "name": "Xã Nậm Sỏ",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1091,
+      "name": "Xã Nậm Tăm",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1100,
+      "name": "Xã Pa Tần",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1121,
+      "name": "Xã Pa Ủ",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1062,
+      "name": "Xã Pắc Ta",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1081,
+      "name": "Xã Phong Thổ",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1093,
+      "name": "Xã Pu Sam Cáp",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1087,
+      "name": "Xã Sì Lở Lầu",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1089,
+      "name": "Xã Sìn Hồ",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1077,
+      "name": "Xã Sin Suối Hồ",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1075,
+      "name": "Xã Tả Lèng",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 2098,
+      "name": "Xã Tà Tổng",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1067,
+      "name": "Xã Tân Uyên",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1055,
+      "name": "Xã Than Uyên",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1118,
+      "name": "Xã Thu Lũm",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    },
+    {
+      "id": 1140,
+      "name": "Xã Tủa Sín Chải",
+      "kind": "W",
+      "provinceId": 2,
+      "provinceName": "Tỉnh Lai Châu"
+    }
+  ]
+}

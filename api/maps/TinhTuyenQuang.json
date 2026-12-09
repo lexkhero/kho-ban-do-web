@@ -1,0 +1,906 @@
+{
+  "name": "TinhTuyenQuang",
+  "scope": {
+    "type": "province",
+    "signature": "province:19"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "bf0a3ba423ff8573fa9055f27aa8cca1bd61bb013a462debe418240cbbf3191f",
+  "createdAt": "2026-12-09T03:47:40.835Z",
+  "updatedAt": "2026-12-09T03:47:40.797Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 124,
+  "points": 130758,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhTuyenQuang.js",
+      "size": 13604352,
+      "url": "js/data-map/TinhTuyenQuang.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhTuyenQuang.js",
+      "size": 5993392,
+      "url": "js/data-map/ConvertToaDo_TinhTuyenQuang.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhTuyenQuang.js",
+      "size": 1829884,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhTuyenQuang.js"
+    }
+  },
+  "download": "download/TinhTuyenQuang.zip",
+  "geojson": "api/maps/TinhTuyenQuang.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 1809,
+      "name": "Phường An Tường",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1810,
+      "name": "Phường Bình Thuận",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1601,
+      "name": "Phường Hà Giang 1",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1811,
+      "name": "Phường Hà Giang 2",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1807,
+      "name": "Phường Minh Xuân",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1836,
+      "name": "Phường Mỹ Lâm",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1808,
+      "name": "Phường Nông Tiến",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1782,
+      "name": "Xã Bắc Mê",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1795,
+      "name": "Xã Bắc Quang",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1560,
+      "name": "Xã Bạch Đích",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1788,
+      "name": "Xã Bạch Ngọc",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1565,
+      "name": "Xã Bạch Xa",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1803,
+      "name": "Xã Bản Máy",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1794,
+      "name": "Xã Bằng Hành",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1828,
+      "name": "Xã Bằng Lang",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1545,
+      "name": "Xã Bình An",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1425,
+      "name": "Xã Bình Ca",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1567,
+      "name": "Xã Bình Xa",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1779,
+      "name": "Xã Cán Tỷ",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1819,
+      "name": "Xã Cao Bồ",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1552,
+      "name": "Xã Chiêm Hóa",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 720,
+      "name": "Xã Côn Lôn",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1792,
+      "name": "Xã Đồng Tâm",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1605,
+      "name": "Xã Đông Thọ",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1586,
+      "name": "Xã Đồng Văn",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1831,
+      "name": "Xã Đồng Yên",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1777,
+      "name": "Xã Du Già",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 688,
+      "name": "Xã Đường Hồng",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1589,
+      "name": "Xã Đường Thượng",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1815,
+      "name": "Xã Giáp Trung",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1833,
+      "name": "Xã Hàm Yên",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1798,
+      "name": "Xã Hồ Thầu",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1553,
+      "name": "Xã Hòa An",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1801,
+      "name": "Xã Hoàng Su Phì",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1604,
+      "name": "Xã Hồng Sơn",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1547,
+      "name": "Xã Hồng Thái",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1796,
+      "name": "Xã Hùng An",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 715,
+      "name": "Xã Hùng Đức",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1570,
+      "name": "Xã Hùng Lợi",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1761,
+      "name": "Xã Khâu Vai",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1825,
+      "name": "Xã Khuôn Lùng",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1554,
+      "name": "Xã Kiên Đài",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1813,
+      "name": "Xã Kiến Thiết",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1557,
+      "name": "Xã Kim Bình",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1543,
+      "name": "Xã Lâm Bình",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1600,
+      "name": "Xã Lao Chải",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1793,
+      "name": "Xã Liên Hiệp",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1787,
+      "name": "Xã Linh Hồ",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1577,
+      "name": "Xã Lực Hành",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1606,
+      "name": "Xã Lũng Cú",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1701,
+      "name": "Xã Lũng Phìn",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1778,
+      "name": "Xã Lùng Tám",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1775,
+      "name": "Xã Mậu Duệ",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1760,
+      "name": "Xã Mèo Vạc",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1783,
+      "name": "Xã Minh Ngọc",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1544,
+      "name": "Xã Minh Quang",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1814,
+      "name": "Xã Minh Sơn",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 2450,
+      "name": "Xã Minh Tân",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1581,
+      "name": "Xã Minh Thanh",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1548,
+      "name": "Xã Nà Hang",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1824,
+      "name": "Xã Nấm Dẩn",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1799,
+      "name": "Xã Nậm Dịch",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1780,
+      "name": "Xã Nghĩa Thuận",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1784,
+      "name": "Xã Ngọc Đường",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1818,
+      "name": "Xã Ngọc Long",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1579,
+      "name": "Xã Nhữ Khê",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1762,
+      "name": "Xã Niêm Sơn",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1823,
+      "name": "Xã Pà Vầy Sủ",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1700,
+      "name": "Xã Phố Bảng",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1786,
+      "name": "Xã Phú Linh",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1593,
+      "name": "Xã Phú Lương",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1566,
+      "name": "Xã Phù Lưu",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1804,
+      "name": "Xã Pờ Ly Ngài",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1781,
+      "name": "Xã Quản Bạ",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1827,
+      "name": "Xã Quang Bình",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1817,
+      "name": "Xã Quảng Nguyên",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1587,
+      "name": "Xã Sà Phìn",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1582,
+      "name": "Xã Sơn Dương",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1592,
+      "name": "Xã Sơn Thủy",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1703,
+      "name": "Xã Sơn Vĩ",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1702,
+      "name": "Xã Sủng Máng",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1420,
+      "name": "Xã Tân An",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1574,
+      "name": "Xã Tân Long",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1549,
+      "name": "Xã Tân Mỹ",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1791,
+      "name": "Xã Tân Quang",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1585,
+      "name": "Xã Tân Thanh",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1800,
+      "name": "Xã Tân Tiến",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1580,
+      "name": "Xã Tân Trào",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1797,
+      "name": "Xã Tân Trịnh",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1772,
+      "name": "Xã Tát Ngà",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1573,
+      "name": "Xã Thái Bình",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1569,
+      "name": "Xã Thái Hòa",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1834,
+      "name": "Xã Thái Sơn",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1773,
+      "name": "Xã Thắng Mố",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1802,
+      "name": "Xã Thàng Tín",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1785,
+      "name": "Xã Thanh Thủy",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1590,
+      "name": "Xã Thông Nguyên",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1822,
+      "name": "Xã Thuận Hòa",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 698,
+      "name": "Xã Thượng Lâm",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 721,
+      "name": "Xã Thượng Nông",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1820,
+      "name": "Xã Thượng Sơn",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1024,
+      "name": "Xã Tiên Nguyên",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1830,
+      "name": "Xã Tiên Yên",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1556,
+      "name": "Xã Tri Phú",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1812,
+      "name": "Xã Trung Hà",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1572,
+      "name": "Xã Trung Sơn",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1806,
+      "name": "Xã Trung Thịnh",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1594,
+      "name": "Xã Trường Sinh",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1821,
+      "name": "Xã Tùng Bá",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 700,
+      "name": "Xã Tùng Vài",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1789,
+      "name": "Xã Vị Xuyên",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1790,
+      "name": "Xã Việt Lâm",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1832,
+      "name": "Xã Vĩnh Tuy",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1805,
+      "name": "Xã Xín Mần",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1829,
+      "name": "Xã Xuân Giang",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1575,
+      "name": "Xã Xuân Vân",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 697,
+      "name": "Xã Yên Cường",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 722,
+      "name": "Xã Yên Hoa",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1550,
+      "name": "Xã Yên Lập",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1774,
+      "name": "Xã Yên Minh",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1558,
+      "name": "Xã Yên Nguyên",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1776,
+      "name": "Xã Yên Phú",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1835,
+      "name": "Xã Yên Sơn",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    },
+    {
+      "id": 1826,
+      "name": "Xã Yên Thành",
+      "kind": "W",
+      "provinceId": 19,
+      "provinceName": "Tỉnh Tuyên Quang"
+    }
+  ]
+}

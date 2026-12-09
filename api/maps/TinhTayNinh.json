@@ -1,0 +1,710 @@
+{
+  "name": "TinhTayNinh",
+  "scope": {
+    "type": "province",
+    "signature": "province:17"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "50b1f4b9b79119ac2776e79e19c835196d8618eda557075bdeab2e47e356271b",
+  "createdAt": "2026-12-09T03:47:31.382Z",
+  "updatedAt": "2026-12-09T03:47:31.362Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 96,
+  "points": 41659,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhTayNinh.js",
+      "size": 4351769,
+      "url": "js/data-map/TinhTayNinh.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhTayNinh.js",
+      "size": 1915726,
+      "url": "js/data-map/ConvertToaDo_TinhTayNinh.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhTayNinh.js",
+      "size": 564947,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhTayNinh.js"
+    }
+  },
+  "download": "download/TinhTayNinh.zip",
+  "geojson": "api/maps/TinhTayNinh.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 2203,
+      "name": "Phường An Tịnh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 363,
+      "name": "Phường Bình Minh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 510,
+      "name": "Phường Gia Lộc",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 509,
+      "name": "Phường Gò Dầu",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3202,
+      "name": "Phường Hòa Thành",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 603,
+      "name": "Phường Khánh Hậu",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3194,
+      "name": "Phường Kiến Tường",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 469,
+      "name": "Phường Long An",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1266,
+      "name": "Phường Long Hoa",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 149,
+      "name": "Phường Ninh Thạnh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 602,
+      "name": "Phường Tân An",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 359,
+      "name": "Phường Tân Ninh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 488,
+      "name": "Phường Thanh Điền",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 515,
+      "name": "Phường Trảng Bàng",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 2453,
+      "name": "Xã An Lục Long",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 66,
+      "name": "Xã An Ninh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 480,
+      "name": "Xã Bến Cầu",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 2138,
+      "name": "Xã Bến Lức",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 473,
+      "name": "Xã Bình Đức",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3196,
+      "name": "Xã Bình Hiệp",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3182,
+      "name": "Xã Bình Hòa",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3180,
+      "name": "Xã Bình Thành",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3210,
+      "name": "Xã Cần Đước",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1972,
+      "name": "Xã Cần Giuộc",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3171,
+      "name": "Xã Cầu Khởi",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 81,
+      "name": "Xã Châu Thành",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3184,
+      "name": "Xã Đông Thành",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 2224,
+      "name": "Xã Đức Hòa",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3186,
+      "name": "Xã Đức Huệ",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3207,
+      "name": "Xã Đức Lập",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3167,
+      "name": "Xã Dương Minh Châu",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1263,
+      "name": "Xã Hảo Đước",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3205,
+      "name": "Xã Hậu Nghĩa",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3218,
+      "name": "Xã Hậu Thạnh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 518,
+      "name": "Xã Hiệp Hòa",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 2160,
+      "name": "Xã Hòa Hội",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3209,
+      "name": "Xã Hòa Khánh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1312,
+      "name": "Xã Hưng Điền",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 507,
+      "name": "Xã Hưng Thuận",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1257,
+      "name": "Xã Khánh Hưng",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3164,
+      "name": "Xã Lộc Ninh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1994,
+      "name": "Xã Long Cang",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1267,
+      "name": "Xã Long Chữ",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 547,
+      "name": "Xã Long Hựu",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3204,
+      "name": "Xã Long Thuận",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 2147,
+      "name": "Xã Lương Hòa",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1233,
+      "name": "Xã Mộc Hóa",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 605,
+      "name": "Xã Mỹ An",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 2214,
+      "name": "Xã Mỹ Hạnh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 454,
+      "name": "Xã Mỹ Lệ",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1988,
+      "name": "Xã Mỹ Lộc",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 514,
+      "name": "Xã Mỹ Quý",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 471,
+      "name": "Xã Mỹ Thạnh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 476,
+      "name": "Xã Mỹ Yên",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3190,
+      "name": "Xã Nhơn Hòa Lập",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1224,
+      "name": "Xã Nhơn Ninh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 468,
+      "name": "Xã Nhựt Tảo",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 2439,
+      "name": "Xã Ninh Điền",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 513,
+      "name": "Xã Phước Chỉ",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 306,
+      "name": "Xã Phước Lý",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 508,
+      "name": "Xã Phước Thạnh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1262,
+      "name": "Xã Phước Vinh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 339,
+      "name": "Xã Phước Vĩnh Tây",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 477,
+      "name": "Xã Rạch Kiến",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1282,
+      "name": "Xã Tầm Vu",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1261,
+      "name": "Xã Tân Biên",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3173,
+      "name": "Xã Tân Châu",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1258,
+      "name": "Xã Tân Đông",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 659,
+      "name": "Xã Tân Hòa",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1259,
+      "name": "Xã Tân Hội",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3199,
+      "name": "Xã Tân Hưng",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 592,
+      "name": "Xã Tân Lân",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1260,
+      "name": "Xã Tân Lập",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3178,
+      "name": "Xã Tân Long",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 40,
+      "name": "Xã Tân Phú",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3172,
+      "name": "Xã Tân Tập",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3214,
+      "name": "Xã Tân Tây",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3169,
+      "name": "Xã Tân Thành",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3216,
+      "name": "Xã Tân Thạnh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 467,
+      "name": "Xã Tân Trụ",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 287,
+      "name": "Xã Thạnh Bình",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 501,
+      "name": "Xã Thạnh Đức",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 1239,
+      "name": "Xã Thạnh Hóa",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3176,
+      "name": "Xã Thạnh Lợi",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3188,
+      "name": "Xã Thạnh Phước",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 472,
+      "name": "Xã Thủ Thừa",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3212,
+      "name": "Xã Thuận Mỹ",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 2146,
+      "name": "Xã Trà Vong",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 506,
+      "name": "Xã Truông Mít",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3198,
+      "name": "Xã Tuyên Bình",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3192,
+      "name": "Xã Tuyên Thạnh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3175,
+      "name": "Xã Vàm Cỏ",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3221,
+      "name": "Xã Vĩnh Châu",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 601,
+      "name": "Xã Vĩnh Công",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3200,
+      "name": "Xã Vĩnh Hưng",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    },
+    {
+      "id": 3223,
+      "name": "Xã Vĩnh Thạnh",
+      "kind": "W",
+      "provinceId": 17,
+      "provinceName": "Tỉnh Tây Ninh"
+    }
+  ]
+}

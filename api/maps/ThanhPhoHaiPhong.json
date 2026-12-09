@@ -1,0 +1,836 @@
+{
+  "name": "ThanhPhoHaiPhong",
+  "scope": {
+    "type": "province",
+    "signature": "province:30"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "a7ca8cc321474575251e35e366830c7ca9496560a62f75a2695e24d33e54926f",
+  "createdAt": "2026-12-09T03:48:20.100Z",
+  "updatedAt": "2026-12-09T03:48:20.082Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 114,
+  "points": 46731,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/ThanhPhoHaiPhong.js",
+      "size": 4895273,
+      "url": "js/data-map/ThanhPhoHaiPhong.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_ThanhPhoHaiPhong.js",
+      "size": 2210927,
+      "url": "js/data-map/ConvertToaDo_ThanhPhoHaiPhong.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoHaiPhong.js",
+      "size": 638572,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoHaiPhong.js"
+    }
+  },
+  "download": "download/ThanhPhoHaiPhong.zip",
+  "geojson": "api/maps/ThanhPhoHaiPhong.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 2364,
+      "name": "Đặc Khu Bạch Long Vĩ",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2451,
+      "name": "Đặc Khu Cát Hải",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 434,
+      "name": "Phường Ái Quốc",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 165,
+      "name": "Phường An Biên",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 343,
+      "name": "Phường An Dương",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2636,
+      "name": "Phường An Hải",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 407,
+      "name": "Phường An Phong",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 942,
+      "name": "Phường Bắc An Phụ",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 927,
+      "name": "Phường Bạch Đằng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2645,
+      "name": "Phường Chí Linh",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 435,
+      "name": "Phường Chu Văn An",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 402,
+      "name": "Phường Đồ Sơn",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 907,
+      "name": "Phường Đông Hải",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 406,
+      "name": "Phường Dương Kinh",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2629,
+      "name": "Phường Gia Viên",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2631,
+      "name": "Phường Hải An",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2635,
+      "name": "Phường Hải Dương",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2623,
+      "name": "Phường Hòa Bình",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2627,
+      "name": "Phường Hồng An",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 312,
+      "name": "Phường Hồng Bàng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2634,
+      "name": "Phường Hưng Đạo",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 1992,
+      "name": "Phường Kiến An",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2647,
+      "name": "Phường Kinh Môn",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 1688,
+      "name": "Phường Lê Chân",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2646,
+      "name": "Phường Lê Đại Hành",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2625,
+      "name": "Phường Lê Ích Mộc",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2638,
+      "name": "Phường Lê Thanh Nghị",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 930,
+      "name": "Phường Lưu Kiếm",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2633,
+      "name": "Phường Nam Đồ Sơn",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 424,
+      "name": "Phường Nam Đồng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 1948,
+      "name": "Phường Nam Triệu",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 388,
+      "name": "Phường Ngô Quyền",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2648,
+      "name": "Phường Nguyễn Đại Năng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2134,
+      "name": "Phường Nguyễn Trãi",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 932,
+      "name": "Phường Nhị Chiểu",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2651,
+      "name": "Phường Phạm Sư Mạnh",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2632,
+      "name": "Phường Phù Liễn",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2641,
+      "name": "Phường Tân Hưng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 427,
+      "name": "Phường Thạch Khôi",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 423,
+      "name": "Phường Thành Đông",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 1613,
+      "name": "Phường Thiên Hương",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 925,
+      "name": "Phường Thủy Nguyên",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 440,
+      "name": "Phường Trần Hưng Đạo",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2650,
+      "name": "Phường Trần Liễu",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 946,
+      "name": "Phường Trần Nhân Tông",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2643,
+      "name": "Phường Tứ Minh",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2640,
+      "name": "Phường Việt Hòa",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2652,
+      "name": "Xã An Hưng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2653,
+      "name": "Xã An Khánh",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2659,
+      "name": "Xã An Lão",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2714,
+      "name": "Xã An Phú",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2654,
+      "name": "Xã An Quang",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 583,
+      "name": "Xã An Thành",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2656,
+      "name": "Xã An Trường",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2729,
+      "name": "Xã Bắc Thanh Miện",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 500,
+      "name": "Xã Bình Giang",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 496,
+      "name": "Xã Cẩm Giang",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 495,
+      "name": "Xã Cẩm Giàng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2684,
+      "name": "Xã Chấn Hưng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 565,
+      "name": "Xã Chí Minh",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2723,
+      "name": "Xã Đại Sơn",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 558,
+      "name": "Xã Đường An",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 559,
+      "name": "Xã Gia Lộc",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 414,
+      "name": "Xã Gia Phúc",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2716,
+      "name": "Xã Hà Bắc",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 492,
+      "name": "Xã Hà Đông",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2717,
+      "name": "Xã Hà Nam",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 550,
+      "name": "Xã Hà Tây",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2731,
+      "name": "Xã Hải Hưng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 516,
+      "name": "Xã Hồng Châu",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2711,
+      "name": "Xã Hợp Tiến",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 503,
+      "name": "Xã Hùng Thắng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 498,
+      "name": "Xã Kẻ Sặt",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2727,
+      "name": "Xã Khúc Thừa Dụ",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2669,
+      "name": "Xã Kiến Hải",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2673,
+      "name": "Xã Kiến Hưng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2665,
+      "name": "Xã Kiến Minh",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2662,
+      "name": "Xã Kiến Thụy",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 584,
+      "name": "Xã Kim Thành",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 566,
+      "name": "Xã Lạc Phượng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2735,
+      "name": "Xã Lai Khê",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 494,
+      "name": "Xã Mao Điền",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2708,
+      "name": "Xã Nam An Phụ",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 544,
+      "name": "Xã Nam Sách",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2733,
+      "name": "Xã Nam Thanh Miện",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 491,
+      "name": "Xã Nghi Dương",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2692,
+      "name": "Xã Nguyễn Bỉnh Khiêm",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2725,
+      "name": "Xã Nguyên Giáp",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 579,
+      "name": "Xã Nguyễn Lương Bằng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2726,
+      "name": "Xã Ninh Giang",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 581,
+      "name": "Xã Phú Thái",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2655,
+      "name": "Xã Quyết Thắng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 574,
+      "name": "Xã Tân An",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 562,
+      "name": "Xã Tân Kỳ",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 493,
+      "name": "Xã Tân Minh",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 545,
+      "name": "Xã Thái Tân",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 549,
+      "name": "Xã Thanh Hà",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 517,
+      "name": "Xã Thanh Miện",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2719,
+      "name": "Xã Thượng Hồng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2677,
+      "name": "Xã Tiên Lãng",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2681,
+      "name": "Xã Tiên Minh",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 546,
+      "name": "Xã Trần Phú",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 505,
+      "name": "Xã Trường Tân",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2721,
+      "name": "Xã Tứ Kỳ",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 497,
+      "name": "Xã Tuệ Tĩnh",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 931,
+      "name": "Xã Việt Khê",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 511,
+      "name": "Xã Vĩnh Am",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2688,
+      "name": "Xã Vĩnh Bảo",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2696,
+      "name": "Xã Vĩnh Hải",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2699,
+      "name": "Xã Vĩnh Hòa",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 512,
+      "name": "Xã Vĩnh Lại",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2702,
+      "name": "Xã Vĩnh Thịnh",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 2705,
+      "name": "Xã Vĩnh Thuận",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    },
+    {
+      "id": 560,
+      "name": "Xã Yết Kiêu",
+      "kind": "W",
+      "provinceId": 30,
+      "provinceName": "Thành Phố Hải Phòng"
+    }
+  ]
+}

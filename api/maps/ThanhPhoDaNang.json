@@ -1,0 +1,696 @@
+{
+  "name": "ThanhPhoDaNang",
+  "scope": {
+    "type": "province",
+    "signature": "province:31"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "8838b38bc3b5906e3ae8faf1bda73736a384c29783960ffb98d67b7e5a9cba96",
+  "createdAt": "2026-12-09T03:49:14.465Z",
+  "updatedAt": "2026-12-09T03:49:14.443Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 94,
+  "points": 78291,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/ThanhPhoDaNang.js",
+      "size": 8152076,
+      "url": "js/data-map/ThanhPhoDaNang.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_ThanhPhoDaNang.js",
+      "size": 3612074,
+      "url": "js/data-map/ConvertToaDo_ThanhPhoDaNang.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoDaNang.js",
+      "size": 1080466,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoDaNang.js"
+    }
+  },
+  "download": "download/ThanhPhoDaNang.zip",
+  "geojson": "api/maps/ThanhPhoDaNang.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 3189,
+      "name": "Đặc khu Hoàng Sa",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3203,
+      "name": "Phường An Hải",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3344,
+      "name": "Phường An Khê",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1698,
+      "name": "Phường An Thắng",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3213,
+      "name": "Phường Bàn Thạch",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3346,
+      "name": "Phường Cẩm Lệ",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3215,
+      "name": "Phường Điện Bàn",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1699,
+      "name": "Phường Điện Bàn Bắc",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1697,
+      "name": "Phường Điện Bàn Đông",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3342,
+      "name": "Phường Hải Châu",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 2430,
+      "name": "Phường Hải Vân",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3343,
+      "name": "Phường Hòa Cường",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3208,
+      "name": "Phường Hòa Khánh",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3211,
+      "name": "Phường Hòa Xuân",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3350,
+      "name": "Phường Hội An",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3351,
+      "name": "Phường Hội An Đông",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3352,
+      "name": "Phường Hội An Tây",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3349,
+      "name": "Phường Hương Trà",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1694,
+      "name": "Phường Liên Chiểu",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3345,
+      "name": "Phường Ngũ Hành Sơn",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3348,
+      "name": "Phường Quảng Phú",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3206,
+      "name": "Phường Sơn Trà",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3347,
+      "name": "Phường Tam Kỳ",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1691,
+      "name": "Phường Thanh Khê",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 811,
+      "name": "Xã Avương",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3222,
+      "name": "Xã Bà Nà",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 784,
+      "name": "Xã Bến Giằng",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 809,
+      "name": "Xã Bến Hiên",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1715,
+      "name": "Xã Chiên Đàn",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 792,
+      "name": "Xã Đắc Pring",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 773,
+      "name": "Xã Đại Lộc",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 765,
+      "name": "Xã Điện Bàn Tây",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1742,
+      "name": "Xã Đồng Dương",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 803,
+      "name": "Xã Đông Giang",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1707,
+      "name": "Xã Đức Phú",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1753,
+      "name": "Xã Duy Nghĩa",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 750,
+      "name": "Xã Duy Xuyên",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3354,
+      "name": "Xã Gò Nổi",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 775,
+      "name": "Xã Hà Nha",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 836,
+      "name": "Xã Hiệp Đức",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3220,
+      "name": "Xã Hòa Tiến",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3217,
+      "name": "Xã Hòa Vang",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 813,
+      "name": "Xã Hùng Sơn",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 840,
+      "name": "Xã Khâm Đức",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 793,
+      "name": "Xã La Dêê",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 794,
+      "name": "Xã La Êê",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1717,
+      "name": "Xã Lãnh Ngọc",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 785,
+      "name": "Xã Nam Giang",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 307,
+      "name": "Xã Nam Phước",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 687,
+      "name": "Xã Nam Trà My",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1751,
+      "name": "Xã Nông Sơn",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3224,
+      "name": "Xã Núi Thành",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1716,
+      "name": "Xã Phú Ninh",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 781,
+      "name": "Xã Phú Thuận",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 855,
+      "name": "Xã Phước Chánh",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 852,
+      "name": "Xã Phước Hiệp",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 841,
+      "name": "Xã Phước Năng",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 856,
+      "name": "Xã Phước Thành",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 838,
+      "name": "Xã Phước Trà",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1752,
+      "name": "Xã Quế Phước",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1749,
+      "name": "Xã Quế Sơn",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3226,
+      "name": "Xã Quế Sơn Trung",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1386,
+      "name": "Xã Sơn Cẩm Hà",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 806,
+      "name": "Xã Sông Kôn",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 802,
+      "name": "Xã Sông Vàng",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 686,
+      "name": "Xã Tam Anh",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3201,
+      "name": "Xã Tam Hải",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1706,
+      "name": "Xã Tam Mỹ",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1712,
+      "name": "Xã Tam Xuân",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 713,
+      "name": "Xã Tân Hiệp",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 812,
+      "name": "Xã Tây Giang",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1714,
+      "name": "Xã Tây Hồ",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1738,
+      "name": "Xã Thăng An",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1736,
+      "name": "Xã Thăng Bình",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1740,
+      "name": "Xã Thăng Điền",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1741,
+      "name": "Xã Thăng Phú",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3353,
+      "name": "Xã Thăng Trường",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1719,
+      "name": "Xã Thạnh Bình",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 782,
+      "name": "Xã Thạnh Mỹ",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 751,
+      "name": "Xã Thu Bồn",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 776,
+      "name": "Xã Thượng Đức",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1718,
+      "name": "Xã Tiên Phước",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 218,
+      "name": "Xã Trà Đốc",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1722,
+      "name": "Xã Trà Giáp",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1729,
+      "name": "Xã Trà Leng",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1721,
+      "name": "Xã Trà Liên",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1728,
+      "name": "Xã Trà Linh",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1563,
+      "name": "Xã Trà My",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1723,
+      "name": "Xã Trà Tân",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1726,
+      "name": "Xã Trà Tập",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1727,
+      "name": "Xã Trà Vân",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 837,
+      "name": "Xã Việt An",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 3355,
+      "name": "Xã Vu Gia",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    },
+    {
+      "id": 1750,
+      "name": "Xã Xuân Phú",
+      "kind": "W",
+      "provinceId": 31,
+      "provinceName": "Thành Phố Đà Nẵng"
+    }
+  ]
+}

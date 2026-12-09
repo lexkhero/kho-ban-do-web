@@ -1,0 +1,731 @@
+{
+  "name": "TinhBacNinh",
+  "scope": {
+    "type": "province",
+    "signature": "province:20"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "84d5a68ff0196041bb3457887019bb45be9452f7295655400abd43fb697ab85a",
+  "createdAt": "2026-12-09T03:47:45.691Z",
+  "updatedAt": "2026-12-09T03:47:45.673Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 99,
+  "points": 64225,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhBacNinh.js",
+      "size": 6693781,
+      "url": "js/data-map/TinhBacNinh.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhBacNinh.js",
+      "size": 2948117,
+      "url": "js/data-map/ConvertToaDo_TinhBacNinh.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhBacNinh.js",
+      "size": 878947,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhBacNinh.js"
+    }
+  },
+  "download": "download/TinhBacNinh.zip",
+  "geojson": "api/maps/TinhBacNinh.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 114,
+      "name": "Phường Bắc Giang",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2606,
+      "name": "Phường Bồng Lai",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2608,
+      "name": "Phường Cảnh Thụy",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 349,
+      "name": "Phường Chũ",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 115,
+      "name": "Phường Đa Mai",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2602,
+      "name": "Phường Đào Viên",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2588,
+      "name": "Phường Đồng Nguyên",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2584,
+      "name": "Phường Hạp Lĩnh",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2581,
+      "name": "Phường Kinh Bắc",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2592,
+      "name": "Phường Mão Điền",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2585,
+      "name": "Phường Nam Sơn",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 111,
+      "name": "Phường Nếnh",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2599,
+      "name": "Phường Nhân Hòa",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 318,
+      "name": "Phường Ninh Xá",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 3339,
+      "name": "Phường Phù Khê",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2597,
+      "name": "Phường Phương Liễu",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 106,
+      "name": "Phường Phượng Sơn",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2594,
+      "name": "Phường Quế Võ",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 3335,
+      "name": "Phường Song Liễu",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2586,
+      "name": "Phường Tam Sơn",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 371,
+      "name": "Phường Tân An",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 118,
+      "name": "Phường Tân Tiến",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2590,
+      "name": "Phường Thuận Thành",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 116,
+      "name": "Phường Tiền Phong",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2609,
+      "name": "Phường Trạm Lộ",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 3336,
+      "name": "Phường Trí Quả",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 107,
+      "name": "Phường Tự Lạn",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 3338,
+      "name": "Phường Từ Sơn",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 113,
+      "name": "Phường Vân Hà",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 110,
+      "name": "Phường Việt Yên",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2582,
+      "name": "Phường Võ Cường",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2583,
+      "name": "Phường Vũ Ninh",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 117,
+      "name": "Phường Yên Dũng",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 1998,
+      "name": "Xã An Lạc",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 83,
+      "name": "Xã Bắc Lũng",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2005,
+      "name": "Xã Bảo Đài",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 77,
+      "name": "Xã Biển Động",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2001,
+      "name": "Xã Biên Sơn",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 1910,
+      "name": "Xã Bố Hạ",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 372,
+      "name": "Xã Cẩm Lý",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2615,
+      "name": "Xã Cao Đức",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 47,
+      "name": "Xã Chi Lăng",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 3337,
+      "name": "Xã Đại Đồng",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2580,
+      "name": "Xã Đại Lai",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2000,
+      "name": "Xã Đại Sơn",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 79,
+      "name": "Xã Đèo Gia",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 71,
+      "name": "Xã Đông Cứu",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2007,
+      "name": "Xã Đồng Kỳ",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2004,
+      "name": "Xã Đông Phú",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2621,
+      "name": "Xã Đồng Việt",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 1951,
+      "name": "Xã Dương Hưu",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 283,
+      "name": "Xã Gia Bình",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 58,
+      "name": "Xã Hiệp Hòa",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2055,
+      "name": "Xã Hoàng Vân",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2054,
+      "name": "Xã Hợp Thịnh",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2006,
+      "name": "Xã Kép",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 1901,
+      "name": "Xã Kiên Lao",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 352,
+      "name": "Xã Lâm Thao",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 84,
+      "name": "Xã Lạng Giang",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 277,
+      "name": "Xã Liên Bão",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 56,
+      "name": "Xã Lục Nam",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 78,
+      "name": "Xã Lục Ngạn",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 1949,
+      "name": "Xã Lục Sơn",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 72,
+      "name": "Xã Lương Tài",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 88,
+      "name": "Xã Mỹ Thái",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 80,
+      "name": "Xã Nam Dương",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 373,
+      "name": "Xã Nghĩa Phương",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2056,
+      "name": "Xã Ngọc Thiện",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 95,
+      "name": "Xã Nhã Nam",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2579,
+      "name": "Xã Nhân Thắng",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2578,
+      "name": "Xã Phật Tích",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2618,
+      "name": "Xã Phù Lãng",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 57,
+      "name": "Xã Phúc Hòa",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2057,
+      "name": "Xã Quang Trung",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 727,
+      "name": "Xã Sa Lý",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 73,
+      "name": "Xã Sơn Động",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2003,
+      "name": "Xã Sơn Hải",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2575,
+      "name": "Xã Tam Đa",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 1732,
+      "name": "Xã Tam Giang",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2058,
+      "name": "Xã Tam Tiến",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2577,
+      "name": "Xã Tân Chi",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 89,
+      "name": "Xã Tân Dĩnh",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2002,
+      "name": "Xã Tân Sơn",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 92,
+      "name": "Xã Tân Yên",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 1950,
+      "name": "Xã Tây Yên Tử",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2576,
+      "name": "Xã Tiên Du",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 90,
+      "name": "Xã Tiên Lục",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 353,
+      "name": "Xã Trung Chính",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2612,
+      "name": "Xã Trung Kênh",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2135,
+      "name": "Xã Trường Sơn",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 261,
+      "name": "Xã Tuấn Đạo",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 3340,
+      "name": "Xã Văn Môn",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 1999,
+      "name": "Xã Vân Sơn",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 702,
+      "name": "Xã Xuân Cẩm",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2059,
+      "name": "Xã Xuân Lương",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 76,
+      "name": "Xã Yên Định",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2573,
+      "name": "Xã Yên Phong",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 91,
+      "name": "Xã Yên Thế",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    },
+    {
+      "id": 2574,
+      "name": "Xã Yên Trung",
+      "kind": "W",
+      "provinceId": 20,
+      "provinceName": "Tỉnh Bắc Ninh"
+    }
+  ]
+}

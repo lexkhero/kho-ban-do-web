@@ -1,0 +1,682 @@
+{
+  "name": "TinhThaiNguyen",
+  "scope": {
+    "type": "province",
+    "signature": "province:21"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "2b48d441d6e6ecbbaa97ae244fb63adf4ae0bff3fcac0cabe6f48fe85d5f0f89",
+  "createdAt": "2026-12-09T03:47:50.601Z",
+  "updatedAt": "2026-12-09T03:47:50.574Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 92,
+  "points": 95330,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhThaiNguyen.js",
+      "size": 9918943,
+      "url": "js/data-map/TinhThaiNguyen.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhThaiNguyen.js",
+      "size": 4370994,
+      "url": "js/data-map/ConvertToaDo_TinhThaiNguyen.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhThaiNguyen.js",
+      "size": 1299889,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhThaiNguyen.js"
+    }
+  },
+  "download": "download/TinhThaiNguyen.zip",
+  "geojson": "api/maps/TinhThaiNguyen.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 2136,
+      "name": "Phường Bá Xuyên",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 988,
+      "name": "Phường Bắc Kạn",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 977,
+      "name": "Phường Bách Quang",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 987,
+      "name": "Phường Đức Xuân",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2131,
+      "name": "Phường Gia Sàng",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2129,
+      "name": "Phường Linh Sơn",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2128,
+      "name": "Phường Phan Đình Phùng",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 978,
+      "name": "Phường Phổ Yên",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 728,
+      "name": "Phường Phúc Thuận",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2133,
+      "name": "Phường Quan Triều",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2132,
+      "name": "Phường Quyết Thắng",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1904,
+      "name": "Phường Sông Công",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2130,
+      "name": "Phường Tích Lương",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 986,
+      "name": "Phường Trung Thành",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 985,
+      "name": "Phường Vạn Xuân",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2095,
+      "name": "Xã An Khánh",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1471,
+      "name": "Xã Ba Bể",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2116,
+      "name": "Xã Bạch Thông",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 689,
+      "name": "Xã Bằng Thành",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 996,
+      "name": "Xã Bằng Vân",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1417,
+      "name": "Xã Bình Thành",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1501,
+      "name": "Xã Bình Yên",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2114,
+      "name": "Xã Cẩm Giàng",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 696,
+      "name": "Xã Cao Minh",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2111,
+      "name": "Xã Chợ Đồn",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1913,
+      "name": "Xã Chợ Mới",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2103,
+      "name": "Xã Chợ Rã",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2121,
+      "name": "Xã Côn Minh",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1914,
+      "name": "Xã Cường Lợi",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2070,
+      "name": "Xã Đại Phúc",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2093,
+      "name": "Xã Đại Từ",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2078,
+      "name": "Xã Dân Tiến",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1903,
+      "name": "Xã Điềm Thụy",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1499,
+      "name": "Xã Định Hóa",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2088,
+      "name": "Xã Đồng Hỷ",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2105,
+      "name": "Xã Đồng Phúc",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1516,
+      "name": "Xã Đức Lương",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2107,
+      "name": "Xã Hiệp Lực",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2087,
+      "name": "Xã Hợp Thành",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2101,
+      "name": "Xã Kha Sơn",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2074,
+      "name": "Xã Kim Phượng",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1532,
+      "name": "Xã La Bằng",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2081,
+      "name": "Xã La Hiên",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 975,
+      "name": "Xã Lam Vỹ",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2106,
+      "name": "Xã Nà Phặc",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2119,
+      "name": "Xã Na Rì",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1486,
+      "name": "Xã Nam Cường",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1856,
+      "name": "Xã Nam Hòa",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 994,
+      "name": "Xã Ngân Sơn",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1498,
+      "name": "Xã Nghĩa Tá",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1003,
+      "name": "Xã Nghiên Loan",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2079,
+      "name": "Xã Nghinh Tường",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2117,
+      "name": "Xã Phong Quang",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2097,
+      "name": "Xã Phú Bình",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1506,
+      "name": "Xã Phú Đình",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 976,
+      "name": "Xã Phú Lạc",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2084,
+      "name": "Xã Phú Lương",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2094,
+      "name": "Xã Phú Thịnh",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2113,
+      "name": "Xã Phủ Thông",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1520,
+      "name": "Xã Phú Xuyên",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1000,
+      "name": "Xã Phúc Lộc",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2073,
+      "name": "Xã Phượng Tiến",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 729,
+      "name": "Xã Quân Chu",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2110,
+      "name": "Xã Quảng Bạch",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2089,
+      "name": "Xã Quang Sơn",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2127,
+      "name": "Xã Sảng Mộc",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2069,
+      "name": "Xã Tân Cương",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2102,
+      "name": "Xã Tân Khánh",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2123,
+      "name": "Xã Tân Kỳ",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2100,
+      "name": "Xã Tân Thành",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2080,
+      "name": "Xã Thần Sa",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2071,
+      "name": "Xã Thành Công",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2124,
+      "name": "Xã Thanh Mai",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2125,
+      "name": "Xã Thanh Thịnh",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2104,
+      "name": "Xã Thượng Minh",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 993,
+      "name": "Xã Thượng Quan",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2090,
+      "name": "Xã Trại Cau",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2120,
+      "name": "Xã Trần Phú",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1912,
+      "name": "Xã Tràng Xá",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2072,
+      "name": "Xã Trung Hội",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2091,
+      "name": "Xã Văn Hán",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2118,
+      "name": "Xã Văn Lang",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2092,
+      "name": "Xã Văn Lăng",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2096,
+      "name": "Xã Vạn Phú",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2115,
+      "name": "Xã Vĩnh Thông",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1870,
+      "name": "Xã Võ Nhai",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2085,
+      "name": "Xã Vô Tranh",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2122,
+      "name": "Xã Xuân Dương",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2126,
+      "name": "Xã Yên Bình",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2112,
+      "name": "Xã Yên Phong",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 1493,
+      "name": "Xã Yên Thịnh",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    },
+    {
+      "id": 2086,
+      "name": "Xã Yên Trạch",
+      "kind": "W",
+      "provinceId": 21,
+      "provinceName": "Tỉnh Thái Nguyên"
+    }
+  ]
+}

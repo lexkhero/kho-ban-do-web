@@ -1,0 +1,983 @@
+{
+  "name": "TinhGiaLai",
+  "scope": {
+    "type": "province",
+    "signature": "province:8"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "6071f26b287ba344b98f8f1086605efbb35ea1b697a715045e00c17418815e39",
+  "createdAt": "2026-12-09T03:46:53.906Z",
+  "updatedAt": "2026-12-09T03:46:53.866Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 135,
+  "points": 151043,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhGiaLai.js",
+      "size": 15718376,
+      "url": "js/data-map/TinhGiaLai.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhGiaLai.js",
+      "size": 6950704,
+      "url": "js/data-map/ConvertToaDo_TinhGiaLai.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhGiaLai.js",
+      "size": 2129790,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhGiaLai.js"
+    }
+  },
+  "download": "download/TinhGiaLai.zip",
+  "geojson": "api/maps/TinhGiaLai.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 1099,
+      "name": "Phường An Bình",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1098,
+      "name": "Phường An Khê",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 913,
+      "name": "Phường An Nhơn",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1078,
+      "name": "Phường An Nhơn Bắc",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1074,
+      "name": "Phường An Nhơn Đông",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 484,
+      "name": "Phường An Nhơn Nam",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1097,
+      "name": "Phường An Phú",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 656,
+      "name": "Phường Ayun Pa",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1070,
+      "name": "Phường Bình Định",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1079,
+      "name": "Phường Bồng Sơn",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1095,
+      "name": "Phường Diên Hồng",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1080,
+      "name": "Phường Hoài Nhơn",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 759,
+      "name": "Phường Hoài Nhơn Bắc",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1082,
+      "name": "Phường Hoài Nhơn Đông",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1084,
+      "name": "Phường Hoài Nhơn Nam",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1083,
+      "name": "Phường Hoài Nhơn Tây",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1092,
+      "name": "Phường Hội Phú",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1086,
+      "name": "Phường Pleiku",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1065,
+      "name": "Phường Quy Nhơn",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1069,
+      "name": "Phường Quy Nhơn Bắc",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 2366,
+      "name": "Phường Quy Nhơn Đông",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1068,
+      "name": "Phường Quy Nhơn Nam",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1066,
+      "name": "Phường Quy Nhơn Tây",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 655,
+      "name": "Phường Tam Quan",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1094,
+      "name": "Phường Thống Nhất",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 897,
+      "name": "Xã Al Bá",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 929,
+      "name": "Xã Ân Hảo",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 944,
+      "name": "Xã An Hòa",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 945,
+      "name": "Xã An Lão",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 894,
+      "name": "Xã An Lương",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1768,
+      "name": "Xã An Nhơn Tây",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 952,
+      "name": "Xã An Toàn",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 926,
+      "name": "Xã Ân Tường",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 948,
+      "name": "Xã An Vinh",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 787,
+      "name": "Xã Ayun",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 790,
+      "name": "Xã Bàu Cạn",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 955,
+      "name": "Xã Biển Hồ",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 755,
+      "name": "Xã Bình An",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 895,
+      "name": "Xã Bình Dương",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 905,
+      "name": "Xã Bình Hiệp",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 86,
+      "name": "Xã Bình Khê",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 904,
+      "name": "Xã Bình Phú",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 973,
+      "name": "Xã Bờ Ngoong",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 935,
+      "name": "Xã Canh Liên",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 934,
+      "name": "Xã Canh Vinh",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1596,
+      "name": "Xã Cát Tiến",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1025,
+      "name": "Xã Chơ Long",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1029,
+      "name": "Xã Chư A Thai",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1021,
+      "name": "Xã Chư Krey",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 756,
+      "name": "Xã Chư Păh",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 961,
+      "name": "Xã Chư Prông",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 911,
+      "name": "Xã Chư Pưh",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 972,
+      "name": "Xã Chư Sê",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 365,
+      "name": "Xã Cửu An",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1041,
+      "name": "Xã Đak Đoa",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 995,
+      "name": "Xã Đak Pơ",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 482,
+      "name": "Xã Đak Rong",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1045,
+      "name": "Xã Đak Sơmei",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 757,
+      "name": "Xã Đăk Song",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 888,
+      "name": "Xã Đề Gi",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1059,
+      "name": "Xã Đức Cơ",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 956,
+      "name": "Xã Gào",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 890,
+      "name": "Xã Hòa Hội",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 916,
+      "name": "Xã Hoài Ân",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 892,
+      "name": "Xã Hội Sơn",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1050,
+      "name": "Xã Hra",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1043,
+      "name": "Xã Ia Băng",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 963,
+      "name": "Xã Ia Boòng",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1103,
+      "name": "Xã Ia Chia",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1060,
+      "name": "Xã Ia Dơk",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1104,
+      "name": "Xã Ia Dom",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1038,
+      "name": "Xã Ia Dreh",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1056,
+      "name": "Xã Ia Grai",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1030,
+      "name": "Xã Ia Hiao",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 990,
+      "name": "Xã Ia Hrú",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1058,
+      "name": "Xã Ia Hrung",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 958,
+      "name": "Xã Ia Khươl",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 843,
+      "name": "Xã Ia Ko",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1057,
+      "name": "Xã Ia Krái",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1064,
+      "name": "Xã Ia Krêl",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 966,
+      "name": "Xã Ia Lâu",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 989,
+      "name": "Xã Ia Le",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 684,
+      "name": "Xã Ia Ly",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1108,
+      "name": "Xã Ia Mơ",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1105,
+      "name": "Xã Ia Nan",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1102,
+      "name": "Xã Ia O",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 912,
+      "name": "Xã Ia Pa",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 959,
+      "name": "Xã Ia Phí",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 967,
+      "name": "Xã Ia Pia",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1106,
+      "name": "Xã Ia Pnôn",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1101,
+      "name": "Xã Ia Púch",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1026,
+      "name": "Xã Ia Rbol",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1039,
+      "name": "Xã Ia Rsai",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 786,
+      "name": "Xã Ia Sao",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 970,
+      "name": "Xã Ia Tôr",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1036,
+      "name": "Xã Ia Tul",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 999,
+      "name": "Xã Kbang",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1044,
+      "name": "Xã KDang",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 910,
+      "name": "Xã Kim Sơn",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1049,
+      "name": "Xã Kon Chiêng",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1042,
+      "name": "Xã Kon Gang",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1001,
+      "name": "Xã Kông Bơ La",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1017,
+      "name": "Xã Kông Chro",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 2448,
+      "name": "Xã Krong",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1048,
+      "name": "Xã Lơ Pang",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 758,
+      "name": "Xã Mang Yang",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1771,
+      "name": "Xã Ngô Mây",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 62,
+      "name": "Xã Nhơn Châu",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1769,
+      "name": "Xã Phù Cát",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 893,
+      "name": "Xã Phù Mỹ",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 918,
+      "name": "Xã Phù Mỹ Bắc",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 896,
+      "name": "Xã Phù Mỹ Đông",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 899,
+      "name": "Xã Phù Mỹ Nam",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 898,
+      "name": "Xã Phù Mỹ Tây",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1028,
+      "name": "Xã Phú Thiện",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1037,
+      "name": "Xã Phú Túc",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1033,
+      "name": "Xã Pờ Tó",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1008,
+      "name": "Xã Sơn Lang",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1022,
+      "name": "Xã SRó",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 903,
+      "name": "Xã Tây Sơn",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1002,
+      "name": "Xã Tơ Tung",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 900,
+      "name": "Xã Tuy Phước",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 748,
+      "name": "Xã Tuy Phước Bắc",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 901,
+      "name": "Xã Tuy Phước Đông",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 902,
+      "name": "Xã Tuy Phước Tây",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 483,
+      "name": "Xã Uar",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 933,
+      "name": "Xã Vân Canh",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 928,
+      "name": "Xã Vạn Đức",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 364,
+      "name": "Xã Vĩnh Quang",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 943,
+      "name": "Xã Vĩnh Sơn",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 93,
+      "name": "Xã Vĩnh Thạnh",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 936,
+      "name": "Xã Vĩnh Thịnh",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1770,
+      "name": "Xã Xuân An",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 998,
+      "name": "Xã Ya Hội",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    },
+    {
+      "id": 1020,
+      "name": "Xã Ya Ma",
+      "kind": "W",
+      "provinceId": 8,
+      "provinceName": "Tỉnh Gia Lai"
+    }
+  ]
+}

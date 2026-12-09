@@ -1,0 +1,563 @@
+{
+  "name": "TinhSonLa",
+  "scope": {
+    "type": "province",
+    "signature": "province:16"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "463df8ae808347eca4fd5fbf6655ece6eab02c911edc1bdb794e5d76e6beed28",
+  "createdAt": "2026-12-09T03:47:28.141Z",
+  "updatedAt": "2026-12-09T03:47:28.111Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 75,
+  "points": 71232,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhSonLa.js",
+      "size": 7413621,
+      "url": "js/data-map/TinhSonLa.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhSonLa.js",
+      "size": 3272934,
+      "url": "js/data-map/ConvertToaDo_TinhSonLa.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhSonLa.js",
+      "size": 996562,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhSonLa.js"
+    }
+  },
+  "download": "download/TinhSonLa.zip",
+  "geojson": "api/maps/TinhSonLa.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 2185,
+      "name": "Phường Chiềng An",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2177,
+      "name": "Phường Chiềng Cơi",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2154,
+      "name": "Phường Chiềng Sinh",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2155,
+      "name": "Phường Mộc Châu",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2505,
+      "name": "Phường Mộc Sơn",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2507,
+      "name": "Phường Thảo Nguyên",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2184,
+      "name": "Phường Tô Hiệu",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 46,
+      "name": "Phường Vân Sơn",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2210,
+      "name": "Xã Bắc Yên",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1151,
+      "name": "Xã Bình Thuận",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1159,
+      "name": "Xã Bó Sinh",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2218,
+      "name": "Xã Chiềng Hặc",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1852,
+      "name": "Xã Chiềng Hoa",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2174,
+      "name": "Xã Chiềng Khoong",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2172,
+      "name": "Xã Chiềng Khương",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 37,
+      "name": "Xã Chiềng La",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1046,
+      "name": "Xã Chiềng Lao",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2221,
+      "name": "Xã Chiềng Mai",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2152,
+      "name": "Xã Chiềng Mung",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2503,
+      "name": "Xã Chiềng Sại",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2182,
+      "name": "Xã Chiềng Sơ",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2193,
+      "name": "Xã Chiềng Sơn",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2171,
+      "name": "Xã Chiềng Sung",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2199,
+      "name": "Xã Co Mạ",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2189,
+      "name": "Xã Đoàn Kết",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 43,
+      "name": "Xã Gia Phù",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 937,
+      "name": "Xã Huổi Một",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2215,
+      "name": "Xã Kim Bon",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1154,
+      "name": "Xã Long Hẹ",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2219,
+      "name": "Xã Lóng Phiêng",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2190,
+      "name": "Xã Lóng Sập",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2222,
+      "name": "Xã Mai Sơn",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1319,
+      "name": "Xã Muổi Nọi",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1155,
+      "name": "Xã Mường Bám",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 708,
+      "name": "Xã Mường Bang",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2201,
+      "name": "Xã Mường Bú",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2161,
+      "name": "Xã Mường Chanh",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1146,
+      "name": "Xã Mường Chiên",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1845,
+      "name": "Xã Mường Cơi",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1153,
+      "name": "Xã Mường É",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1148,
+      "name": "Xã Mường Giôn",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2173,
+      "name": "Xã Mường Hung",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 39,
+      "name": "Xã Mường Khiêng",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2200,
+      "name": "Xã Mường La",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1160,
+      "name": "Xã Mường Lầm",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 55,
+      "name": "Xã Mường Lạn",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1169,
+      "name": "Xã Mường Lèo",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2501,
+      "name": "Xã Mường Sại",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 38,
+      "name": "Xã Nậm Lầu",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2175,
+      "name": "Xã Nậm Ty",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1860,
+      "name": "Xã Ngọc Chiến",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2213,
+      "name": "Xã Pắc Ngà",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2153,
+      "name": "Xã Phiêng Cằm",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 979,
+      "name": "Xã Phiêng Khoài",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2151,
+      "name": "Xã Phiêng Pằn",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 42,
+      "name": "Xã Phù Yên",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1162,
+      "name": "Xã Púng Bánh",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1150,
+      "name": "Xã Quỳnh Nhai",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 710,
+      "name": "Xã Song Khủa",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2165,
+      "name": "Xã Sông Mã",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2183,
+      "name": "Xã Sốp Cộp",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1846,
+      "name": "Xã Suối Tọ",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2164,
+      "name": "Xã Tà Hộc",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2208,
+      "name": "Xã Tạ Khoa",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1847,
+      "name": "Xã Tà Xùa",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 709,
+      "name": "Xã Tân Phong",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2508,
+      "name": "Xã Tân Yên",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 36,
+      "name": "Xã Thuận Châu",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2195,
+      "name": "Xã Tô Múa",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2216,
+      "name": "Xã Tường Hạ",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 718,
+      "name": "Xã Vân Hồ",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 1848,
+      "name": "Xã Xím Vàng",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 683,
+      "name": "Xã Xuân Nha",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2217,
+      "name": "Xã Yên Châu",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    },
+    {
+      "id": 2220,
+      "name": "Xã Yên Sơn",
+      "kind": "W",
+      "provinceId": 16,
+      "provinceName": "Tỉnh Sơn La"
+    }
+  ]
+}

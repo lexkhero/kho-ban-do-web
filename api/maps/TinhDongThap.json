@@ -1,0 +1,752 @@
+{
+  "name": "TinhDongThap",
+  "scope": {
+    "type": "province",
+    "signature": "province:27"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "d3e614166fe3d8c465c977d23888994e0815a10cfd75c5a3ca6cfbba8db81bfa",
+  "createdAt": "2026-12-09T03:48:09.231Z",
+  "updatedAt": "2026-12-09T03:48:09.221Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 102,
+  "points": 27826,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhDongThap.js",
+      "size": 2918292,
+      "url": "js/data-map/TinhDongThap.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhDongThap.js",
+      "size": 1283449,
+      "url": "js/data-map/ConvertToaDo_TinhDongThap.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhDongThap.js",
+      "size": 386589,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhDongThap.js"
+    }
+  },
+  "download": "download/TinhDongThap.zip",
+  "geojson": "api/maps/TinhDongThap.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 3013,
+      "name": "Phường An Bình",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2927,
+      "name": "Phường Bình Xuân",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 1168,
+      "name": "Phường Cai Lậy",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3033,
+      "name": "Phường Cao Lãnh",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3024,
+      "name": "Phường Đạo Thạnh",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3028,
+      "name": "Phường Gò Công",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3031,
+      "name": "Phường Hồng Ngự",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3030,
+      "name": "Phường Long Thuận",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3029,
+      "name": "Phường Mỹ Ngãi",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3025,
+      "name": "Phường Mỹ Phong",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 941,
+      "name": "Phường Mỹ Phước Tây",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2649,
+      "name": "Phường Mỹ Tho",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3032,
+      "name": "Phường Mỹ Trà",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3035,
+      "name": "Phường Nhị Quý",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 336,
+      "name": "Phường Sa Đéc",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2929,
+      "name": "Phường Sơn Qui",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 1012,
+      "name": "Phường Thanh Hòa",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2668,
+      "name": "Phường Thới Sơn",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3027,
+      "name": "Phường Thường Lạc",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3026,
+      "name": "Phường Trung An",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 311,
+      "name": "Xã An Hòa",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2680,
+      "name": "Xã An Hữu",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2614,
+      "name": "Xã An Long",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2986,
+      "name": "Xã An Phước",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3018,
+      "name": "Xã An Thạnh Thủy",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2990,
+      "name": "Xã Ba Sao",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3006,
+      "name": "Xã Bình Hàng Trung",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3037,
+      "name": "Xã Bình Ninh",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2983,
+      "name": "Xã Bình Phú",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2995,
+      "name": "Xã Bình Thành",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2885,
+      "name": "Xã Bình Trưng",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2676,
+      "name": "Xã Cái Bè",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2877,
+      "name": "Xã Châu Thành",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3017,
+      "name": "Xã Chợ Gạo",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2988,
+      "name": "Xã Đốc Binh Kiều",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2912,
+      "name": "Xã Đồng Sơn",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3023,
+      "name": "Xã Gia Thuận",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2918,
+      "name": "Xã Gò Công Đông",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3011,
+      "name": "Xã Hậu Mỹ",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3040,
+      "name": "Xã Hiệp Đức",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2996,
+      "name": "Xã Hòa Long",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3005,
+      "name": "Xã Hội Cư",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3015,
+      "name": "Xã Hưng Thạnh",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3038,
+      "name": "Xã Kim Sơn",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 1521,
+      "name": "Xã Lai Vung",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 1531,
+      "name": "Xã Lấp Vò",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3019,
+      "name": "Xã Long Bình",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2882,
+      "name": "Xã Long Định",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3016,
+      "name": "Xã Long Hưng",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 309,
+      "name": "Xã Long Khánh",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 310,
+      "name": "Xã Long Phú Thuận",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2985,
+      "name": "Xã Long Tiên",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2889,
+      "name": "Xã Lương Hòa Lạc",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2992,
+      "name": "Xã Mỹ An Hưng",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 362,
+      "name": "Xã Mỹ Đức Tây",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3007,
+      "name": "Xã Mỹ Hiệp",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3003,
+      "name": "Xã Mỹ Lợi",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2981,
+      "name": "Xã Mỹ Quí",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3008,
+      "name": "Xã Mỹ Thành",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3010,
+      "name": "Xã Mỹ Thiện",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3004,
+      "name": "Xã Mỹ Thọ",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2887,
+      "name": "Xã Mỹ Tịnh An",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3039,
+      "name": "Xã Ngũ Hiệp",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3041,
+      "name": "Xã Phong Hòa",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3002,
+      "name": "Xã Phong Mỹ",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2993,
+      "name": "Xã Phú Cường",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2687,
+      "name": "Xã Phú Hựu",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2915,
+      "name": "Xã Phú Thành",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2989,
+      "name": "Xã Phú Thọ",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3001,
+      "name": "Xã Phương Thịnh",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2987,
+      "name": "Xã Tam Nông",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3022,
+      "name": "Xã Tân Điền",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2925,
+      "name": "Xã Tân Đông",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2998,
+      "name": "Xã Tân Dương",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2984,
+      "name": "Xã Tân Hộ Cơ",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2922,
+      "name": "Xã Tân Hòa",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2982,
+      "name": "Xã Tân Hồng",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2875,
+      "name": "Xã Tân Hương",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2994,
+      "name": "Xã Tân Khánh Trung",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2620,
+      "name": "Xã Tân Long",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2691,
+      "name": "Xã Tân Nhuận Đông",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3009,
+      "name": "Xã Tân Phú",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2639,
+      "name": "Xã Tân Phú Đông",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2695,
+      "name": "Xã Tân Phú Trung",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2869,
+      "name": "Xã Tân Phước 1",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2872,
+      "name": "Xã Tân Phước 2",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3014,
+      "name": "Xã Tân Phước 3",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 185,
+      "name": "Xã Tân Thành",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 313,
+      "name": "Xã Tân Thạnh",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2644,
+      "name": "Xã Tân Thới",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2895,
+      "name": "Xã Tân Thuận Bình",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2617,
+      "name": "Xã Thanh Bình",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3000,
+      "name": "Xã Thanh Hưng",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2642,
+      "name": "Xã Thanh Mỹ",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3012,
+      "name": "Xã Thạnh Phú",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2997,
+      "name": "Xã Tháp Mười",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 156,
+      "name": "Xã Thường Phước",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2991,
+      "name": "Xã Tràm Chim",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2999,
+      "name": "Xã Trường Xuân",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2901,
+      "name": "Xã Vĩnh Bình",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 3020,
+      "name": "Xã Vĩnh Hựu",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    },
+    {
+      "id": 2672,
+      "name": "Xã Vĩnh Kim",
+      "kind": "W",
+      "provinceId": 27,
+      "provinceName": "Tỉnh Đồng Tháp"
+    }
+  ]
+}

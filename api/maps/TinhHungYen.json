@@ -1,0 +1,766 @@
+{
+  "name": "TinhHungYen",
+  "scope": {
+    "type": "province",
+    "signature": "province:5"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "e41f3880321ae37dd01a7b25fa8be25077ad69337ca29381a8773b2809a873a4",
+  "createdAt": "2026-12-09T03:46:43.548Z",
+  "updatedAt": "2026-12-09T03:46:43.538Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 104,
+  "points": 32589,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhHungYen.js",
+      "size": 3413039,
+      "url": "js/data-map/TinhHungYen.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhHungYen.js",
+      "size": 1505545,
+      "url": "js/data-map/ConvertToaDo_TinhHungYen.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhHungYen.js",
+      "size": 447444,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhHungYen.js"
+    }
+  },
+  "download": "download/TinhHungYen.zip",
+  "geojson": "api/maps/TinhHungYen.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 2572,
+      "name": "Phường Đường Hào",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 237,
+      "name": "Phường Hồng Châu",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2562,
+      "name": "Phường Mỹ Hào",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 252,
+      "name": "Phường Phố Hiến",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 254,
+      "name": "Phường Sơn Nam",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 210,
+      "name": "Phường Thái Bình",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 69,
+      "name": "Phường Thượng Hồng",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 1185,
+      "name": "Phường Trà Lý",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2564,
+      "name": "Phường Trần Hưng Đạo",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2563,
+      "name": "Phường Trần Lãm",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 160,
+      "name": "Phường Vũ Phúc",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2568,
+      "name": "Xã A Sào",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2536,
+      "name": "Xã Ái Quốc",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 256,
+      "name": "Xã Ân Thi",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2550,
+      "name": "Xã Bắc Đông Hưng",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2548,
+      "name": "Xã Bắc Đông Quan",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2530,
+      "name": "Xã Bắc Thái Ninh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2565,
+      "name": "Xã Bắc Thụy Anh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 176,
+      "name": "Xã Bắc Tiên Hưng",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 109,
+      "name": "Xã Bình Định",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 203,
+      "name": "Xã Bình Nguyên",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 137,
+      "name": "Xã Bình Thanh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 3330,
+      "name": "Xã Châu Ninh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 3329,
+      "name": "Xã Chí Minh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 260,
+      "name": "Xã Đại Đồng",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 199,
+      "name": "Xã Diên Hà",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2516,
+      "name": "Xã Đoàn Đào",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 240,
+      "name": "Xã Đồng Bằng",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2539,
+      "name": "Xã Đồng Châu",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 175,
+      "name": "Xã Đông Hưng",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2552,
+      "name": "Xã Đông Quan",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2109,
+      "name": "Xã Đông Thái Ninh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 219,
+      "name": "Xã Đông Thụy Anh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2542,
+      "name": "Xã Đông Tiền Hải",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 177,
+      "name": "Xã Đông Tiên Hưng",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 262,
+      "name": "Xã Đức Hợp",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 259,
+      "name": "Xã Hiệp Cường",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2523,
+      "name": "Xã Hoàn Long",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2510,
+      "name": "Xã Hoàng Hoa Thám",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 182,
+      "name": "Xã Hồng Minh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2521,
+      "name": "Xã Hồng Quang",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 139,
+      "name": "Xã Hồng Vũ",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 196,
+      "name": "Xã Hưng Hà",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 94,
+      "name": "Xã Hưng Phú",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 3331,
+      "name": "Xã Khoái Châu",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 201,
+      "name": "Xã Kiến Xương",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 1710,
+      "name": "Xã Lạc Đạo",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2156,
+      "name": "Xã Lê Lợi",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 213,
+      "name": "Xã Lê Quý Đôn",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 214,
+      "name": "Xã Long Hưng",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2517,
+      "name": "Xã Lương Bằng",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 3332,
+      "name": "Xã Mễ Sở",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 245,
+      "name": "Xã Minh Thọ",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2545,
+      "name": "Xã Nam Cường",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 178,
+      "name": "Xã Nam Đông Hưng",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 140,
+      "name": "Xã Nam Thái Ninh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2528,
+      "name": "Xã Nam Thụy Anh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 104,
+      "name": "Xã Nam Tiền Hải",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 191,
+      "name": "Xã Nam Tiên Hưng",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2075,
+      "name": "Xã Nghĩa Dân",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2527,
+      "name": "Xã Nghĩa Trụ",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 246,
+      "name": "Xã Ngọc Lâm",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2556,
+      "name": "Xã Ngự Thiên",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 194,
+      "name": "Xã Nguyễn Du",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 255,
+      "name": "Xã Nguyễn Trãi",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2525,
+      "name": "Xã Nguyễn Văn Linh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 1709,
+      "name": "Xã Như Quỳnh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 257,
+      "name": "Xã Phạm Ngũ Lão",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 239,
+      "name": "Xã Phụ Dực",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 3334,
+      "name": "Xã Phụng Công",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2571,
+      "name": "Xã Quang Hưng",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2157,
+      "name": "Xã Quang Lịch",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 195,
+      "name": "Xã Quỳnh An",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 193,
+      "name": "Xã Quỳnh Phụ",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 235,
+      "name": "Xã Tân Hưng",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 174,
+      "name": "Xã Tân Thuận",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2554,
+      "name": "Xã Tân Tiến",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 1018,
+      "name": "Xã Tây Thái Ninh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2567,
+      "name": "Xã Tây Thụy Anh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2534,
+      "name": "Xã Tây Tiền Hải",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2532,
+      "name": "Xã Thái Ninh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 133,
+      "name": "Xã Thái Thụy",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 198,
+      "name": "Xã Thần Khê",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 207,
+      "name": "Xã Thư Trì",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 157,
+      "name": "Xã Thư Vũ",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2566,
+      "name": "Xã Thụy Anh",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 143,
+      "name": "Xã Tiền Hải",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2514,
+      "name": "Xã Tiên Hoa",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 192,
+      "name": "Xã Tiên Hưng",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 197,
+      "name": "Xã Tiên La",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2512,
+      "name": "Xã Tiên Lữ",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2570,
+      "name": "Xã Tiên Tiến",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2569,
+      "name": "Xã Tống Trân",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2560,
+      "name": "Xã Trà Giang",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 1693,
+      "name": "Xã Triệu Việt Vương",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 3333,
+      "name": "Xã Văn Giang",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 167,
+      "name": "Xã Vạn Xuân",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 341,
+      "name": "Xã Việt Tiến",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 908,
+      "name": "Xã Việt Yên",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2558,
+      "name": "Xã Vũ Quý",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 164,
+      "name": "Xã Vũ Thư",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 1608,
+      "name": "Xã Vũ Tiên",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 2519,
+      "name": "Xã Xuân Trúc",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    },
+    {
+      "id": 105,
+      "name": "Xã Yên Mỹ",
+      "kind": "W",
+      "provinceId": 5,
+      "provinceName": "Tỉnh Hưng Yên"
+    }
+  ]
+}

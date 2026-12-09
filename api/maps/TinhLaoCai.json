@@ -1,0 +1,731 @@
+{
+  "name": "TinhLaoCai",
+  "scope": {
+    "type": "province",
+    "signature": "province:1"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "0861e60943a5d2e35aed00cb39dde758f3d8ec9d6e75c318cd9b5bde3b786213",
+  "createdAt": "2026-12-09T03:46:30.605Z",
+  "updatedAt": "2026-12-09T03:46:30.572Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 99,
+  "points": 99292,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhLaoCai.js",
+      "size": 10332085,
+      "url": "js/data-map/TinhLaoCai.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhLaoCai.js",
+      "size": 4552587,
+      "url": "js/data-map/ConvertToaDo_TinhLaoCai.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLaoCai.js",
+      "size": 1378894,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLaoCai.js"
+    }
+  },
+  "download": "download/TinhLaoCai.zip",
+  "geojson": "api/maps/TinhLaoCai.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 1918,
+      "name": "Phường Âu Lâu",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1027,
+      "name": "Phường Cam Đường",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 717,
+      "name": "Phường Cầu Thia",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1031,
+      "name": "Phường Lào Cai",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1917,
+      "name": "Phường Nam Cường",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 716,
+      "name": "Phường Nghĩa Lộ",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 914,
+      "name": "Phường Sa Pa",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1908,
+      "name": "Phường Trung Tâm",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1909,
+      "name": "Phường Văn Phú",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1916,
+      "name": "Phường Yên Bái",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1924,
+      "name": "Xã A Mú Sung",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1945,
+      "name": "Xã Bắc Hà",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 847,
+      "name": "Xã Bản Hồ",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 2144,
+      "name": "Xã Bản Lầu",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1944,
+      "name": "Xã Bản Liền",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1926,
+      "name": "Xã Bản Xèo",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1893,
+      "name": "Xã Bảo Ái",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1940,
+      "name": "Xã Bảo Hà",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1915,
+      "name": "Xã Bảo Nhai",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1921,
+      "name": "Xã Bảo Thắng",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1935,
+      "name": "Xã Bảo Yên",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1927,
+      "name": "Xã Bát Xát",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1855,
+      "name": "Xã Cảm Nhân",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 2142,
+      "name": "Xã Cao Sơn",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1035,
+      "name": "Xã Cát Thịnh",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1854,
+      "name": "Xã Chấn Thịnh",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1877,
+      "name": "Xã Châu Quế",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1047,
+      "name": "Xã Chế Tạo",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1931,
+      "name": "Xã Chiềng Ken",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1943,
+      "name": "Xã Cốc Lầu",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1898,
+      "name": "Xã Cốc San",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1426,
+      "name": "Xã Dền Sáng",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1879,
+      "name": "Xã Đông Cuông",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1930,
+      "name": "Xã Dương Quỳ",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1866,
+      "name": "Xã Gia Hội",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1923,
+      "name": "Xã Gia Phú",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1864,
+      "name": "Xã Hạnh Phúc",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1899,
+      "name": "Xã Hợp Thành",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1858,
+      "name": "Xã Hưng Khánh",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1887,
+      "name": "Xã Khánh Hòa",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1873,
+      "name": "Xã Khánh Yên",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1052,
+      "name": "Xã Khao Mang",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1878,
+      "name": "Xã Lâm Giang",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1884,
+      "name": "Xã Lâm Thượng",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1051,
+      "name": "Xã Lao Chải",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1865,
+      "name": "Xã Liên Sơn",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1885,
+      "name": "Xã Lục Yên",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1947,
+      "name": "Xã Lùng Phình",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1895,
+      "name": "Xã Lương Thịnh",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1881,
+      "name": "Xã Mậu A",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1932,
+      "name": "Xã Minh Lương",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1883,
+      "name": "Xã Mỏ Vàng",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1861,
+      "name": "Xã Mù Cang Chải",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1941,
+      "name": "Xã Mường Bo",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1374,
+      "name": "Xã Mường Hum",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 2143,
+      "name": "Xã Mường Khương",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1889,
+      "name": "Xã Mường Lai",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1933,
+      "name": "Xã Nậm Chày",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1032,
+      "name": "Xã Nậm Có",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1053,
+      "name": "Xã Nậm Xé",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1936,
+      "name": "Xã Nghĩa Đô",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1872,
+      "name": "Xã Nghĩa Tâm",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1145,
+      "name": "Xã Ngũ Chỉ Sơn",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1874,
+      "name": "Xã Pha Long",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1857,
+      "name": "Xã Phình Hồ",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1876,
+      "name": "Xã Phong Dụ Hạ",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1040,
+      "name": "Xã Phong Dụ Thượng",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1919,
+      "name": "Xã Phong Hải",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1905,
+      "name": "Xã Phúc Khánh",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1888,
+      "name": "Xã Phúc Lợi",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1862,
+      "name": "Xã Púng Luông",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1897,
+      "name": "Xã Quy Mông",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1906,
+      "name": "Xã Si Ma Cai",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1907,
+      "name": "Xã Sín Chéng",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1867,
+      "name": "Xã Sơn Lương",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1946,
+      "name": "Xã Tả Củ Tỷ",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1942,
+      "name": "Xã Tả Phìn",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 308,
+      "name": "Xã Tả Van",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1034,
+      "name": "Xã Tà Xi Láng",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1880,
+      "name": "Xã Tân Hợp",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1886,
+      "name": "Xã Tân Lĩnh",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1922,
+      "name": "Xã Tằng Loỏng",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1891,
+      "name": "Xã Thác Bà",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1871,
+      "name": "Xã Thượng Bằng La",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1937,
+      "name": "Xã Thượng Hà",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1863,
+      "name": "Xã Trạm Tấu",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1894,
+      "name": "Xã Trấn Yên",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1925,
+      "name": "Xã Trịnh Tường",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1853,
+      "name": "Xã Tú Lệ",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1929,
+      "name": "Xã Văn Bàn",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1868,
+      "name": "Xã Văn Chấn",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1896,
+      "name": "Xã Việt Hồng",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1928,
+      "name": "Xã Võ Lao",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1882,
+      "name": "Xã Xuân Ái",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1938,
+      "name": "Xã Xuân Hòa",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1920,
+      "name": "Xã Xuân Quang",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1400,
+      "name": "Xã Y Tý",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1892,
+      "name": "Xã Yên Bình",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    },
+    {
+      "id": 1890,
+      "name": "Xã Yên Thành",
+      "kind": "W",
+      "provinceId": 1,
+      "provinceName": "Tỉnh Lào Cai"
+    }
+  ]
+}

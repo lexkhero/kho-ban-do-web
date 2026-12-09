@@ -1,0 +1,703 @@
+{
+  "name": "ThanhPhoDongNai",
+  "scope": {
+    "type": "province",
+    "signature": "province:15"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "362c49f192c79ebb876075a2595920eff2161f32a69a4b28dbe88bce3d4095f1",
+  "createdAt": "2026-12-09T03:47:25.386Z",
+  "updatedAt": "2026-12-09T03:47:25.349Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 95,
+  "points": 113582,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/ThanhPhoDongNai.js",
+      "size": 11814980,
+      "url": "js/data-map/ThanhPhoDongNai.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_ThanhPhoDongNai.js",
+      "size": 5207593,
+      "url": "js/data-map/ConvertToaDo_ThanhPhoDongNai.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoDongNai.js",
+      "size": 1554764,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoDongNai.js"
+    }
+  },
+  "download": "download/ThanhPhoDongNai.zip",
+  "geojson": "api/maps/ThanhPhoDongNai.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 138,
+      "name": "Phường An Lộc",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2419,
+      "name": "Phường Bảo Vinh",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2387,
+      "name": "Phường Biên Hòa",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2420,
+      "name": "Phường Bình Lộc",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 158,
+      "name": "Phường Bình Long",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 179,
+      "name": "Phường Bình Phước",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 130,
+      "name": "Phường Chơn Thành",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2198,
+      "name": "Phường Dầu Giây",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 127,
+      "name": "Phường Đồng Phú",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 173,
+      "name": "Phường Đồng Xoài",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2417,
+      "name": "Phường Hàng Gòn",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2176,
+      "name": "Phường Hố Nai",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 135,
+      "name": "Phường Lộc Ninh",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2394,
+      "name": "Phường Long Bình",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2395,
+      "name": "Phường Long Hưng",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2169,
+      "name": "Phường Long Khánh",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2396,
+      "name": "Phường Long Thành",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 129,
+      "name": "Phường Minh Hưng",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2383,
+      "name": "Phường Nhơn Trạch",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 166,
+      "name": "Phường Phước Bình",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 168,
+      "name": "Phường Phước Long",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2399,
+      "name": "Phường Phước Tân",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2393,
+      "name": "Phường Tam Hiệp",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2398,
+      "name": "Phường Tam Phước",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 128,
+      "name": "Phường Tân Khai",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2407,
+      "name": "Phường Tân Phú",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2390,
+      "name": "Phường Tân Triều",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 653,
+      "name": "Phường Trấn Biên",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2423,
+      "name": "Phường Trảng Bom",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2392,
+      "name": "Phường Trảng Dài",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2410,
+      "name": "Phường Trị An",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2170,
+      "name": "Phường Xuân Lập",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2414,
+      "name": "Phường Xuân Lộc",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2397,
+      "name": "Xã An Phước",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2141,
+      "name": "Xã An Viễn",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2424,
+      "name": "Xã Bàu Hàm",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2400,
+      "name": "Xã Bình An",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2422,
+      "name": "Xã Bình Minh",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 163,
+      "name": "Xã Bình Tân",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 124,
+      "name": "Xã Bom Bo",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 125,
+      "name": "Xã Bù Đăng",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 155,
+      "name": "Xã Bù Gia Mập",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2402,
+      "name": "Xã Cẩm Mỹ",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 134,
+      "name": "Xã Đa Kia",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2382,
+      "name": "Xã Đại Phước",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 1305,
+      "name": "Xã Đak Lua",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 183,
+      "name": "Xã Đak Nhau",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 123,
+      "name": "Xã Đăk Ơ",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2405,
+      "name": "Xã Định Quán",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 146,
+      "name": "Xã Đồng Tâm",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2421,
+      "name": "Xã Gia Kiệm",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 85,
+      "name": "Xã Hưng Phước",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2425,
+      "name": "Xã Hưng Thịnh",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2411,
+      "name": "Xã La Ngà",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2604,
+      "name": "Xã Lộc Hưng",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 180,
+      "name": "Xã Lộc Quang",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2598,
+      "name": "Xã Lộc Tấn",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2595,
+      "name": "Xã Lộc Thành",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 49,
+      "name": "Xã Lộc Thạnh",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 162,
+      "name": "Xã Long Hà",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2076,
+      "name": "Xã Long Phước",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2611,
+      "name": "Xã Minh Đức",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 1477,
+      "name": "Xã Nam Cát Tiên",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 169,
+      "name": "Xã Nghĩa Trung",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 131,
+      "name": "Xã Nha Bích",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2406,
+      "name": "Xã Phú Hòa",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 1479,
+      "name": "Xã Phú Lâm",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 1304,
+      "name": "Xã Phú Lý",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2601,
+      "name": "Xã Phú Nghĩa",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 171,
+      "name": "Xã Phú Riềng",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 170,
+      "name": "Xã Phú Trung",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2408,
+      "name": "Xã Phú Vinh",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 1529,
+      "name": "Xã Phước An",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 1298,
+      "name": "Xã Phước Sơn",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 1528,
+      "name": "Xã Phước Thái",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 658,
+      "name": "Xã Sông Ray",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 1875,
+      "name": "Xã Tà Lài",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2391,
+      "name": "Xã Tân An",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 161,
+      "name": "Xã Tân Hưng",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 1299,
+      "name": "Xã Tân Lợi",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 159,
+      "name": "Xã Tân Quan",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 181,
+      "name": "Xã Tân Tiến",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2409,
+      "name": "Xã Thanh Sơn",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 50,
+      "name": "Xã Thiện Hưng",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 184,
+      "name": "Xã Thọ Sơn",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2412,
+      "name": "Xã Thống Nhất",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 172,
+      "name": "Xã Thuận Lợi",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2413,
+      "name": "Xã Xuân Bắc",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2416,
+      "name": "Xã Xuân Định",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2403,
+      "name": "Xã Xuân Đông",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2401,
+      "name": "Xã Xuân Đường",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 1743,
+      "name": "Xã Xuân Hòa",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2415,
+      "name": "Xã Xuân Phú",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2418,
+      "name": "Xã Xuân Quế",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    },
+    {
+      "id": 2404,
+      "name": "Xã Xuân Thành",
+      "kind": "W",
+      "provinceId": 15,
+      "provinceName": "Thành Phố Đồng Nai"
+    }
+  ]
+}

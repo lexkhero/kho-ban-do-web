@@ -1,0 +1,941 @@
+{
+  "name": "TinhNinhBinh",
+  "scope": {
+    "type": "province",
+    "signature": "province:24"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "b6904f9f41b8439058fde26558a5c16ae41cae4cfdb42ddff0d834a327123aae",
+  "createdAt": "2026-12-09T03:47:58.019Z",
+  "updatedAt": "2026-12-09T03:47:58.000Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 129,
+  "points": 33356,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhNinhBinh.js",
+      "size": 3499841,
+      "url": "js/data-map/TinhNinhBinh.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhNinhBinh.js",
+      "size": 1539079,
+      "url": "js/data-map/ConvertToaDo_TinhNinhBinh.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhNinhBinh.js",
+      "size": 464473,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhNinhBinh.js"
+    }
+  },
+  "download": "download/TinhNinhBinh.zip",
+  "geojson": "api/maps/TinhNinhBinh.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 862,
+      "name": "Phường Châu Sơn",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 878,
+      "name": "Phường Đông A",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 889,
+      "name": "Phường Đông Hoa Lư",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 799,
+      "name": "Phường Đồng Văn",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 800,
+      "name": "Phường Duy Hà",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 798,
+      "name": "Phường Duy Tân",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 797,
+      "name": "Phường Duy Tiên",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 859,
+      "name": "Phường Hà Nam",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 887,
+      "name": "Phường Hoa Lư",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 880,
+      "name": "Phường Hồng Quang",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 858,
+      "name": "Phường Kim Bảng",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 844,
+      "name": "Phường Kim Thanh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 804,
+      "name": "Phường Lê Hồ",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 2077,
+      "name": "Phường Liêm Tuyền",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 842,
+      "name": "Phường Lý Thường Kiệt",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 2083,
+      "name": "Phường Mỹ Lộc",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1900,
+      "name": "Phường Nam Định",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1939,
+      "name": "Phường Nam Hoa Lư",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 807,
+      "name": "Phường Nguyễn Úy",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 868,
+      "name": "Phường Phủ Lý",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 861,
+      "name": "Phường Phù Vân",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 850,
+      "name": "Phường Tam Chúc",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1269,
+      "name": "Phường Tam Điệp",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1934,
+      "name": "Phường Tây Hoa Lư",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 886,
+      "name": "Phường Thành Nam",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 877,
+      "name": "Phường Thiên Trường",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 801,
+      "name": "Phường Tiên Sơn",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 816,
+      "name": "Phường Trung Sơn",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 2082,
+      "name": "Phường Trường Thi",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 883,
+      "name": "Phường Vị Khê",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 891,
+      "name": "Phường Yên Sơn",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 2447,
+      "name": "Phường Yên Thắng",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 348,
+      "name": "Xã Bắc Lý",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 294,
+      "name": "Xã Bình An",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 296,
+      "name": "Xã Bình Giang",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 289,
+      "name": "Xã Bình Lục",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1243,
+      "name": "Xã Bình Minh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 290,
+      "name": "Xã Bình Mỹ",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 302,
+      "name": "Xã Bình Sơn",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 573,
+      "name": "Xã Cát Thành",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 762,
+      "name": "Xã Chất Bình",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 571,
+      "name": "Xã Cổ Lễ",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1272,
+      "name": "Xã Cúc Phương",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 692,
+      "name": "Xã Đại Hoàng",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1248,
+      "name": "Xã Định Hóa",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 817,
+      "name": "Xã Đồng Thái",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 660,
+      "name": "Xã Đồng Thịnh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 693,
+      "name": "Xã Gia Hưng",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1973,
+      "name": "Xã Gia Lâm",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 695,
+      "name": "Xã Gia Phong",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 703,
+      "name": "Xã Gia Trấn",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 704,
+      "name": "Xã Gia Tường",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 701,
+      "name": "Xã Gia Vân",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 675,
+      "name": "Xã Gia Viễn",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 644,
+      "name": "Xã Giao Bình",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 628,
+      "name": "Xã Giao Hòa",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 639,
+      "name": "Xã Giao Hưng",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 626,
+      "name": "Xã Giao Minh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 654,
+      "name": "Xã Giao Ninh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 637,
+      "name": "Xã Giao Phúc",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 632,
+      "name": "Xã Giao Thủy",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 611,
+      "name": "Xã Hải An",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 604,
+      "name": "Xã Hải Anh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 600,
+      "name": "Xã Hải Hậu",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 608,
+      "name": "Xã Hải Hưng",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 614,
+      "name": "Xã Hải Quang",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 624,
+      "name": "Xã Hải Thịnh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 607,
+      "name": "Xã Hải Tiến",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 620,
+      "name": "Xã Hải Xuân",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 485,
+      "name": "Xã Hiển Khánh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 663,
+      "name": "Xã Hồng Phong",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 741,
+      "name": "Xã Khánh Hội",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 737,
+      "name": "Xã Khánh Nhạc",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 739,
+      "name": "Xã Khánh Thiện",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 747,
+      "name": "Xã Khánh Trung",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 2362,
+      "name": "Xã Kim Đông",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 764,
+      "name": "Xã Kim Sơn",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1255,
+      "name": "Xã Lai Thành",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1599,
+      "name": "Xã Liêm Hà",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 499,
+      "name": "Xã Liên Minh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 340,
+      "name": "Xã Lý Nhân",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 475,
+      "name": "Xã Minh Tân",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 580,
+      "name": "Xã Minh Thái",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 465,
+      "name": "Xã Nam Đồng",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 470,
+      "name": "Xã Nam Hồng",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 382,
+      "name": "Xã Nam Lý",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 460,
+      "name": "Xã Nam Minh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 466,
+      "name": "Xã Nam Ninh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 387,
+      "name": "Xã Nam Trực",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 342,
+      "name": "Xã Nam Xang",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 661,
+      "name": "Xã Nghĩa Hưng",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 668,
+      "name": "Xã Nghĩa Lâm",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 662,
+      "name": "Xã Nghĩa Sơn",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 378,
+      "name": "Xã Nhân Hà",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1967,
+      "name": "Xã Nho Quan",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 582,
+      "name": "Xã Ninh Cường",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 572,
+      "name": "Xã Ninh Giang",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 795,
+      "name": "Xã Phát Diệm",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 564,
+      "name": "Xã Phong Doanh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1271,
+      "name": "Xã Phú Long",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 706,
+      "name": "Xã Phú Sơn",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 578,
+      "name": "Xã Quang Hưng",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 771,
+      "name": "Xã Quang Thiện",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 664,
+      "name": "Xã Quỹ Nhất",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 724,
+      "name": "Xã Quỳnh Lưu",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 674,
+      "name": "Xã Rạng Đông",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 561,
+      "name": "Xã Tân Minh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1584,
+      "name": "Xã Tân Thanh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1759,
+      "name": "Xã Thanh Bình",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 325,
+      "name": "Xã Thanh Lâm",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 328,
+      "name": "Xã Thanh Liêm",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 714,
+      "name": "Xã Thanh Sơn",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 351,
+      "name": "Xã Trần Thương",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 575,
+      "name": "Xã Trực Ninh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 553,
+      "name": "Xã Vạn Thắng",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 350,
+      "name": "Xã Vĩnh Trụ",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 487,
+      "name": "Xã Vụ Bản",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 557,
+      "name": "Xã Vũ Dương",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 597,
+      "name": "Xã Xuân Giang",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 599,
+      "name": "Xã Xuân Hồng",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 596,
+      "name": "Xã Xuân Hưng",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 586,
+      "name": "Xã Xuân Trường",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 502,
+      "name": "Xã Ý Yên",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 552,
+      "name": "Xã Yên Cường",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 504,
+      "name": "Xã Yên Đồng",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 734,
+      "name": "Xã Yên Khánh",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 1256,
+      "name": "Xã Yên Mạc",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 753,
+      "name": "Xã Yên Mô",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    },
+    {
+      "id": 754,
+      "name": "Xã Yên Từ",
+      "kind": "W",
+      "provinceId": 24,
+      "provinceName": "Tỉnh Ninh Bình"
+    }
+  ]
+}

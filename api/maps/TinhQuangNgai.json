@@ -1,0 +1,710 @@
+{
+  "name": "TinhQuangNgai",
+  "scope": {
+    "type": "province",
+    "signature": "province:14"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "6e599a443356de1d269748279d20c6c49122d1d43ff28399107026ce666ee4be",
+  "createdAt": "2026-12-09T03:47:20.893Z",
+  "updatedAt": "2026-12-09T03:47:20.869Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 96,
+  "points": 67822,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhQuangNgai.js",
+      "size": 7066709,
+      "url": "js/data-map/TinhQuangNgai.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhQuangNgai.js",
+      "size": 3121512,
+      "url": "js/data-map/ConvertToaDo_TinhQuangNgai.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhQuangNgai.js",
+      "size": 919675,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhQuangNgai.js"
+    }
+  },
+  "download": "download/TinhQuangNgai.zip",
+  "geojson": "api/maps/TinhQuangNgai.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 2801,
+      "name": "Đặc Khu Lý Sơn",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 136,
+      "name": "Phường Cẩm Thành",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2715,
+      "name": "Phường Đăk Bla",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2712,
+      "name": "Phường Đăk Cấm",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2799,
+      "name": "Phường Đức Phổ",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2709,
+      "name": "Phường Kon Tum",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 369,
+      "name": "Phường Nghĩa Lộ",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 857,
+      "name": "Phường Sa Huỳnh",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2797,
+      "name": "Phường Trà Câu",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2795,
+      "name": "Phường Trương Quang Trọng",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2163,
+      "name": "Xã An Phú",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2427,
+      "name": "Xã Ba Dinh",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2792,
+      "name": "Xã Ba Động",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2658,
+      "name": "Xã Ba Gia",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 673,
+      "name": "Xã Ba Tô",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2786,
+      "name": "Xã Ba Tơ",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2785,
+      "name": "Xã Ba Vì",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2789,
+      "name": "Xã Ba Vinh",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 41,
+      "name": "Xã Ba Xa",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2755,
+      "name": "Xã Bình Chương",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 151,
+      "name": "Xã Bình Minh",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 749,
+      "name": "Xã Bình Sơn",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 98,
+      "name": "Xã Bờ Y",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2772,
+      "name": "Xã Cà Đam",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2701,
+      "name": "Xã Đăk Hà",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 122,
+      "name": "Xã Đăk Kôi",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 374,
+      "name": "Xã Đăk Long",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2690,
+      "name": "Xã Đăk Mar",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 102,
+      "name": "Xã Đăk Môn",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 101,
+      "name": "Xã Đăk Pék",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 745,
+      "name": "Xã Đăk Plô",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2686,
+      "name": "Xã Đăk Pxi",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 1767,
+      "name": "Xã Đăk Rơ Wa",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 1765,
+      "name": "Xã Đăk Rve",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 61,
+      "name": "Xã Đăk Sao",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 59,
+      "name": "Xã Đăk Tô",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 96,
+      "name": "Xã Đăk Tờ Kan",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2694,
+      "name": "Xã Đăk Ui",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 1758,
+      "name": "Xã Đặng Thùy Trâm",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2761,
+      "name": "Xã Đình Cương",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2150,
+      "name": "Xã Đông Sơn",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 3341,
+      "name": "Xã Đông Trà Bồng",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 100,
+      "name": "Xã Dục Nông",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 863,
+      "name": "Xã Ia Chim",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 376,
+      "name": "Xã Ia Đal",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 360,
+      "name": "Xã Ia Tơi",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 35,
+      "name": "Xã Khánh Cường",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 1766,
+      "name": "Xã Kon Braih",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 60,
+      "name": "Xã Kon Đào",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 1763,
+      "name": "Xã Kon Plông",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2771,
+      "name": "Xã Lân Phong",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2765,
+      "name": "Xã Long Phụng",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 740,
+      "name": "Xã Măng Bút",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 1764,
+      "name": "Xã Măng Đen",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 742,
+      "name": "Xã Măng Ri",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2781,
+      "name": "Xã Minh Long",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2767,
+      "name": "Xã Mỏ Cày",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2769,
+      "name": "Xã Mộ Đức",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2442,
+      "name": "Xã Mô Rai",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2758,
+      "name": "Xã Nghĩa Giang",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2760,
+      "name": "Xã Nghĩa Hành",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 743,
+      "name": "Xã Ngọc Linh",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 694,
+      "name": "Xã Ngọk Bay",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2697,
+      "name": "Xã Ngọk Réo",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2704,
+      "name": "Xã Ngọk Tụ",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2753,
+      "name": "Xã Nguyễn Nghiêm",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2763,
+      "name": "Xã Phước Giang",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 375,
+      "name": "Xã Rờ Kơi",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2706,
+      "name": "Xã Sa Bình",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 99,
+      "name": "Xã Sa Loong",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 119,
+      "name": "Xã Sa Thầy",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2671,
+      "name": "Xã Sơn Hà",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2776,
+      "name": "Xã Sơn Hạ",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2675,
+      "name": "Xã Sơn Kỳ",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2777,
+      "name": "Xã Sơn Linh",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2783,
+      "name": "Xã Sơn Mai",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2679,
+      "name": "Xã Sơn Tây",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2683,
+      "name": "Xã Sơn Tây Hạ",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 224,
+      "name": "Xã Sơn Tây Thượng",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2779,
+      "name": "Xã Sơn Thủy",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2661,
+      "name": "Xã Sơn Tịnh",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 738,
+      "name": "Xã Tây Trà",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2775,
+      "name": "Xã Tây Trà Bồng",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 3187,
+      "name": "Xã Thanh Bồng",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2762,
+      "name": "Xã Thiện Tín",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2664,
+      "name": "Xã Thọ Phong",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2752,
+      "name": "Xã Tịnh Khê",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 3185,
+      "name": "Xã Trà Bồng",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2759,
+      "name": "Xã Trà Giang",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2756,
+      "name": "Xã Trường Giang",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 97,
+      "name": "Xã Tu Mơ Rông",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2667,
+      "name": "Xã Tư Nghĩa",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 746,
+      "name": "Xã Vạn Tường",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 2757,
+      "name": "Xã Vệ Giang",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 744,
+      "name": "Xã Xốp",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    },
+    {
+      "id": 865,
+      "name": "Xã Ya Ly",
+      "kind": "W",
+      "provinceId": 14,
+      "provinceName": "Tỉnh Quảng Ngãi"
+    }
+  ]
+}

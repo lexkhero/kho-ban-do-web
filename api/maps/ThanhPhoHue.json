@@ -1,0 +1,318 @@
+{
+  "name": "ThanhPhoHue",
+  "scope": {
+    "type": "province",
+    "signature": "province:12"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "c7e470fb0d9ddb9439337fa45e273e5039d0d445398fabe7f3334424f9daf76c",
+  "createdAt": "2026-12-09T03:47:11.591Z",
+  "updatedAt": "2026-12-09T03:47:11.577Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 40,
+  "points": 32975,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/ThanhPhoHue.js",
+      "size": 3433755,
+      "url": "js/data-map/ThanhPhoHue.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_ThanhPhoHue.js",
+      "size": 1516287,
+      "url": "js/data-map/ConvertToaDo_ThanhPhoHue.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoHue.js",
+      "size": 455201,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoHue.js"
+    }
+  },
+  "download": "download/ThanhPhoHue.zip",
+  "geojson": "api/maps/ThanhPhoHue.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 1518,
+      "name": "Phường An Cựu",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 3283,
+      "name": "Phường Dương Nỗ",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 1497,
+      "name": "Phường Hóa Châu",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 835,
+      "name": "Phường Hương An",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 845,
+      "name": "Phường Hương Thủy",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 831,
+      "name": "Phường Hương Trà",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 832,
+      "name": "Phường Kim Long",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 833,
+      "name": "Phường Kim Trà",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 1502,
+      "name": "Phường Mỹ Thượng",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 1514,
+      "name": "Phường Phong Điền",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 1332,
+      "name": "Phường Phong Dinh",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 3280,
+      "name": "Phường Phong Phú",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 1494,
+      "name": "Phường Phong Quảng",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 3284,
+      "name": "Phường Phong Thái",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 1509,
+      "name": "Phường Phú Bài",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 848,
+      "name": "Phường Phú Xuân",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 853,
+      "name": "Phường Thanh Thủy",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 3021,
+      "name": "Phường Thuận An",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 1519,
+      "name": "Phường Thuận Hóa",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 854,
+      "name": "Phường Thủy Xuân",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 3286,
+      "name": "Phường Vỹ Dạ",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 1511,
+      "name": "Xã A Lưới 1",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 1510,
+      "name": "Xã A Lưới 2",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 823,
+      "name": "Xã A Lưới 3",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 825,
+      "name": "Xã A Lưới 4",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 824,
+      "name": "Xã A Lưới 5",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 829,
+      "name": "Xã Bình Điền",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 711,
+      "name": "Xã Chân Mây - Lăng Cô",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 1495,
+      "name": "Xã Đan Điền",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 1508,
+      "name": "Xã Hưng Lộc",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 725,
+      "name": "Xã Khe Tre",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 1507,
+      "name": "Xã Lộc An",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 736,
+      "name": "Xã Long Quảng",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 735,
+      "name": "Xã Nam Đông",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 1503,
+      "name": "Xã Phú Hồ",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 712,
+      "name": "Xã Phú Lộc",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 3282,
+      "name": "Xã Phú Vang",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 2856,
+      "name": "Xã Phú Vinh",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 1496,
+      "name": "Xã Quảng Điền",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    },
+    {
+      "id": 3281,
+      "name": "Xã Vinh Lộc",
+      "kind": "W",
+      "provinceId": 12,
+      "provinceName": "Thành Phố Huế"
+    }
+  ]
+}

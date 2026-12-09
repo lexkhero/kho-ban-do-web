@@ -1,0 +1,493 @@
+{
+  "name": "TinhKhanhHoa",
+  "scope": {
+    "type": "province",
+    "signature": "province:32"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "ffb301f61ed38b0df4a9ec93e3a0d7f82d6fa62f9bf95f1e6667ba2ed35d9cce",
+  "createdAt": "2026-12-09T03:48:25.103Z",
+  "updatedAt": "2026-12-09T03:48:25.081Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 65,
+  "points": 60274,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhKhanhHoa.js",
+      "size": 6280150,
+      "url": "js/data-map/TinhKhanhHoa.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhKhanhHoa.js",
+      "size": 2844655,
+      "url": "js/data-map/ConvertToaDo_TinhKhanhHoa.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhKhanhHoa.js",
+      "size": 833797,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhKhanhHoa.js"
+    }
+  },
+  "download": "download/TinhKhanhHoa.zip",
+  "geojson": "api/maps/TinhKhanhHoa.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 2547,
+      "name": "Đặc Khu Trường Sa",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2520,
+      "name": "Phường Ba Ngòi",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 1292,
+      "name": "Phường Bắc Cam Ranh",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 1290,
+      "name": "Phường Bắc Nha Trang",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2541,
+      "name": "Phường Bảo An",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2518,
+      "name": "Phường Cam Linh",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 3150,
+      "name": "Phường Cam Ranh",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2544,
+      "name": "Phường Đô Vinh",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 3153,
+      "name": "Phường Đông Hải",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2524,
+      "name": "Phường Đông Ninh Hòa",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2371,
+      "name": "Phường Hòa Thắng",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2515,
+      "name": "Phường Nam Nha Trang",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 1291,
+      "name": "Phường Nha Trang",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2538,
+      "name": "Phường Ninh Chử",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2522,
+      "name": "Phường Ninh Hòa",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2526,
+      "name": "Phường Phan Rang",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2513,
+      "name": "Phường Tây Nha Trang",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2502,
+      "name": "Xã Anh Dũng",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2509,
+      "name": "Xã Bác Ái",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2506,
+      "name": "Xã Bác Ái Đông",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2511,
+      "name": "Xã Bác Ái Tây",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 190,
+      "name": "Xã Bắc Khánh Vĩnh",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 205,
+      "name": "Xã Bắc Ninh Hòa",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2484,
+      "name": "Xã Cà Ná",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2464,
+      "name": "Xã Cam An",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2462,
+      "name": "Xã Cam Hiệp",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 1293,
+      "name": "Xã Cam Lâm",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2497,
+      "name": "Xã Công Hải",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 186,
+      "name": "Xã Đại Lãnh",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2202,
+      "name": "Xã Diên Điền",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2137,
+      "name": "Xã Diên Khánh",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2158,
+      "name": "Xã Diên Lạc",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2212,
+      "name": "Xã Diên Lâm",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2223,
+      "name": "Xã Diên Thọ",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2475,
+      "name": "Xã Đông Khánh Sơn",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 204,
+      "name": "Xã Hòa Trí",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2472,
+      "name": "Xã Khánh Sơn",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2470,
+      "name": "Xã Khánh Vĩnh",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2499,
+      "name": "Xã Lâm Sơn",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2504,
+      "name": "Xã Mỹ Sơn",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 1294,
+      "name": "Xã Nam Cam Ranh",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2466,
+      "name": "Xã Nam Khánh Vĩnh",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 1289,
+      "name": "Xã Nam Ninh Hòa",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2492,
+      "name": "Xã Ninh Hải",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2476,
+      "name": "Xã Ninh Phước",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2498,
+      "name": "Xã Ninh Sơn",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2486,
+      "name": "Xã Phước Dinh",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2485,
+      "name": "Xã Phước Hà",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2479,
+      "name": "Xã Phước Hậu",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2477,
+      "name": "Xã Phước Hữu",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2457,
+      "name": "Xã Suối Dầu",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2452,
+      "name": "Xã Suối Hiệp",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 1987,
+      "name": "Xã Tân Định",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2474,
+      "name": "Xã Tây Khánh Sơn",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 187,
+      "name": "Xã Tây Khánh Vĩnh",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2549,
+      "name": "Xã Tây Ninh Hòa",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2496,
+      "name": "Xã Thuận Bắc",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2482,
+      "name": "Xã Thuận Nam",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 189,
+      "name": "Xã Trung Khánh Vĩnh",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2368,
+      "name": "Xã Tu Bông",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 1993,
+      "name": "Xã Vạn Hưng",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2370,
+      "name": "Xã Vạn Ninh",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2369,
+      "name": "Xã Vạn Thắng",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2494,
+      "name": "Xã Vĩnh Hải",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    },
+    {
+      "id": 2493,
+      "name": "Xã Xuân Hải",
+      "kind": "W",
+      "provinceId": 32,
+      "provinceName": "Tỉnh Khánh Hòa"
+    }
+  ]
+}

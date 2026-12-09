@@ -1,0 +1,493 @@
+{
+  "name": "TinhLangSon",
+  "scope": {
+    "type": "province",
+    "signature": "province:11"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "ee0b2a71914756e8a76f0e32a23efbdd44dc41bb97c3b485c48e4023ed79ced9",
+  "createdAt": "2026-12-09T03:47:09.898Z",
+  "updatedAt": "2026-12-09T03:47:09.877Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 65,
+  "points": 81183,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhLangSon.js",
+      "size": 8442745,
+      "url": "js/data-map/TinhLangSon.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhLangSon.js",
+      "size": 3722340,
+      "url": "js/data-map/ConvertToaDo_TinhLangSon.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLangSon.js",
+      "size": 1113527,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLangSon.js"
+    }
+  },
+  "download": "download/TinhLangSon.zip",
+  "geojson": "api/maps/TinhLangSon.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 2051,
+      "name": "Phường Đông Kinh",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2050,
+      "name": "Phường Kỳ Lừa",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2049,
+      "name": "Phường Lương Văn Tri",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2048,
+      "name": "Phường Tam Thanh",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2047,
+      "name": "Xã Ba Sơn",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2015,
+      "name": "Xã Bắc Sơn",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2043,
+      "name": "Xã Bằng Mạc",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2010,
+      "name": "Xã Bình Gia",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2039,
+      "name": "Xã Cai Kinh",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2045,
+      "name": "Xã Cao Lộc",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2428,
+      "name": "Xã Châu Sơn",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2040,
+      "name": "Xã Chi Lăng",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2041,
+      "name": "Xã Chiến Thắng",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2046,
+      "name": "Xã Công Sơn",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2019,
+      "name": "Xã Điềm He",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2033,
+      "name": "Xã Đình Lập",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 992,
+      "name": "Xã Đoàn Kết",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2044,
+      "name": "Xã Đồng Đăng",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2013,
+      "name": "Xã Hoa Thám",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2024,
+      "name": "Xã Hoàng Văn Thụ",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2027,
+      "name": "Xã Hội Hoan",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2012,
+      "name": "Xã Hồng Phong",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2016,
+      "name": "Xã Hưng Vũ",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2038,
+      "name": "Xã Hữu Liên",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2035,
+      "name": "Xã Hữu Lũng",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 1850,
+      "name": "Xã Kháng Chiến",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2022,
+      "name": "Xã Khánh Khê",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2032,
+      "name": "Xã Khuất Xá",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2034,
+      "name": "Xã Kiên Mộc",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2028,
+      "name": "Xã Lộc Bình",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2031,
+      "name": "Xã Lợi Bác",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2029,
+      "name": "Xã Mẫu Sơn",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2030,
+      "name": "Xã Na Dương",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2023,
+      "name": "Xã Na Sầm",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2042,
+      "name": "Xã Nhân Lý",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2062,
+      "name": "Xã Nhất Hòa",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 909,
+      "name": "Xã Quan Sơn",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 991,
+      "name": "Xã Quốc Khánh",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2009,
+      "name": "Xã Quốc Việt",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2067,
+      "name": "Xã Quý Hòa",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2021,
+      "name": "Xã Tân Đoàn",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2037,
+      "name": "Xã Tân Thành",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2068,
+      "name": "Xã Tân Tiến",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2064,
+      "name": "Xã Tân Tri",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2011,
+      "name": "Xã Tân Văn",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2429,
+      "name": "Xã Thái Bình",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2140,
+      "name": "Xã Thất Khê",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2066,
+      "name": "Xã Thiện Hòa",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2065,
+      "name": "Xã Thiện Long",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2060,
+      "name": "Xã Thiện Tân",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2014,
+      "name": "Xã Thiện Thuật",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 726,
+      "name": "Xã Thống Nhất",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2025,
+      "name": "Xã Thụy Hùng",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2008,
+      "name": "Xã Tràng Định",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 1869,
+      "name": "Xã Tri Lễ",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2036,
+      "name": "Xã Tuấn Sơn",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2026,
+      "name": "Xã Văn Lãng",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 1911,
+      "name": "Xã Vạn Linh",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 1902,
+      "name": "Xã Vân Nham",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2018,
+      "name": "Xã Văn Quan",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2017,
+      "name": "Xã Vũ Lăng",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2063,
+      "name": "Xã Vũ Lễ",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 723,
+      "name": "Xã Xuân Dương",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2061,
+      "name": "Xã Yên Bình",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    },
+    {
+      "id": 2020,
+      "name": "Xã Yên Phúc",
+      "kind": "W",
+      "provinceId": 11,
+      "provinceName": "Tỉnh Lạng Sơn"
+    }
+  ]
+}

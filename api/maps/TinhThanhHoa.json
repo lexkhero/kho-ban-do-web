@@ -1,0 +1,1200 @@
+{
+  "name": "TinhThanhHoa",
+  "scope": {
+    "type": "province",
+    "signature": "province:13"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "e58700d1d2e89803968f082cfe77ff2b97f53e5824d8f423091d0ae182f9fe27",
+  "createdAt": "2026-12-09T03:47:17.286Z",
+  "updatedAt": "2026-12-09T03:47:17.248Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 166,
+  "points": 114706,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhThanhHoa.js",
+      "size": 11952541,
+      "url": "js/data-map/TinhThanhHoa.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhThanhHoa.js",
+      "size": 5267033,
+      "url": "js/data-map/ConvertToaDo_TinhThanhHoa.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhThanhHoa.js",
+      "size": 1601454,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhThanhHoa.js"
+    }
+  },
+  "download": "download/TinhThanhHoa.zip",
+  "geojson": "api/maps/TinhThanhHoa.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 818,
+      "name": "Phường Bỉm Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1969,
+      "name": "Phường Đào Duy Từ",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1734,
+      "name": "Phường Đông Quang",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1737,
+      "name": "Phường Đông Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1739,
+      "name": "Phường Đông Tiến",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2188,
+      "name": "Phường Hạc Thành",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1186,
+      "name": "Phường Hải Bình",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1756,
+      "name": "Phường Hải Lĩnh",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1744,
+      "name": "Phường Hàm Rồng",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1747,
+      "name": "Phường Nam Sầm Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2232,
+      "name": "Phường Nghi Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1754,
+      "name": "Phường Ngọc Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1745,
+      "name": "Phường Nguyệt Viên",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1733,
+      "name": "Phường Quảng Phú",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1748,
+      "name": "Phường Quang Trung",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1746,
+      "name": "Phường Sầm Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1755,
+      "name": "Phường Tân Dân",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1757,
+      "name": "Phường Tĩnh Gia",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1974,
+      "name": "Phường Trúc Lâm",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1576,
+      "name": "Xã An Nông",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2166,
+      "name": "Xã Ba Đình",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1623,
+      "name": "Xã Bá Thước",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2242,
+      "name": "Xã Bát Mọt",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1555,
+      "name": "Xã Biện Thượng",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1296,
+      "name": "Xã Các Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1679,
+      "name": "Xã Cẩm Tân",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1660,
+      "name": "Xã Cẩm Thạch",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1668,
+      "name": "Xã Cẩm Thủy",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1670,
+      "name": "Xã Cẩm Tú",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1678,
+      "name": "Xã Cẩm Vân",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1644,
+      "name": "Xã Cổ Lũng",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1448,
+      "name": "Xã Công Chính",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1636,
+      "name": "Xã Điền Lư",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1633,
+      "name": "Xã Điền Quang",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1491,
+      "name": "Xã Định Hòa",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1489,
+      "name": "Xã Định Tân",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1618,
+      "name": "Xã Đồng Lương",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1329,
+      "name": "Xã Đông Thành",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1583,
+      "name": "Xã Đồng Tiến",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1621,
+      "name": "Xã Giao An",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1315,
+      "name": "Xã Hà Long",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1311,
+      "name": "Xã Hà Trung",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1336,
+      "name": "Xã Hậu Lộc",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1607,
+      "name": "Xã Hiền Kiệt",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1363,
+      "name": "Xã Hồ Vương",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1340,
+      "name": "Xã Hoa Lộc",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1704,
+      "name": "Xã Hóa Quỳ",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1390,
+      "name": "Xã Hoằng Châu",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1406,
+      "name": "Xã Hoằng Giang",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2167,
+      "name": "Xã Hoằng Hóa",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1375,
+      "name": "Xã Hoằng Lộc",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1401,
+      "name": "Xã Hoằng Phú",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1394,
+      "name": "Xã Hoằng Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2162,
+      "name": "Xã Hoằng Thanh",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1370,
+      "name": "Xã Hoằng Tiến",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1321,
+      "name": "Xã Hoạt Giang",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1591,
+      "name": "Xã Hồi Xuân",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1571,
+      "name": "Xã Hợp Tiến",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1659,
+      "name": "Xã Kiên Thọ",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1680,
+      "name": "Xã Kim Tân",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1522,
+      "name": "Xã Lam Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1617,
+      "name": "Xã Linh Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1325,
+      "name": "Xã Lĩnh Toại",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1725,
+      "name": "Xã Luận Thành",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2239,
+      "name": "Xã Lương Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1413,
+      "name": "Xã Lưu Vệ",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1708,
+      "name": "Xã Mậu Lâm",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2186,
+      "name": "Xã Minh Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1976,
+      "name": "Xã Mường Chanh",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2187,
+      "name": "Xã Mường Lát",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2196,
+      "name": "Xã Mường Lý",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2159,
+      "name": "Xã Mường Mìn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 188,
+      "name": "Xã Na Mèo",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1595,
+      "name": "Xã Nam Xuân",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1368,
+      "name": "Xã Nga An",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1346,
+      "name": "Xã Nga Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1347,
+      "name": "Xã Nga Thắng",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2179,
+      "name": "Xã Ngọc Lặc",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2181,
+      "name": "Xã Ngọc Liên",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1681,
+      "name": "Xã Ngọc Trạo",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1653,
+      "name": "Xã Nguyệt Ấn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2108,
+      "name": "Xã Nhi Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1711,
+      "name": "Xã Như Thanh",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1690,
+      "name": "Xã Như Xuân",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1431,
+      "name": "Xã Nông Cống",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1609,
+      "name": "Xã Phú Lệ",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2192,
+      "name": "Xã Phú Xuân",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2178,
+      "name": "Xã Pù Luông",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2194,
+      "name": "Xã Pù Nhi",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1615,
+      "name": "Xã Quan Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2148,
+      "name": "Xã Quảng Bình",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1991,
+      "name": "Xã Quang Chiểu",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1428,
+      "name": "Xã Quảng Chính",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1422,
+      "name": "Xã Quảng Ngọc",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1427,
+      "name": "Xã Quảng Ninh",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1421,
+      "name": "Xã Quảng Yên",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1474,
+      "name": "Xã Quý Lộc",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1641,
+      "name": "Xã Quý Lương",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1517,
+      "name": "Xã Sao Vàng",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 233,
+      "name": "Xã Sơn Điện",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 226,
+      "name": "Xã Sơn Thủy",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2099,
+      "name": "Xã Tam Chung",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1614,
+      "name": "Xã Tam Lư",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 244,
+      "name": "Xã Tam Thanh",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1578,
+      "name": "Xã Tân Ninh",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1730,
+      "name": "Xã Tân Thành",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1365,
+      "name": "Xã Tân Tiến",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1551,
+      "name": "Xã Tây Đô",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1685,
+      "name": "Xã Thạch Bình",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2180,
+      "name": "Xã Thạch Lập",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1687,
+      "name": "Xã Thạch Quảng",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1437,
+      "name": "Xã Thăng Bình",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1731,
+      "name": "Xã Thắng Lộc",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1432,
+      "name": "Xã Thắng Lợi",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2234,
+      "name": "Xã Thanh Kỳ",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2236,
+      "name": "Xã Thanh Phong",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2237,
+      "name": "Xã Thanh Quân",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 681,
+      "name": "Xã Thành Vinh",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1603,
+      "name": "Xã Thiên Phủ",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1626,
+      "name": "Xã Thiết Ống",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1450,
+      "name": "Xã Thiệu Hóa",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1451,
+      "name": "Xã Thiệu Quang",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1453,
+      "name": "Xã Thiệu Tiến",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1459,
+      "name": "Xã Thiệu Toán",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1463,
+      "name": "Xã Thiệu Trung",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1561,
+      "name": "Xã Thọ Bình",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1530,
+      "name": "Xã Thọ Lập",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1505,
+      "name": "Xã Thọ Long",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1564,
+      "name": "Xã Thọ Ngọc",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1568,
+      "name": "Xã Thọ Phú",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1500,
+      "name": "Xã Thọ Xuân",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1695,
+      "name": "Xã Thượng Ninh",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1724,
+      "name": "Xã Thường Xuân",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2149,
+      "name": "Xã Tiên Trang",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2145,
+      "name": "Xã Tống Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1327,
+      "name": "Xã Triệu Lộc",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1559,
+      "name": "Xã Triệu Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1433,
+      "name": "Xã Trung Chính",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1616,
+      "name": "Xã Trung Hạ",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2197,
+      "name": "Xã Trung Lý",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 152,
+      "name": "Xã Trung Sơn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1612,
+      "name": "Xã Trung Thành",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2233,
+      "name": "Xã Trường Lâm",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1436,
+      "name": "Xã Trường Văn",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1441,
+      "name": "Xã Tượng Lĩnh",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 103,
+      "name": "Xã Vân Du",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1187,
+      "name": "Xã Vạn Lộc",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1632,
+      "name": "Xã Văn Nho",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1619,
+      "name": "Xã Văn Phú",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2240,
+      "name": "Xã Vạn Xuân",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1546,
+      "name": "Xã Vĩnh Lộc",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2235,
+      "name": "Xã Xuân Bình",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2238,
+      "name": "Xã Xuân Chinh",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1705,
+      "name": "Xã Xuân Du",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1515,
+      "name": "Xã Xuân Hòa",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1541,
+      "name": "Xã Xuân Lập",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 141,
+      "name": "Xã Xuân Thái",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1535,
+      "name": "Xã Xuân Tín",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1468,
+      "name": "Xã Yên Định",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 227,
+      "name": "Xã Yên Khương",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 2241,
+      "name": "Xã Yên Nhân",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1484,
+      "name": "Xã Yên Ninh",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1473,
+      "name": "Xã Yên Phú",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 486,
+      "name": "Xã Yên Thắng",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1713,
+      "name": "Xã Yên Thọ",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    },
+    {
+      "id": 1470,
+      "name": "Xã Yên Trường",
+      "kind": "W",
+      "provinceId": 13,
+      "provinceName": "Tỉnh Thanh Hóa"
+    }
+  ]
+}

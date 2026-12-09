@@ -1,0 +1,584 @@
+{
+  "name": "TinhQuangTri",
+  "scope": {
+    "type": "province",
+    "signature": "province:4"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "c697b812c0fb92869e7cfd13a7e7dd22bdd1dc9569cb2af9095683a40d5634dd",
+  "createdAt": "2026-12-09T03:46:39.627Z",
+  "updatedAt": "2026-12-09T03:46:39.601Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 78,
+  "points": 71880,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhQuangTri.js",
+      "size": 7482505,
+      "url": "js/data-map/TinhQuangTri.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhQuangTri.js",
+      "size": 3307620,
+      "url": "js/data-map/ConvertToaDo_TinhQuangTri.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhQuangTri.js",
+      "size": 1028459,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhQuangTri.js"
+    }
+  },
+  "download": "download/TinhQuangTri.zip",
+  "geojson": "api/maps/TinhQuangTri.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 2750,
+      "name": "Đặc Khu Cồn Cỏ",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2748,
+      "name": "Phường Ba Đồn",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2700,
+      "name": "Phường Bắc Gianh",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2703,
+      "name": "Phường Đông Hà",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2746,
+      "name": "Phường Đồng Hới",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 229,
+      "name": "Phường Đồng Sơn",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2693,
+      "name": "Phường Đồng Thuận",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 48,
+      "name": "Phường Nam Đông Hà",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 52,
+      "name": "Phường Quảng Trị",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 576,
+      "name": "Xã A Dơi",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 585,
+      "name": "Xã Ái Tử",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 1320,
+      "name": "Xã Ba Lòng",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 531,
+      "name": "Xã Bắc Trạch",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2674,
+      "name": "Xã Bến Hải",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 540,
+      "name": "Xã Bến Quan",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 533,
+      "name": "Xã Bố Trạch",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2744,
+      "name": "Xã Cam Hồng",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 554,
+      "name": "Xã Cam Lộ",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 541,
+      "name": "Xã Cồn Tiên",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 537,
+      "name": "Xã Cửa Tùng",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 548,
+      "name": "Xã Cửa Việt",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 875,
+      "name": "Xã Đakrông",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 819,
+      "name": "Xã Dân Hóa",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2685,
+      "name": "Xã Diên Sanh",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 760,
+      "name": "Xã Đồng Lê",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 144,
+      "name": "Xã Đông Trạch",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 303,
+      "name": "Xã Gio Linh",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 1216,
+      "name": "Xã Hải Lăng",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 555,
+      "name": "Xã Hiếu Giang",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 528,
+      "name": "Xã Hòa Trạch",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 532,
+      "name": "Xã Hoàn Lão",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 556,
+      "name": "Xã Hướng Hiệp",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 361,
+      "name": "Xã Hướng Lập",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 563,
+      "name": "Xã Hướng Phùng",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 567,
+      "name": "Xã Khe Sanh",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 822,
+      "name": "Xã Kim Điền",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2670,
+      "name": "Xã Kim Ngân",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 588,
+      "name": "Xã Kim Phú",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 1512,
+      "name": "Xã La Lay",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 569,
+      "name": "Xã Lao Bảo",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2666,
+      "name": "Xã Lệ Ninh",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2741,
+      "name": "Xã Lệ Thủy",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 570,
+      "name": "Xã Lìa",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 523,
+      "name": "Xã Minh Hóa",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 1333,
+      "name": "Xã Mỹ Thủy",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 587,
+      "name": "Xã Nam Ba Đồn",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2682,
+      "name": "Xã Nam Cửa Việt",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2737,
+      "name": "Xã Nam Gianh",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 1328,
+      "name": "Xã Nam Hải Lăng",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 534,
+      "name": "Xã Nam Trạch",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2739,
+      "name": "Xã Ninh Châu",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 530,
+      "name": "Xã Phong Nha",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 1115,
+      "name": "Xã Phú Trạch",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 535,
+      "name": "Xã Quảng Ninh",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 527,
+      "name": "Xã Quảng Trạch",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2657,
+      "name": "Xã Sen Ngư",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 1513,
+      "name": "Xã Tà Rụt",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 525,
+      "name": "Xã Tân Gianh",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 568,
+      "name": "Xã Tân Lập",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2660,
+      "name": "Xã Tân Mỹ",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 821,
+      "name": "Xã Tân Thành",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 529,
+      "name": "Xã Thượng Trạch",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 591,
+      "name": "Xã Triệu Bình",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2678,
+      "name": "Xã Triệu Cơ",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 577,
+      "name": "Xã Triệu Phong",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 526,
+      "name": "Xã Trung Thuần",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 589,
+      "name": "Xã Trường Ninh",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2663,
+      "name": "Xã Trường Phú",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 590,
+      "name": "Xã Trường Sơn",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 1109,
+      "name": "Xã Tuyên Bình",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 524,
+      "name": "Xã Tuyên Hóa",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 1114,
+      "name": "Xã Tuyên Lâm",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 1111,
+      "name": "Xã Tuyên Phú",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 1113,
+      "name": "Xã Tuyên Sơn",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 2689,
+      "name": "Xã Vĩnh Định",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 538,
+      "name": "Xã Vĩnh Hoàng",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 220,
+      "name": "Xã Vĩnh Linh",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    },
+    {
+      "id": 539,
+      "name": "Xã Vĩnh Thủy",
+      "kind": "W",
+      "provinceId": 4,
+      "provinceName": "Tỉnh Quảng Trị"
+    }
+  ]
+}

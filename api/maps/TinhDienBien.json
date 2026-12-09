@@ -1,0 +1,353 @@
+{
+  "name": "TinhDienBien",
+  "scope": {
+    "type": "province",
+    "signature": "province:3"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "09fbea7f70a5d58c4484735335e8d2ccd725638bc50ffa10e767b78898d02b9c",
+  "createdAt": "2026-12-09T03:46:35.788Z",
+  "updatedAt": "2026-12-09T03:46:35.765Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 45,
+  "points": 65254,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhDienBien.js",
+      "size": 6783873,
+      "url": "js/data-map/TinhDienBien.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhDienBien.js",
+      "size": 2992492,
+      "url": "js/data-map/ConvertToaDo_TinhDienBien.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhDienBien.js",
+      "size": 907586,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhDienBien.js"
+    }
+  },
+  "download": "download/TinhDienBien.zip",
+  "geojson": "api/maps/TinhDienBien.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 1238,
+      "name": "Phường Điện Biên Phủ",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1237,
+      "name": "Phường Mường Lay",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1242,
+      "name": "Phường Mường Thanh",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1209,
+      "name": "Xã Búng Lao",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1189,
+      "name": "Xã Chà Tở",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1205,
+      "name": "Xã Chiềng Sinh",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1206,
+      "name": "Xã Mường Ảng",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1184,
+      "name": "Xã Mường Chà",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1210,
+      "name": "Xã Mường Lạn",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1225,
+      "name": "Xã Mường Luân",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1203,
+      "name": "Xã Mường Mùn",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1219,
+      "name": "Xã Mường Nhà",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1170,
+      "name": "Xã Mường Nhé",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1211,
+      "name": "Xã Mường Phăng",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1195,
+      "name": "Xã Mường Pồn",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 866,
+      "name": "Xã Mường Toong",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1192,
+      "name": "Xã Mường Tùng",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1188,
+      "name": "Xã Nà Bủng",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1179,
+      "name": "Xã Nà Hỳ",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1191,
+      "name": "Xã Na Sang",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1221,
+      "name": "Xã Na Son",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1208,
+      "name": "Xã Nà Tấu",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 67,
+      "name": "Xã Nậm Kè",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1194,
+      "name": "Xã Nậm Nèn",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1218,
+      "name": "Xã Núa Ngam",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1193,
+      "name": "Xã Pa Ham",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1232,
+      "name": "Xã Phình Giàng",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1223,
+      "name": "Xã Pu Nhi",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1204,
+      "name": "Xã Pú Nhung",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1202,
+      "name": "Xã Quài Tở",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1178,
+      "name": "Xã Quảng Lâm",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1217,
+      "name": "Xã Sam Mứn",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1200,
+      "name": "Xã Sáng Nhè",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1190,
+      "name": "Xã Si Pa Phìn",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1197,
+      "name": "Xã Sín Chải",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1174,
+      "name": "Xã Sín Thầu",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1198,
+      "name": "Xã Sính Phình",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1214,
+      "name": "Xã Thanh An",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1213,
+      "name": "Xã Thanh Nưa",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1215,
+      "name": "Xã Thanh Yên",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1231,
+      "name": "Xã Tìa Dình",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1196,
+      "name": "Xã Tủa Chùa",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1199,
+      "name": "Xã Tủa Thàng",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1201,
+      "name": "Xã Tuần Giáo",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    },
+    {
+      "id": 1222,
+      "name": "Xã Xa Dung",
+      "kind": "W",
+      "provinceId": 3,
+      "provinceName": "Tỉnh Điện Biên"
+    }
+  ]
+}

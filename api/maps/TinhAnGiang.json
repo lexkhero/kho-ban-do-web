@@ -1,0 +1,752 @@
+{
+  "name": "TinhAnGiang",
+  "scope": {
+    "type": "province",
+    "signature": "province:34"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "2f510b65df1cecc9c72637bc10af64ccc0e5d9d13cc5366ed25fe76a1857742b",
+  "createdAt": "2026-12-09T03:48:34.141Z",
+  "updatedAt": "2026-12-09T03:48:34.125Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 102,
+  "points": 27172,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhAnGiang.js",
+      "size": 2857442,
+      "url": "js/data-map/TinhAnGiang.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhAnGiang.js",
+      "size": 1283940,
+      "url": "js/data-map/ConvertToaDo_TinhAnGiang.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhAnGiang.js",
+      "size": 400844,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhAnGiang.js"
+    }
+  },
+  "download": "download/TinhAnGiang.zip",
+  "geojson": "api/maps/TinhAnGiang.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 2813,
+      "name": "Đặc Khu Kiên Hải",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 1295,
+      "name": "Đặc Khu Phú Quốc",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 247,
+      "name": "Đặc Khu Thổ Châu",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2819,
+      "name": "Phường Bình Đức",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2881,
+      "name": "Phường Châu Đốc",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2821,
+      "name": "Phường Chi Lăng",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 333,
+      "name": "Phường Hà Tiên",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2835,
+      "name": "Phường Long Phú",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2818,
+      "name": "Phường Long Xuyên",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2828,
+      "name": "Phường Mỹ Thới",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 1689,
+      "name": "Phường Rạch Giá",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2827,
+      "name": "Phường Tân Châu",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2893,
+      "name": "Phường Thới Sơn",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2896,
+      "name": "Phường Tịnh Biên",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2811,
+      "name": "Phường Tô Châu",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2891,
+      "name": "Phường Vĩnh Tế",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 1686,
+      "name": "Phường Vĩnh Thông",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2862,
+      "name": "Xã An Biên",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2807,
+      "name": "Xã An Châu",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 377,
+      "name": "Xã An Cư",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2878,
+      "name": "Xã An Minh",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2886,
+      "name": "Xã An Phú",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2897,
+      "name": "Xã Ba Chúc",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2861,
+      "name": "Xã Bình An",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2754,
+      "name": "Xã Bình Giang",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2812,
+      "name": "Xã Bình Hòa",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2836,
+      "name": "Xã Bình Mỹ",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2840,
+      "name": "Xã Bình Sơn",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2831,
+      "name": "Xã Bình Thạnh Đông",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 331,
+      "name": "Xã Cần Đăng",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2804,
+      "name": "Xã Châu Phong",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2841,
+      "name": "Xã Châu Phú",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2483,
+      "name": "Xã Châu Thành",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2825,
+      "name": "Xã Chợ Mới",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2824,
+      "name": "Xã Chợ Vàm",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2846,
+      "name": "Xã Cô Tô",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2817,
+      "name": "Xã Cù Lao Giêng",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2865,
+      "name": "Xã Định Hòa",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2833,
+      "name": "Xã Định Mỹ",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2863,
+      "name": "Xã Đông Hòa",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2864,
+      "name": "Xã Đông Hưng",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2859,
+      "name": "Xã Đông Thái",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2899,
+      "name": "Xã Giang Thành",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 919,
+      "name": "Xã Giồng Riềng",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 752,
+      "name": "Xã Gò Quao",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2816,
+      "name": "Xã Hòa Điền",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 295,
+      "name": "Xã Hòa Hưng",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2806,
+      "name": "Xã Hòa Lạc",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 705,
+      "name": "Xã Hòa Thuận",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2815,
+      "name": "Xã Hội An",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2847,
+      "name": "Xã Hòn Đất",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2749,
+      "name": "Xã Hòn Nghệ",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 920,
+      "name": "Xã Khánh Bình",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2808,
+      "name": "Xã Kiên Lương",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2826,
+      "name": "Xã Long Điền",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2810,
+      "name": "Xã Long Kiến",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 332,
+      "name": "Xã Long Thạnh",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2805,
+      "name": "Xã Mỹ Đức",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2751,
+      "name": "Xã Mỹ Hòa Hưng",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2852,
+      "name": "Xã Mỹ Thuận",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2870,
+      "name": "Xã Ngọc Chúc",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2871,
+      "name": "Xã Nhơn Hội",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2814,
+      "name": "Xã Nhơn Mỹ",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2843,
+      "name": "Xã Núi Cấm",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2844,
+      "name": "Xã Ô Lâm",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2848,
+      "name": "Xã Óc Eo",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2829,
+      "name": "Xã Phú An",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2830,
+      "name": "Xã Phú Hòa",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2874,
+      "name": "Xã Phú Hữu",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2822,
+      "name": "Xã Phú Lâm",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2837,
+      "name": "Xã Phú Tân",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 464,
+      "name": "Xã Sơn Hải",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2849,
+      "name": "Xã Sơn Kiên",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2888,
+      "name": "Xã Tân An",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2855,
+      "name": "Xã Tân Hiệp",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2854,
+      "name": "Xã Tân Hội",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2860,
+      "name": "Xã Tân Thạnh",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 330,
+      "name": "Xã Tây Phú",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2480,
+      "name": "Xã Tây Yên",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2857,
+      "name": "Xã Thạnh Đông",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2873,
+      "name": "Xã Thạnh Hưng",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2858,
+      "name": "Xã Thạnh Lộc",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2839,
+      "name": "Xã Thạnh Mỹ Tây",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2820,
+      "name": "Xã Thoại Sơn",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 230,
+      "name": "Xã Tiên Hải",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2809,
+      "name": "Xã Tri Tôn",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2880,
+      "name": "Xã U Minh Thượng",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2876,
+      "name": "Xã Vân Khánh",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2853,
+      "name": "Xã Vĩnh An",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2883,
+      "name": "Xã Vĩnh Bình",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2898,
+      "name": "Xã Vĩnh Điều",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2892,
+      "name": "Xã Vĩnh Gia",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2850,
+      "name": "Xã Vĩnh Hanh",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2884,
+      "name": "Xã Vĩnh Hậu",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2867,
+      "name": "Xã Vĩnh Hòa",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2500,
+      "name": "Xã Vĩnh Hòa Hưng",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2868,
+      "name": "Xã Vĩnh Phong",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 368,
+      "name": "Xã Vĩnh Thạnh Trung",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2866,
+      "name": "Xã Vĩnh Thuận",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2832,
+      "name": "Xã Vĩnh Trạch",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 770,
+      "name": "Xã Vĩnh Tuy",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    },
+    {
+      "id": 2879,
+      "name": "Xã Vĩnh Xương",
+      "kind": "W",
+      "provinceId": 34,
+      "provinceName": "Tỉnh An Giang"
+    }
+  ]
+}

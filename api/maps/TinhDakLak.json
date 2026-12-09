@@ -1,0 +1,752 @@
+{
+  "name": "TinhDakLak",
+  "scope": {
+    "type": "province",
+    "signature": "province:9"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "04e9a20b52a94ca3e115a865666af59bd321b8d090d31ebbe870d94b9c8c087a",
+  "createdAt": "2026-12-09T03:46:59.441Z",
+  "updatedAt": "2026-12-09T03:46:59.407Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 102,
+  "points": 141864,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhDakLak.js",
+      "size": 14756642,
+      "url": "js/data-map/TinhDakLak.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhDakLak.js",
+      "size": 6543110,
+      "url": "js/data-map/ConvertToaDo_TinhDakLak.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhDakLak.js",
+      "size": 1992967,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhDakLak.js"
+    }
+  },
+  "download": "download/TinhDakLak.zip",
+  "geojson": "api/maps/TinhDakLak.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 685,
+      "name": "Phường Bình Kiến",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 451,
+      "name": "Phường Buôn Hồ",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 221,
+      "name": "Phường Buôn Ma Thuột",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 452,
+      "name": "Phường Cư Bao",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2745,
+      "name": "Phường Đông Hòa",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 450,
+      "name": "Phường Ea Kao",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2747,
+      "name": "Phường Hòa Hiệp",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 453,
+      "name": "Phường Phú Yên",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2742,
+      "name": "Phường Sông Cầu",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 447,
+      "name": "Phường Tân An",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 448,
+      "name": "Phường Tân Lập",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 449,
+      "name": "Phường Thành Nhất",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2803,
+      "name": "Phường Tuy Hòa",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 707,
+      "name": "Phường Xuân Đài",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 458,
+      "name": "Xã Buôn Đôn",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 380,
+      "name": "Xã Cư M`gar",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 404,
+      "name": "Xã Cư M`ta",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 385,
+      "name": "Xã Cư Pơng",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 145,
+      "name": "Xã Cư Prao",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 411,
+      "name": "Xã Cư Pui",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2738,
+      "name": "Xã Cư Yang",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 379,
+      "name": "Xã Cuôr Đăng",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 413,
+      "name": "Xã Đắk Liêng",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 417,
+      "name": "Xã Đắk Phơi",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 408,
+      "name": "Xã Dang Kang",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 392,
+      "name": "Xã Dliê Ya",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 446,
+      "name": "Xã Đồng Xuân",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 419,
+      "name": "Xã Dray Bhăng",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 154,
+      "name": "Xã Đức Bình",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 422,
+      "name": "Xã Dur Kmăl",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 443,
+      "name": "Xã Ea Bá",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2724,
+      "name": "Xã Ea Bung",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 389,
+      "name": "Xã Ea Drăng",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2720,
+      "name": "Xã Ea Drông",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 367,
+      "name": "Xã Ea H`Leo",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 872,
+      "name": "Xã Ea Hiao",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 398,
+      "name": "Xã Ea Kar",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 386,
+      "name": "Xã Ea Khăl",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2732,
+      "name": "Xã Ea Kiết",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 397,
+      "name": "Xã Ea Kly",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 874,
+      "name": "Xã Ea Knốp",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 370,
+      "name": "Xã Ea Knuếc",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 420,
+      "name": "Xã Ea KTur",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 45,
+      "name": "Xã Ea Ly",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2734,
+      "name": "Xã Ea M`Droh",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 415,
+      "name": "Xã Ea Na",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 418,
+      "name": "Xã Ea Ning",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2730,
+      "name": "Xã Ea Nuôl",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 399,
+      "name": "Xã Ea Ô",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 400,
+      "name": "Xã Ea Păl",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 396,
+      "name": "Xã Ea Phê",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 403,
+      "name": "Xã Ea Riêng",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 871,
+      "name": "Xã Ea Rốk",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2722,
+      "name": "Xã Ea Súp",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 461,
+      "name": "Xã Ea Trang",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 381,
+      "name": "Xã Ea Tul",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2728,
+      "name": "Xã Ea Wer",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 390,
+      "name": "Xã Ea Wy",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 438,
+      "name": "Xã Hòa Mỹ",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2718,
+      "name": "Xã Hòa Phú",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 153,
+      "name": "Xã Hòa Sơn",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 437,
+      "name": "Xã Hòa Thịnh",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 426,
+      "name": "Xã Hòa Xuân",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 870,
+      "name": "Xã Ia Lốp",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 463,
+      "name": "Xã Ia Rvê",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 405,
+      "name": "Xã Krông Á",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 421,
+      "name": "Xã Krông Ana",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 409,
+      "name": "Xã Krông Bông",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 384,
+      "name": "Xã Krông Búk",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 391,
+      "name": "Xã Krông Năng",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 462,
+      "name": "Xã Krông Nô",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 394,
+      "name": "Xã Krông Pắc",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 412,
+      "name": "Xã Liên Sơn Lắk",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 401,
+      "name": "Xã M`Drắk",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 416,
+      "name": "Xã Nam Ka",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 430,
+      "name": "Xã Ô Loan",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 433,
+      "name": "Xã Phú Hòa 1",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2740,
+      "name": "Xã Phú Hòa 2",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 478,
+      "name": "Xã Phú Mỡ",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 393,
+      "name": "Xã Phú Xuân",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 383,
+      "name": "Xã Pơng Drang",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2736,
+      "name": "Xã Quảng Phú",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 441,
+      "name": "Xã Sơn Hòa",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 439,
+      "name": "Xã Sơn Thành",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 444,
+      "name": "Xã Sông Hinh",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 876,
+      "name": "Xã Suối Trai",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 873,
+      "name": "Xã Tam Giang",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 395,
+      "name": "Xã Tân Tiến",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 436,
+      "name": "Xã Tây Hòa",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 882,
+      "name": "Xã Tây Sơn",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 428,
+      "name": "Xã Tuy An Bắc",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 429,
+      "name": "Xã Tuy An Đông",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 431,
+      "name": "Xã Tuy An Nam",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 432,
+      "name": "Xã Tuy An Tây",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 442,
+      "name": "Xã Vân Hòa",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 459,
+      "name": "Xã Vụ Bổn",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 425,
+      "name": "Xã Xuân Cảnh",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 885,
+      "name": "Xã Xuân Lãnh",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 2367,
+      "name": "Xã Xuân Lộc",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 445,
+      "name": "Xã Xuân Phước",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 649,
+      "name": "Xã Xuân Thọ",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    },
+    {
+      "id": 410,
+      "name": "Xã Yang Mao",
+      "kind": "W",
+      "provinceId": 9,
+      "provinceName": "Tỉnh Đắk Lắk"
+    }
+  ]
+}

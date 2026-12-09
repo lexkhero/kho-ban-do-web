@@ -1,0 +1,906 @@
+{
+  "name": "TinhVinhLong",
+  "scope": {
+    "type": "province",
+    "signature": "province:26"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "43aa893af6092d15b02ab914acbc5e35c32f6698e9b6a3bf928603c4e8d1ccf0",
+  "createdAt": "2026-12-09T03:48:05.283Z",
+  "updatedAt": "2026-12-09T03:48:05.263Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 124,
+  "points": 40830,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhVinhLong.js",
+      "size": 4274186,
+      "url": "js/data-map/TinhVinhLong.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhVinhLong.js",
+      "size": 1878953,
+      "url": "js/data-map/ConvertToaDo_TinhVinhLong.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhVinhLong.js",
+      "size": 563117,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhVinhLong.js"
+    }
+  },
+  "download": "download/TinhVinhLong.zip",
+  "geojson": "api/maps/TinhVinhLong.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 3250,
+      "name": "Phường An Hội",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3273,
+      "name": "Phường Bến Tre",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3272,
+      "name": "Phường Bình Minh",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 132,
+      "name": "Phường Cái Vồn",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 126,
+      "name": "Phường Đông Thành",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3277,
+      "name": "Phường Duyên Hải",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1297,
+      "name": "Phường Hòa Thuận",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3267,
+      "name": "Phường Long Châu",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3275,
+      "name": "Phường Long Đức",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3276,
+      "name": "Phường Nguyệt Hóa",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1310,
+      "name": "Phường Phú Khương",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3278,
+      "name": "Phường Phú Tân",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3268,
+      "name": "Phường Phước Hậu",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1476,
+      "name": "Phường Sơn Đông",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3270,
+      "name": "Phường Tân Hạnh",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1457,
+      "name": "Phường Tân Ngãi",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3248,
+      "name": "Phường Thanh Đức",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3274,
+      "name": "Phường Trà Vinh",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1472,
+      "name": "Phường Trường Long Hòa",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1323,
+      "name": "Xã An Bình",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1409,
+      "name": "Xã An Định",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3261,
+      "name": "Xã An Hiệp",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3260,
+      "name": "Xã An Ngãi Trung",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 808,
+      "name": "Xã An Phú Tân",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3233,
+      "name": "Xã An Qui",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3239,
+      "name": "Xã An Trường",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1429,
+      "name": "Xã Ba Tri",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3259,
+      "name": "Xã Bảo Thạnh",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1439,
+      "name": "Xã Bình Đại",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1361,
+      "name": "Xã Bình Phú",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1322,
+      "name": "Xã Bình Phước",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1350,
+      "name": "Xã Cái Ngang",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3225,
+      "name": "Xã Cái Nhum",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1357,
+      "name": "Xã Càng Long",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1366,
+      "name": "Xã Cầu Kè",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1252,
+      "name": "Xã Cầu Ngang",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1418,
+      "name": "Xã Châu Hòa",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3266,
+      "name": "Xã Châu Hưng",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3240,
+      "name": "Xã Châu Thành",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3249,
+      "name": "Xã Chợ Lách",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3243,
+      "name": "Xã Đại An",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1411,
+      "name": "Xã Đại Điền",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3244,
+      "name": "Xã Đôn Châu",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1247,
+      "name": "Xã Đông Hải",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3251,
+      "name": "Xã Đồng Khởi",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3219,
+      "name": "Xã Giao Long",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1415,
+      "name": "Xã Giồng Trôm",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1373,
+      "name": "Xã Hàm Giang",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1371,
+      "name": "Xã Hiệp Mỹ",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3231,
+      "name": "Xã Hiếu Phụng",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3232,
+      "name": "Xã Hiếu Thành",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1344,
+      "name": "Xã Hòa Bình",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3234,
+      "name": "Xã Hòa Hiệp",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1244,
+      "name": "Xã Hòa Minh",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1250,
+      "name": "Xã Hùng Hòa",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1403,
+      "name": "Xã Hưng Khánh Trung",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3241,
+      "name": "Xã Hưng Mỹ",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1414,
+      "name": "Xã Hưng Nhượng",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1410,
+      "name": "Xã Hương Mỹ",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3265,
+      "name": "Xã Lộc Thuận",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3197,
+      "name": "Xã Long Hiệp",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1324,
+      "name": "Xã Long Hồ",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1226,
+      "name": "Xã Long Hòa",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1356,
+      "name": "Xã Long Hữu",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1268,
+      "name": "Xã Long Thành",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1245,
+      "name": "Xã Long Vĩnh",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 982,
+      "name": "Xã Lục Sĩ Thành",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3263,
+      "name": "Xã Lương Hòa",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3262,
+      "name": "Xã Lương Phú",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1372,
+      "name": "Xã Lưu Nghiệp Anh",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1407,
+      "name": "Xã Mỏ Cày",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1412,
+      "name": "Xã Mỹ Chánh Hòa",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3242,
+      "name": "Xã Mỹ Long",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3238,
+      "name": "Xã Mỹ Thuận",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 121,
+      "name": "Xã Ngãi Tứ",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1377,
+      "name": "Xã Ngũ Lạc",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1360,
+      "name": "Xã Nhị Long",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3195,
+      "name": "Xã Nhị Trường",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3279,
+      "name": "Xã Nhơn Phú",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1309,
+      "name": "Xã Nhuận Phú Tân",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1487,
+      "name": "Xã Phong Thạnh",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3247,
+      "name": "Xã Phú Phụng",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3227,
+      "name": "Xã Phú Quới",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 650,
+      "name": "Xã Phú Thuận",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1378,
+      "name": "Xã Phú Túc",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1396,
+      "name": "Xã Phước Long",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1404,
+      "name": "Xã Phước Mỹ Trung",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3230,
+      "name": "Xã Quới An",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3253,
+      "name": "Xã Quới Điền",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1326,
+      "name": "Xã Quới Thiện",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1364,
+      "name": "Xã Song Lộc",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1349,
+      "name": "Xã Song Phú",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3235,
+      "name": "Xã Tam Bình",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1367,
+      "name": "Xã Tam Ngãi",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1359,
+      "name": "Xã Tân An",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1416,
+      "name": "Xã Tân Hào",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1249,
+      "name": "Xã Tân Hòa",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3191,
+      "name": "Xã Tân Long Hội",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3237,
+      "name": "Xã Tân Lược",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3246,
+      "name": "Xã Tân Phú",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3236,
+      "name": "Xã Tân Quới",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1405,
+      "name": "Xã Tân Thành Bình",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1424,
+      "name": "Xã Tân Thủy",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1430,
+      "name": "Xã Tân Xuân",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1251,
+      "name": "Xã Tập Ngãi",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1376,
+      "name": "Xã Tập Sơn",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3256,
+      "name": "Xã Thạnh Hải",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3257,
+      "name": "Xã Thạnh Phong",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3254,
+      "name": "Xã Thạnh Phú",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1438,
+      "name": "Xã Thạnh Phước",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1408,
+      "name": "Xã Thành Thới",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1440,
+      "name": "Xã Thạnh Trị",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3264,
+      "name": "Xã Thới Thuận",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1300,
+      "name": "Xã Tiên Thủy",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3193,
+      "name": "Xã Tiểu Cần",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1342,
+      "name": "Xã Trà Côn",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1254,
+      "name": "Xã Trà Cú",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 209,
+      "name": "Xã Trà Ôn",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1331,
+      "name": "Xã Trung Hiệp",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3229,
+      "name": "Xã Trung Ngãi",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 3228,
+      "name": "Xã Trung Thành",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1369,
+      "name": "Xã Vinh Kim",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1402,
+      "name": "Xã Vĩnh Thành",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    },
+    {
+      "id": 1343,
+      "name": "Xã Vĩnh Xuân",
+      "kind": "W",
+      "provinceId": 26,
+      "provinceName": "Tỉnh Vĩnh Long"
+    }
+  ]
+}

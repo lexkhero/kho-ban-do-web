@@ -1,0 +1,430 @@
+{
+  "name": "TinhCaoBang",
+  "scope": {
+    "type": "province",
+    "signature": "province:18"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "b818b245d92a0dc93a5028e9c0bb722e546f7c96a0d3196de8d4739f8111128c",
+  "createdAt": "2026-12-09T03:47:34.289Z",
+  "updatedAt": "2026-12-09T03:47:34.263Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 56,
+  "points": 61781,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhCaoBang.js",
+      "size": 6427161,
+      "url": "js/data-map/TinhCaoBang.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhCaoBang.js",
+      "size": 2834378,
+      "url": "js/data-map/ConvertToaDo_TinhCaoBang.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhCaoBang.js",
+      "size": 854170,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhCaoBang.js"
+    }
+  },
+  "download": "download/TinhCaoBang.zip",
+  "geojson": "api/maps/TinhCaoBang.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 1388,
+      "name": "Phường Nùng Trí Cao",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1465,
+      "name": "Phường Tân Giang",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1464,
+      "name": "Phường Thục Phán",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1337,
+      "name": "Xã Bạch Đằng",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1009,
+      "name": "Xã Bảo Lạc",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1004,
+      "name": "Xã Bảo Lâm",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1381,
+      "name": "Xã Bế Văn Đàn",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 2443,
+      "name": "Xã Ca Thành",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 651,
+      "name": "Xã Cần Yên",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1341,
+      "name": "Xã Canh Tân",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1014,
+      "name": "Xã Cô Ba",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1466,
+      "name": "Xã Cốc Pàng",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1444,
+      "name": "Xã Đàm Thủy",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1449,
+      "name": "Xã Đình Phong",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1434,
+      "name": "Xã Đoài Dương",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1387,
+      "name": "Xã Độc Lập",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1019,
+      "name": "Xã Đông Khê",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1023,
+      "name": "Xã Đức Long",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1456,
+      "name": "Xã Hạ Lang",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1308,
+      "name": "Xã Hà Quảng",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1392,
+      "name": "Xã Hạnh Phúc",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1182,
+      "name": "Xã Hòa An",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 826,
+      "name": "Xã Hưng Đạo",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 44,
+      "name": "Xã Huy Giáp",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 766,
+      "name": "Xã Khánh Xuân",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1348,
+      "name": "Xã Kim Đồng",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1330,
+      "name": "Xã Lũng Nặm",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1467,
+      "name": "Xã Lý Bôn",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1460,
+      "name": "Xã Lý Quốc",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1339,
+      "name": "Xã Minh Khai",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 778,
+      "name": "Xã Minh Tâm",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1469,
+      "name": "Xã Nam Quang",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1335,
+      "name": "Xã Nam Tuấn",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 769,
+      "name": "Xã Nguyên Bình",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1338,
+      "name": "Xã Nguyễn Huệ",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 767,
+      "name": "Xã Phan Thanh",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1353,
+      "name": "Xã Phục Hòa",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1393,
+      "name": "Xã Quang Hán",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1399,
+      "name": "Xã Quảng Lâm",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1462,
+      "name": "Xã Quang Long",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1398,
+      "name": "Xã Quang Trung",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1391,
+      "name": "Xã Quảng Uyên",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 827,
+      "name": "Xã Sơn Lộ",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 774,
+      "name": "Xã Tam Kim",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1351,
+      "name": "Xã Thạch An",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 768,
+      "name": "Xã Thành Công",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 691,
+      "name": "Xã Thanh Long",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 225,
+      "name": "Xã Thông Nông",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 777,
+      "name": "Xã Tĩnh Túc",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1334,
+      "name": "Xã Tổng Cọt",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1395,
+      "name": "Xã Trà Lĩnh",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1423,
+      "name": "Xã Trùng Khánh",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 228,
+      "name": "Xã Trường Hà",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 1461,
+      "name": "Xã Vinh Quý",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 699,
+      "name": "Xã Xuân Trường",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    },
+    {
+      "id": 2444,
+      "name": "Xã Yên Thổ",
+      "kind": "W",
+      "provinceId": 18,
+      "provinceName": "Tỉnh Cao Bằng"
+    }
+  ]
+}

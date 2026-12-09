@@ -1,0 +1,759 @@
+{
+  "name": "ThanhPhoCanTho",
+  "scope": {
+    "type": "province",
+    "signature": "province:25"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "a55e0e4209802d9ab617d15db3a4927f0b073a48084c5945250911cc32a84f94",
+  "createdAt": "2026-12-09T03:48:01.292Z",
+  "updatedAt": "2026-12-09T03:48:01.273Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 103,
+  "points": 33098,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/ThanhPhoCanTho.js",
+      "size": 3465742,
+      "url": "js/data-map/ThanhPhoCanTho.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_ThanhPhoCanTho.js",
+      "size": 1524333,
+      "url": "js/data-map/ConvertToaDo_ThanhPhoCanTho.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoCanTho.js",
+      "size": 460499,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoCanTho.js"
+    }
+  },
+  "download": "download/ThanhPhoCanTho.zip",
+  "geojson": "api/maps/ThanhPhoCanTho.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 2945,
+      "name": "Phường An Bình",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2977,
+      "name": "Phường Bình Thủy",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2980,
+      "name": "Phường Cái Khế",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 202,
+      "name": "Phường Cái Răng",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2495,
+      "name": "Phường Đại Thành",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 200,
+      "name": "Phường Hưng Phú",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 939,
+      "name": "Phường Khánh Hòa",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 839,
+      "name": "Phường Long Bình",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 851,
+      "name": "Phường Long Mỹ",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2460,
+      "name": "Phường Long Phú 1",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2947,
+      "name": "Phường Long Tuyền",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2972,
+      "name": "Phường Mỹ Quới",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 334,
+      "name": "Phường Mỹ Xuyên",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 884,
+      "name": "Phường Ngã Bảy",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2465,
+      "name": "Phường Ngã Năm",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2943,
+      "name": "Phường Ninh Kiều",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2949,
+      "name": "Phường Ô Môn",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2959,
+      "name": "Phường Phú Lợi",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 1167,
+      "name": "Phường Phước Thới",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2957,
+      "name": "Phường Sóc Trăng",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2956,
+      "name": "Phường Tân An",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2938,
+      "name": "Phường Tân Lộc",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 1172,
+      "name": "Phường Thới An Đông",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2951,
+      "name": "Phường Thới Long",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2958,
+      "name": "Phường Thốt Nốt",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2955,
+      "name": "Phường Thuận Hưng",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2953,
+      "name": "Phường Trung Nhứt",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2478,
+      "name": "Phường Vị Tân",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 761,
+      "name": "Phường Vị Thanh",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 923,
+      "name": "Phường Vĩnh Châu",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 1011,
+      "name": "Phường Vĩnh Phước",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2463,
+      "name": "Xã An Lạc Thôn",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 981,
+      "name": "Xã An Ninh",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2456,
+      "name": "Xã An Thạnh",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 983,
+      "name": "Xã Châu Thành",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2600,
+      "name": "Xã Cờ Đỏ",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2593,
+      "name": "Xã Cù Lao Dung",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 879,
+      "name": "Xã Đại Hải",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2967,
+      "name": "Xã Đại Ngãi",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2960,
+      "name": "Xã Đông Hiệp",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 984,
+      "name": "Xã Đông Phước",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2589,
+      "name": "Xã Đông Thuận",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 924,
+      "name": "Xã Gia Hòa",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 881,
+      "name": "Xã Hiệp Hưng",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 867,
+      "name": "Xã Hồ Đắc Kiện",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 846,
+      "name": "Xã Hòa An",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 763,
+      "name": "Xã Hỏa Lựu",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 1007,
+      "name": "Xã Hòa Tú",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2613,
+      "name": "Xã Kế Sách",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 1016,
+      "name": "Xã Lai Hòa",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2624,
+      "name": "Xã Lâm Tân",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2971,
+      "name": "Xã Lịch Hội Thượng",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2630,
+      "name": "Xã Liêu Tú",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 864,
+      "name": "Xã Long Hưng",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2969,
+      "name": "Xã Long Phú",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 780,
+      "name": "Xã Lương Tâm",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2619,
+      "name": "Xã Mỹ Hương",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2952,
+      "name": "Xã Mỹ Phước",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2616,
+      "name": "Xã Mỹ Tú",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2607,
+      "name": "Xã Ngọc Tố",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 206,
+      "name": "Xã Nhơn Ái",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2978,
+      "name": "Xã Nhơn Mỹ",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 940,
+      "name": "Xã Nhu Gia",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 222,
+      "name": "Xã Phong Điền",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 810,
+      "name": "Xã Phong Nẫm",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2487,
+      "name": "Xã Phú Hữu",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 335,
+      "name": "Xã Phú Lộc",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 1317,
+      "name": "Xã Phú Tâm",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2473,
+      "name": "Xã Phụng Hiệp",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2471,
+      "name": "Xã Phương Bình",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2628,
+      "name": "Xã Tài Văn",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 828,
+      "name": "Xã Tân Bình",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2459,
+      "name": "Xã Tân Hòa",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2622,
+      "name": "Xã Tân Long",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 906,
+      "name": "Xã Tân Phước Hưng",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2610,
+      "name": "Xã Tân Thạnh",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2963,
+      "name": "Xã Thạnh An",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 820,
+      "name": "Xã Thạnh Hòa",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2950,
+      "name": "Xã Thạnh Phú",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2965,
+      "name": "Xã Thạnh Quới",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2626,
+      "name": "Xã Thạnh Thới An",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2455,
+      "name": "Xã Thạnh Xuân",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2975,
+      "name": "Xã Thới An Hội",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2936,
+      "name": "Xã Thới Hưng",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 304,
+      "name": "Xã Thới Lai",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 1318,
+      "name": "Xã Thuận Hòa",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2973,
+      "name": "Xã Trần Đề",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2603,
+      "name": "Xã Trung Hưng",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 1316,
+      "name": "Xã Trường Khánh",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 276,
+      "name": "Xã Trường Long",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 278,
+      "name": "Xã Trường Long Tây",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2461,
+      "name": "Xã Trường Thành",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 282,
+      "name": "Xã Trường Xuân",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2489,
+      "name": "Xã Vị Thanh 1",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 834,
+      "name": "Xã Vị Thủy",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2954,
+      "name": "Xã Vĩnh Hải",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2974,
+      "name": "Xã Vĩnh Lợi",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2961,
+      "name": "Xã Vĩnh Thạnh",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 779,
+      "name": "Xã Vĩnh Thuận Đông",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 2962,
+      "name": "Xã Vĩnh Trinh",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 830,
+      "name": "Xã Vĩnh Tường",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 772,
+      "name": "Xã Vĩnh Viễn",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    },
+    {
+      "id": 849,
+      "name": "Xã Xà Phiên",
+      "kind": "W",
+      "provinceId": 25,
+      "provinceName": "Thành Phố Cần Thơ"
+    }
+  ]
+}

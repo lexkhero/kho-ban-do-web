@@ -1,0 +1,920 @@
+{
+  "name": "ThanhPhoHaNoi",
+  "scope": {
+    "type": "province",
+    "signature": "province:23"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "bf59ccfa418fbf4f78cd4f1e41652fa5c8ba498413484fd5ae2628d4bace5554",
+  "createdAt": "2026-12-09T03:47:54.310Z",
+  "updatedAt": "2026-12-09T03:47:54.291Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 126,
+  "points": 35304,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/ThanhPhoHaNoi.js",
+      "size": 3701517,
+      "url": "js/data-map/ThanhPhoHaNoi.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_ThanhPhoHaNoi.js",
+      "size": 1626202,
+      "url": "js/data-map/ConvertToaDo_ThanhPhoHaNoi.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoHaNoi.js",
+      "size": 489081,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoHaNoi.js"
+    }
+  },
+  "download": "download/ThanhPhoHaNoi.zip",
+  "geojson": "api/maps/ThanhPhoHaNoi.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 3287,
+      "name": "Phường Ba Đình",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1488,
+      "name": "Phường Bạch Mai",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1173,
+      "name": "Phường Bồ Đề",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3269,
+      "name": "Phường Cầu Giấy",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2591,
+      "name": "Phường Chương Mỹ",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1142,
+      "name": "Phường Cửa Nam",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3295,
+      "name": "Phường Đại Mỗ",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3291,
+      "name": "Phường Định Công",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1492,
+      "name": "Phường Đống Đa",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3107,
+      "name": "Phường Đông Ngạc",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3298,
+      "name": "Phường Dương Nội",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1397,
+      "name": "Phường Giảng Võ",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3297,
+      "name": "Phường Hà Đông",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1454,
+      "name": "Phường Hai Bà Trưng",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 860,
+      "name": "Phường Hoàn Kiếm",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3245,
+      "name": "Phường Hoàng Liệt",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 791,
+      "name": "Phường Hoàng Mai",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3289,
+      "name": "Phường Hồng Hà",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3255,
+      "name": "Phường Khương Đình",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2587,
+      "name": "Phường Kiến Hưng",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1504,
+      "name": "Phường Kim Liên",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 627,
+      "name": "Phường Láng",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3285,
+      "name": "Phường Lĩnh Nam",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2468,
+      "name": "Phường Long Biên",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1126,
+      "name": "Phường Nghĩa Đô",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3288,
+      "name": "Phường Ngọc Hà",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2458,
+      "name": "Phường Ô Chợ Dừa",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3060,
+      "name": "Phường Phú Diễn",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2469,
+      "name": "Phường Phú Lương",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3271,
+      "name": "Phường Phú Thượng",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1352,
+      "name": "Phường Phúc Lợi",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3258,
+      "name": "Phường Phương Liệt",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2596,
+      "name": "Phường Sơn Tây",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3293,
+      "name": "Phường Tây Hồ",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1147,
+      "name": "Phường Tây Mỗ",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2964,
+      "name": "Phường Tây Tựu",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3300,
+      "name": "Phường Thanh Liệt",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3252,
+      "name": "Phường Thanh Xuân",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3294,
+      "name": "Phường Thượng Cát",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1139,
+      "name": "Phường Từ Liêm",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2605,
+      "name": "Phường Tùng Thiện",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2467,
+      "name": "Phường Tương Mai",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 625,
+      "name": "Phường Văn Miếu - Quốc Tử Giám",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1345,
+      "name": "Phường Việt Hưng",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3290,
+      "name": "Phường Vĩnh Hưng",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1458,
+      "name": "Phường Vĩnh Tuy",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3083,
+      "name": "Phường Xuân Đỉnh",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3296,
+      "name": "Phường Xuân Phương",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1128,
+      "name": "Phường Yên Hòa",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3299,
+      "name": "Phường Yên Nghĩa",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1123,
+      "name": "Phường Yên Sở",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3315,
+      "name": "Xã An Khánh",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3152,
+      "name": "Xã Ba Vì",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3310,
+      "name": "Xã Bất Bạt",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3318,
+      "name": "Xã Bát Tràng",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2976,
+      "name": "Xã Bình Minh",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3304,
+      "name": "Xã Chương Dương",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 288,
+      "name": "Xã Chuyên Mỹ",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3146,
+      "name": "Xã Cổ Đô",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1672,
+      "name": "Xã Đa Phúc",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3301,
+      "name": "Xã Đại Thanh",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 263,
+      "name": "Xã Đại Xuyên",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1354,
+      "name": "Xã Dân Hòa",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1634,
+      "name": "Xã Đan Phượng",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1443,
+      "name": "Xã Đoài Phương",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3319,
+      "name": "Xã Đông Anh",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3314,
+      "name": "Xã Dương Hòa",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1642,
+      "name": "Xã Gia Lâm",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1446,
+      "name": "Xã Hạ Bằng",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3159,
+      "name": "Xã Hát Môn",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3312,
+      "name": "Xã Hòa Lạc",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1384,
+      "name": "Xã Hòa Phú",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1611,
+      "name": "Xã Hòa Xá",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3313,
+      "name": "Xã Hoài Đức",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1382,
+      "name": "Xã Hồng Sơn",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2970,
+      "name": "Xã Hồng Vân",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1625,
+      "name": "Xã Hưng Đạo",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1598,
+      "name": "Xã Hương Sơn",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1452,
+      "name": "Xã Kiều Phú",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1674,
+      "name": "Xã Kim Anh",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3317,
+      "name": "Xã Liên Minh",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3322,
+      "name": "Xã Mê Linh",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1419,
+      "name": "Xã Minh Châu",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2979,
+      "name": "Xã Mỹ Đức",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2966,
+      "name": "Xã Nam Phù",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3302,
+      "name": "Xã Ngọc Hồi",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1673,
+      "name": "Xã Nội Bài",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3316,
+      "name": "Xã Ô Diên",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1455,
+      "name": "Xã Phú Cát",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1627,
+      "name": "Xã Phù Đổng",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1362,
+      "name": "Xã Phú Nghĩa",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3305,
+      "name": "Xã Phú Xuyên",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3311,
+      "name": "Xã Phúc Lộc",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1358,
+      "name": "Xã Phúc Sơn",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3320,
+      "name": "Xã Phúc Thịnh",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1445,
+      "name": "Xã Phúc Thọ",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3306,
+      "name": "Xã Phượng Dực",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1383,
+      "name": "Xã Quảng Bị",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3324,
+      "name": "Xã Quang Minh",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1435,
+      "name": "Xã Quảng Oai",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1624,
+      "name": "Xã Quốc Oai",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1671,
+      "name": "Xã Sóc Sơn",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1629,
+      "name": "Xã Sơn Đồng",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3149,
+      "name": "Xã Suối Hai",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3308,
+      "name": "Xã Tam Hưng",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1447,
+      "name": "Xã Tây Phương",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1622,
+      "name": "Xã Thạch Thất",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3307,
+      "name": "Xã Thanh Oai",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3292,
+      "name": "Xã Thanh Trì",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3321,
+      "name": "Xã Thiên Lộc",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1630,
+      "name": "Xã Thư Lâm",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1643,
+      "name": "Xã Thuận An",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3303,
+      "name": "Xã Thượng Phúc",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2968,
+      "name": "Xã Thường Tín",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3165,
+      "name": "Xã Tiến Thắng",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1380,
+      "name": "Xã Trần Phú",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2053,
+      "name": "Xã Trung Giã",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1610,
+      "name": "Xã Ứng Hòa",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3309,
+      "name": "Xã Ứng Thiên",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1355,
+      "name": "Xã Vân Đình",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 2426,
+      "name": "Xã Vật Lại",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1657,
+      "name": "Xã Vĩnh Thanh",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 1379,
+      "name": "Xã Xuân Mai",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3155,
+      "name": "Xã Yên Bài",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3323,
+      "name": "Xã Yên Lãng",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    },
+    {
+      "id": 3162,
+      "name": "Xã Yên Xuân",
+      "kind": "W",
+      "provinceId": 23,
+      "provinceName": "Thành Phố Hà Nội"
+    }
+  ]
+}
