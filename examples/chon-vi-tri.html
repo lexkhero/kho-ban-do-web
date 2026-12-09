@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ví dụ: chọn tỉnh → xã → vị trí trên bản đồ</title>
+    <link rel="icon" href="data:,">
+    <!-- Trong dự án của bạn: dùng đường dẫn thư viện của dự án (vd ~/lib/leaflet/leaflet.css) -->
+    <link href="../lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="../lib/leaflet/leaflet.css" rel="stylesheet">
+    <style>
+        html, body { height: 100%; }
+        body { display: flex; flex-direction: column; background: #f5f7f8; font-size: 14px; }
+        .bar { padding: 10px 16px; background: #0f6b5c; color: #fff; }
+        .bar h1 { font-size: 16px; margin: 0; }
+        .bar small { opacity: .8; }
+        .main { flex: 1; display: grid; grid-template-columns: 340px 1fr; min-height: 0; }
+        .side { padding: 14px; overflow: auto; background: #fff; border-right: 1px solid #e3e8eb; }
+        #map { height: 100%; min-height: 400px; }
+        .crumb { font-size: 13px; margin-bottom: 10px; }
+        .crumb a { cursor: pointer; }
+        .status { font-size: 13px; color: #47606b; min-height: 20px; margin: 8px 0; }
+        .status.err { color: #b42318; }
+        .field-msg { font-size: 12px; min-height: 16px; }
+        .field-msg.err { color: #b42318; }
+        .field-msg.ok { color: #0f7b4f; }
+        pre.out { background: #0f172a; color: #e2e8f0; padding: 10px; border-radius: 8px; font-size: 12px; white-space: pre-wrap; }
+        .leaflet-container.picking { cursor: crosshair; }
+        @media (max-width: 800px) { .main { grid-template-columns: 1fr; grid-template-rows: auto 60vh; } }
+    </style>
+</head>
+<body>
+    <div class="bar">
+        <h1>Chọn vị trí trên bản đồ hành chính</h1>
+        <small>Ví dụ dùng API Kho bản đồ: cả nước → tỉnh/thành → xã/phường → chấm vị trí lấy toạ độ</small>
+    </div>
+    <div class="main">
+        <div class="side">
+            <div class="crumb" id="crumb"></div>
+
+            <label class="form-label mb-1" for="selTinh">1. Tỉnh / thành phố</label>
+            <select id="selTinh" class="form-select form-select-sm" disabled><option value="">Đang tải…</option></select>
+
+            <label class="form-label mb-1 mt-3" for="selXa">2. Xã / phường</label>
+            <select id="selXa" class="form-select form-select-sm" disabled><option value="">Chọn tỉnh trước</option></select>
+
+            <div class="progress mt-2" id="prog" style="height:6px" hidden><div class="progress-bar" id="progBar" style="width:0"></div></div>
+            <div class="status" id="status"></div>
+
+            <div class="mt-2">3. Vị trí <span class="text-muted">(bấm vào bản đồ trong ranh giới xã, kéo ghim để chỉnh, hoặc gõ toạ độ)</span></div>
+            <div class="row g-2 mt-1">
+                <div class="col">
+                    <label class="form-label mb-0 small" for="txtLat">Vĩ độ (lat)</label>
+                    <input id="txtLat" class="form-control form-control-sm" inputmode="decimal" autocomplete="off" maxlength="12" placeholder="vd 19.123456" disabled>
+                </div>
+                <div class="col">
+                    <label class="form-label mb-0 small" for="txtLng">Kinh độ (lng)</label>
+                    <input id="txtLng" class="form-control form-control-sm" inputmode="decimal" autocomplete="off" maxlength="12" placeholder="vd 105.123456" disabled>
+                </div>
+            </div>
+            <div class="field-msg" id="coordMsg"></div>
+
+            <div class="mt-3 small text-muted">Kết quả gửi về hệ thống:</div>
+            <pre class="out" id="out">{}</pre>
+        </div>
+        <div id="map"></div>
+    </div>
+
+    <script src="../lib/leaflet/leaflet.js"></script>
+    <script>
+        // Địa chỉ API kho bản đồ, tính từ trang này.
+        //  - Trang chạy ngay trong tool (http://localhost:5055/examples/...)  -> '/api/v1'
+        //  - Trong dự án của bạn, qua bộ chuyển tiếp ở backend (khuyến nghị)  -> vd '/kho-ban-do'
+        window.KHO_BAN_DO_API = '/__static__';
+    </script>
+    <script src="static-api.js"></script>
+    <script src="chon-vi-tri.js"></script>
+</body>
+</html>
