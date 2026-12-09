@@ -31,6 +31,7 @@
     }
   },
   "download": "download/PhuongCuaLo.zip",
+  "geojson": "api/maps/PhuongCuaLo.geojson",
   "stale": false,
   "units": [
     {

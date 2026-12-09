@@ -1,0 +1,1074 @@
+{
+  "name": "TinhPhuTho",
+  "scope": {
+    "type": "province",
+    "signature": "province:22"
+  },
+  "level": 12,
+  "version": 1,
+  "hash": "b6ffd161f1c817886a53404f1cfe19f9bd54f6cc9b41c908f90d5c9ae60115d8",
+  "createdAt": "2026-12-09T03:34:46.908Z",
+  "updatedAt": "2026-12-09T03:34:46.874Z",
+  "unitsCapturedAt": "2026-10-15",
+  "unitCount": 148,
+  "points": 124903,
+  "complete": true,
+  "files": {
+    "geojson": {
+      "path": "js/data-map/TinhPhuTho.js",
+      "size": 13004295,
+      "url": "js/data-map/TinhPhuTho.js"
+    },
+    "convert": {
+      "path": "js/data-map/ConvertToaDo_TinhPhuTho.js",
+      "size": 5726743,
+      "url": "js/data-map/ConvertToaDo_TinhPhuTho.js"
+    },
+    "mapael": {
+      "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhPhuTho.js",
+      "size": 1718931,
+      "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhPhuTho.js"
+    }
+  },
+  "download": "download/TinhPhuTho.zip",
+  "geojson": "api/maps/TinhPhuTho.geojson",
+  "stale": false,
+  "units": [
+    {
+      "id": 667,
+      "name": "Phường Âu Cơ",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 672,
+      "name": "Phường Hòa Bình",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 3183,
+      "name": "Phường Kỳ Sơn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 647,
+      "name": "Phường Nông Trang",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 666,
+      "name": "Phường Phong Châu",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 665,
+      "name": "Phường Phú Thọ",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 671,
+      "name": "Phường Phúc Yên",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 815,
+      "name": "Phường Tân Hòa",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 2441,
+      "name": "Phường Thanh Miếu",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 690,
+      "name": "Phường Thống Nhất",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 648,
+      "name": "Phường Vân Phú",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 680,
+      "name": "Phường Việt Trì",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 669,
+      "name": "Phường Vĩnh Phúc",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 670,
+      "name": "Phường Vĩnh Yên",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 2052,
+      "name": "Phường Xuân Hòa",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1656,
+      "name": "Xã An Bình",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1692,
+      "name": "Xã An Nghĩa",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1562,
+      "name": "Xã Bản Nguyên",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1839,
+      "name": "Xã Bằng Luân",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1288,
+      "name": "Xã Bao La",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1684,
+      "name": "Xã Bình Nguyên",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1637,
+      "name": "Xã Bình Phú",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 730,
+      "name": "Xã Bình Tuyền",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 612,
+      "name": "Xã Bình Xuyên",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 678,
+      "name": "Xã Cẩm Khê",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 636,
+      "name": "Xã Cao Dương",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 613,
+      "name": "Xã Cao Phong",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 814,
+      "name": "Xã Cao Sơn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1540,
+      "name": "Xã Chân Mộng",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1837,
+      "name": "Xã Chí Đám",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1640,
+      "name": "Xã Chí Tiên",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1665,
+      "name": "Xã Cự Đồng",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 2445,
+      "name": "Xã Đà Bắc",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 731,
+      "name": "Xã Đại Đình",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1275,
+      "name": "Xã Đại Đồng",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1538,
+      "name": "Xã Dân Chủ",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1840,
+      "name": "Xã Đan Thượng",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1533,
+      "name": "Xã Đạo Trù",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1658,
+      "name": "Xã Đào Xá",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1542,
+      "name": "Xã Đoan Hùng",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1649,
+      "name": "Xã Đồng Lương",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1639,
+      "name": "Xã Đông Thành",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 54,
+      "name": "Xã Đức Nhàn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 634,
+      "name": "Xã Dũng Tiến",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 3174,
+      "name": "Xã Hạ Hòa",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1537,
+      "name": "Xã Hải Lựu",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1841,
+      "name": "Xã Hiền Lương",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 3326,
+      "name": "Xã Hiền Quan",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 593,
+      "name": "Xã Hoàng An",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 677,
+      "name": "Xã Hoàng Cương",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 232,
+      "name": "Xã Hội Thịnh",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 633,
+      "name": "Xã Hợp Kim",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1389,
+      "name": "Xã Hợp Lý",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1648,
+      "name": "Xã Hùng Việt",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1666,
+      "name": "Xã Hương Cần",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1675,
+      "name": "Xã Hy Cương",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1667,
+      "name": "Xã Khả Cửu",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 618,
+      "name": "Xã Kim Bôi",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 646,
+      "name": "Xã Lạc Lương",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 631,
+      "name": "Xã Lạc Sơn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1696,
+      "name": "Xã Lạc Thủy",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1385,
+      "name": "Xã Lai Đồng",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1676,
+      "name": "Xã Lâm Thao",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 521,
+      "name": "Xã Lập Thạch",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 3328,
+      "name": "Xã Liên Châu",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 536,
+      "name": "Xã Liên Hòa",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 3325,
+      "name": "Xã Liên Minh",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 640,
+      "name": "Xã Liên Sơn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 456,
+      "name": "Xã Long Cốc",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 635,
+      "name": "Xã Lương Sơn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1281,
+      "name": "Xã Mai Châu",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1287,
+      "name": "Xã Mai Hạ",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1620,
+      "name": "Xã Minh Đài",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 490,
+      "name": "Xã Minh Hòa",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 643,
+      "name": "Xã Mường Bi",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 621,
+      "name": "Xã Mường Động",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 638,
+      "name": "Xã Mường Hoa",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 615,
+      "name": "Xã Mường Thàng",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 630,
+      "name": "Xã Mường Vang",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 629,
+      "name": "Xã Nật Sơn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1276,
+      "name": "Xã Ngọc Sơn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1683,
+      "name": "Xã Nguyệt Đức",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 481,
+      "name": "Xã Nhân Nghĩa",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 719,
+      "name": "Xã Pà Cò",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1647,
+      "name": "Xã Phú Khê",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1539,
+      "name": "Xã Phú Mỹ",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1635,
+      "name": "Xã Phù Ninh",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 3170,
+      "name": "Xã Phùng Nguyên",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1638,
+      "name": "Xã Quảng Yên",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 617,
+      "name": "Xã Quy Đức",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 623,
+      "name": "Xã Quyết Thắng",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 542,
+      "name": "Xã Sơn Đông",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1842,
+      "name": "Xã Sơn Lương",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 520,
+      "name": "Xã Sông Lô",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1851,
+      "name": "Xã Tam Đảo",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 543,
+      "name": "Xã Tam Dương",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 732,
+      "name": "Xã Tam Dương Bắc",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1682,
+      "name": "Xã Tam Hồng",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1652,
+      "name": "Xã Tam Nông",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 519,
+      "name": "Xã Tam Sơn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 642,
+      "name": "Xã Tân Lạc",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 641,
+      "name": "Xã Tân Mai",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 64,
+      "name": "Xã Tân Pheo",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1669,
+      "name": "Xã Tân Sơn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1838,
+      "name": "Xã Tây Cốc",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 610,
+      "name": "Xã Tề Lỗ",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 120,
+      "name": "Xã Thái Hòa",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 2440,
+      "name": "Xã Thanh Ba",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1662,
+      "name": "Xã Thanh Sơn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 3177,
+      "name": "Xã Thanh Thủy",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 679,
+      "name": "Xã Thịnh Minh",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 595,
+      "name": "Xã Thổ Tang",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1654,
+      "name": "Xã Thọ Văn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1844,
+      "name": "Xã Thu Cúc",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 616,
+      "name": "Xã Thung Nai",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 622,
+      "name": "Xã Thượng Cốc",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 474,
+      "name": "Xã Thượng Long",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 522,
+      "name": "Xã Tiên Lữ",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1650,
+      "name": "Xã Tiên Lương",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 2446,
+      "name": "Xã Tiền Phong",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 645,
+      "name": "Xã Toàn Thắng",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1597,
+      "name": "Xã Trạm Thản",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1843,
+      "name": "Xã Trung Sơn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1661,
+      "name": "Xã Tu Vũ",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1651,
+      "name": "Xã Vân Bán",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1646,
+      "name": "Xã Văn Lang",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1664,
+      "name": "Xã Văn Miếu",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1280,
+      "name": "Xã Vân Sơn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1655,
+      "name": "Xã Vạn Xuân",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 606,
+      "name": "Xã Vĩnh An",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1645,
+      "name": "Xã Vĩnh Chân",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 150,
+      "name": "Xã Vĩnh Hưng",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 3327,
+      "name": "Xã Vĩnh Phú",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 3179,
+      "name": "Xã Vĩnh Thành",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 594,
+      "name": "Xã Vĩnh Tường",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1663,
+      "name": "Xã Võ Miếu",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 455,
+      "name": "Xã Xuân Đài",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 3181,
+      "name": "Xã Xuân Lãng",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1677,
+      "name": "Xã Xuân Lũng",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 489,
+      "name": "Xã Xuân Viên",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1588,
+      "name": "Xã Yên Kỳ",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 609,
+      "name": "Xã Yên Lạc",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1536,
+      "name": "Xã Yên Lãng",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 457,
+      "name": "Xã Yên Lập",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 619,
+      "name": "Xã Yên Phú",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 733,
+      "name": "Xã Yên Sơn",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1628,
+      "name": "Xã Yên Thủy",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    },
+    {
+      "id": 1631,
+      "name": "Xã Yên Trị",
+      "kind": "W",
+      "provinceId": 22,
+      "provinceName": "Tỉnh Phú Thọ"
+    }
+  ]
+}

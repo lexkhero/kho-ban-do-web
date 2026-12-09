@@ -1,4 +1,4 @@
-/* static-shim.js - sinh tự động bởi tools/build-pages.js (2026-12-09 10:17). Bản xem trên GitHub Pages. */
+/* static-shim.js - sinh tự động bởi tools/build-pages.js (2026-12-09 10:38). Bản xem trên GitHub Pages. */
 (function () {
     'use strict';
     window.KHO_STATIC = true;
@@ -22,7 +22,7 @@
     var st = document.createElement('style'); st.textContent = css; document.head.appendChild(st);
     document.addEventListener('DOMContentLoaded', function () {
         var n = document.createElement('div'); n.className = 'static-note';
-        n.innerHTML = 'Bản xem trên GitHub Pages: xem và tải các bản đồ có sẵn. Danh mục cho dự án khác: <a href="api/maps.json">api/maps.json</a>. Cập nhật 2026-12-09 10:17.';
+        n.innerHTML = 'Bản xem trên GitHub Pages: xem và tải các bản đồ có sẵn. Danh mục cho dự án khác: <a href="api/maps.json">api/maps.json</a>. Cập nhật 2026-12-09 10:38.';
         var h = document.querySelector('header'); if (h && h.parentNode) h.parentNode.insertBefore(n, h.nextSibling); else document.body.insertBefore(n, document.body.firstChild);
     });
 })();

@@ -1,12 +1,48 @@
 {
-  "generatedAt": "2026-12-09T03:17:16.601Z",
+  "generatedAt": "2026-12-09T03:38:18.763Z",
   "layout": {
     "geojson": "js/data-map/{n}.js",
     "convert": "js/data-map/ConvertToaDo_{n}.js",
     "mapael": "lib/jQuery-Mapael-2.2.0/js/maps/{n}.js"
   },
-  "count": 6,
+  "count": 7,
   "maps": [
+    {
+      "name": "TinhPhuTho",
+      "scope": {
+        "type": "province",
+        "signature": "province:22"
+      },
+      "level": 12,
+      "version": 1,
+      "hash": "b6ffd161f1c817886a53404f1cfe19f9bd54f6cc9b41c908f90d5c9ae60115d8",
+      "createdAt": "2026-12-09T03:34:46.908Z",
+      "updatedAt": "2026-12-09T03:34:46.874Z",
+      "unitsCapturedAt": "2026-10-15",
+      "unitCount": 148,
+      "points": 124903,
+      "complete": true,
+      "files": {
+        "geojson": {
+          "path": "js/data-map/TinhPhuTho.js",
+          "size": 13004295,
+          "url": "js/data-map/TinhPhuTho.js"
+        },
+        "convert": {
+          "path": "js/data-map/ConvertToaDo_TinhPhuTho.js",
+          "size": 5726743,
+          "url": "js/data-map/ConvertToaDo_TinhPhuTho.js"
+        },
+        "mapael": {
+          "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhPhuTho.js",
+          "size": 1718931,
+          "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhPhuTho.js"
+        }
+      },
+      "download": "download/TinhPhuTho.zip",
+      "geojson": "api/maps/TinhPhuTho.geojson",
+      "stale": false
+    },
     {
       "name": "VietNam",
       "scope": {
@@ -40,6 +76,7 @@
         }
       },
       "download": "download/VietNam.zip",
+      "geojson": "api/maps/VietNam.geojson",
       "stale": false
     },
     {
@@ -75,6 +112,7 @@
         }
       },
       "download": "download/PhuongTruongVinh.zip",
+      "geojson": "api/maps/PhuongTruongVinh.geojson",
       "stale": false
     },
     {
@@ -110,6 +148,7 @@
         }
       },
       "download": "download/TinhNgheAn.zip",
+      "geojson": "api/maps/TinhNgheAn.geojson",
       "stale": false
     },
     {
@@ -145,6 +184,7 @@
         }
       },
       "download": "download/PhuongCuaLo.zip",
+      "geojson": "api/maps/PhuongCuaLo.geojson",
       "stale": false
     },
     {
@@ -180,6 +220,7 @@
         }
       },
       "download": "download/XaNghiaHung.zip",
+      "geojson": "api/maps/XaNghiaHung.geojson",
       "stale": false
     },
     {
@@ -215,6 +256,7 @@
         }
       },
       "download": "download/TpVinh.zip",
+      "geojson": "api/maps/TpVinh.geojson",
       "stale": false
     }
   ]

@@ -31,6 +31,7 @@
     }
   },
   "download": "download/VietNam.zip",
+  "geojson": "api/maps/VietNam.geojson",
   "stale": false,
   "units": [
     {
