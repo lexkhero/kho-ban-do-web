@@ -4,29 +4,29 @@
     "type": "province",
     "signature": "province:9"
   },
-  "level": 12,
-  "version": 1,
-  "hash": "04e9a20b52a94ca3e115a865666af59bd321b8d090d31ebbe870d94b9c8c087a",
+  "level": 18,
+  "version": 2,
+  "hash": "57e76078e2f213db3bea69a40bbe135289c7f1a3678632fce3dbe22437402fa7",
   "createdAt": "2026-12-09T03:46:59.441Z",
-  "updatedAt": "2026-12-09T03:46:59.407Z",
+  "updatedAt": "2026-12-09T07:05:26.523Z",
   "unitsCapturedAt": "2026-10-15",
   "unitCount": 102,
-  "points": 141864,
+  "points": 202605,
   "complete": true,
   "files": {
     "geojson": {
       "path": "js/data-map/TinhDakLak.js",
-      "size": 14756642,
+      "size": 21059484,
       "url": "js/data-map/TinhDakLak.js"
     },
     "convert": {
       "path": "js/data-map/ConvertToaDo_TinhDakLak.js",
-      "size": 6543110,
+      "size": 9342234,
       "url": "js/data-map/ConvertToaDo_TinhDakLak.js"
     },
     "mapael": {
       "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhDakLak.js",
-      "size": 1992967,
+      "size": 2841571,
       "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhDakLak.js"
     }
   },

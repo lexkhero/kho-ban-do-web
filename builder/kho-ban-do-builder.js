@@ -1,4 +1,4 @@
-/* kho-ban-do-builder.js - sinh tự động bởi tools/build-pages.js (2026-12-09 13:57). Bộ dựng 3 file bản đồ, GIỐNG HỆT tool. */
+/* kho-ban-do-builder.js - sinh tự động bởi tools/build-pages.js (2026-12-09 14:15). Bộ dựng 3 file bản đồ, GIỐNG HỆT tool. */
 'use strict';
 const MB = (function () { var module = { exports: {} };
 /*!

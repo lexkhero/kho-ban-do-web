@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:57:03.669Z",
+  "generatedAt": "2026-12-09T07:15:05.875Z",
   "layout": {
     "geojson": "js/data-map/{n}.js",
     "convert": "js/data-map/ConvertToaDo_{n}.js",
@@ -8,106 +8,34 @@
   "count": 39,
   "maps": [
     {
-      "name": "TinhKhanhHoa",
-      "scope": {
-        "type": "province",
-        "signature": "province:32"
-      },
-      "level": 12,
-      "version": 3,
-      "hash": "970d75b7341a4d8d79e10bfec48a6107ce75b0a78a8d6cf430919f604cdbda43",
-      "createdAt": "2026-12-09T03:48:25.103Z",
-      "updatedAt": "2026-12-09T03:59:45.457Z",
-      "unitsCapturedAt": "2026-10-15",
-      "unitCount": 65,
-      "points": 73528,
-      "complete": true,
-      "files": {
-        "geojson": {
-          "path": "js/data-map/TinhKhanhHoa.js",
-          "size": 7677883,
-          "url": "js/data-map/TinhKhanhHoa.js"
-        },
-        "convert": {
-          "path": "js/data-map/ConvertToaDo_TinhKhanhHoa.js",
-          "size": 3516322,
-          "url": "js/data-map/ConvertToaDo_TinhKhanhHoa.js"
-        },
-        "mapael": {
-          "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhKhanhHoa.js",
-          "size": 1044233,
-          "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhKhanhHoa.js"
-        }
-      },
-      "download": "download/TinhKhanhHoa.zip",
-      "geojson": "api/maps/TinhKhanhHoa.geojson",
-      "stale": false
-    },
-    {
-      "name": "ThanhPhoDaNang",
-      "scope": {
-        "type": "province",
-        "signature": "province:31"
-      },
-      "level": 12,
-      "version": 3,
-      "hash": "7f86b2221ef4a1d2b4f1311989dc6a2b9ee51e870d7030968616c9f603a8fc9a",
-      "createdAt": "2026-12-09T03:49:14.465Z",
-      "updatedAt": "2026-12-09T03:59:40.691Z",
-      "unitsCapturedAt": "2026-10-15",
-      "unitCount": 94,
-      "points": 95800,
-      "complete": true,
-      "files": {
-        "geojson": {
-          "path": "js/data-map/ThanhPhoDaNang.js",
-          "size": 9970584,
-          "url": "js/data-map/ThanhPhoDaNang.js"
-        },
-        "convert": {
-          "path": "js/data-map/ConvertToaDo_ThanhPhoDaNang.js",
-          "size": 4484160,
-          "url": "js/data-map/ConvertToaDo_ThanhPhoDaNang.js"
-        },
-        "mapael": {
-          "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoDaNang.js",
-          "size": 1392589,
-          "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoDaNang.js"
-        }
-      },
-      "download": "download/ThanhPhoDaNang.zip",
-      "geojson": "api/maps/ThanhPhoDaNang.geojson",
-      "stale": false
-    },
-    {
       "name": "TinhAnGiang",
       "scope": {
         "type": "province",
         "signature": "province:34"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "2f510b65df1cecc9c72637bc10af64ccc0e5d9d13cc5366ed25fe76a1857742b",
+      "level": 18,
+      "version": 2,
+      "hash": "defecbe21475d66d0e4ebafbd367d91fc6516a4b0163f14f78dc710a17045d6e",
       "createdAt": "2026-12-09T03:48:34.141Z",
-      "updatedAt": "2026-12-09T03:48:34.125Z",
+      "updatedAt": "2026-12-09T07:07:01.938Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 102,
-      "points": 27172,
+      "points": 41037,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhAnGiang.js",
-          "size": 2857442,
+          "size": 4296081,
           "url": "js/data-map/TinhAnGiang.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhAnGiang.js",
-          "size": 1283940,
+          "size": 1924241,
           "url": "js/data-map/ConvertToaDo_TinhAnGiang.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhAnGiang.js",
-          "size": 400844,
+          "size": 603534,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhAnGiang.js"
         }
       },
@@ -121,29 +49,29 @@
         "type": "province",
         "signature": "province:33"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "155659f279e428b89170dac6ad13f964f95bf2198bb6bd74e094188c4f851033",
+      "level": 18,
+      "version": 2,
+      "hash": "17867ed135a4d773cc09a0c130dcd3bf9742147a70b40281f8b7cb9cc4c633fa",
       "createdAt": "2026-12-09T03:48:30.764Z",
-      "updatedAt": "2026-12-09T03:48:30.746Z",
+      "updatedAt": "2026-12-09T07:06:59.256Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 168,
-      "points": 62496,
+      "points": 129507,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/ThanhPhoHoChiMinh.js",
-          "size": 6538990,
+          "size": 13492287,
           "url": "js/data-map/ThanhPhoHoChiMinh.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_ThanhPhoHoChiMinh.js",
-          "size": 2888229,
+          "size": 5974248,
           "url": "js/data-map/ConvertToaDo_ThanhPhoHoChiMinh.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoHoChiMinh.js",
-          "size": 862377,
+          "size": 1783819,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoHoChiMinh.js"
         }
       },
@@ -152,34 +80,106 @@
       "stale": false
     },
     {
+      "name": "TinhKhanhHoa",
+      "scope": {
+        "type": "province",
+        "signature": "province:32"
+      },
+      "level": 18,
+      "version": 4,
+      "hash": "e2930c5505c326ba652bcf57f7ae7c0a36c57853bb23cccb0d3c834fcb5fbe92",
+      "createdAt": "2026-12-09T03:48:25.103Z",
+      "updatedAt": "2026-12-09T07:06:53.665Z",
+      "unitsCapturedAt": "2026-10-15",
+      "unitCount": 65,
+      "points": 113946,
+      "complete": true,
+      "files": {
+        "geojson": {
+          "path": "js/data-map/TinhKhanhHoa.js",
+          "size": 11871874,
+          "url": "js/data-map/TinhKhanhHoa.js"
+        },
+        "convert": {
+          "path": "js/data-map/ConvertToaDo_TinhKhanhHoa.js",
+          "size": 5414541,
+          "url": "js/data-map/ConvertToaDo_TinhKhanhHoa.js"
+        },
+        "mapael": {
+          "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhKhanhHoa.js",
+          "size": 1602376,
+          "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhKhanhHoa.js"
+        }
+      },
+      "download": "download/TinhKhanhHoa.zip",
+      "geojson": "api/maps/TinhKhanhHoa.geojson",
+      "stale": false
+    },
+    {
+      "name": "ThanhPhoDaNang",
+      "scope": {
+        "type": "province",
+        "signature": "province:31"
+      },
+      "level": 18,
+      "version": 4,
+      "hash": "34a352a8d9cc2c62847b96288edbe6e3077a3344d41e2e072ebd468f24da6b11",
+      "createdAt": "2026-12-09T03:49:14.465Z",
+      "updatedAt": "2026-12-09T07:06:49.190Z",
+      "unitsCapturedAt": "2026-10-15",
+      "unitCount": 94,
+      "points": 154122,
+      "complete": true,
+      "files": {
+        "geojson": {
+          "path": "js/data-map/ThanhPhoDaNang.js",
+          "size": 16022111,
+          "url": "js/data-map/ThanhPhoDaNang.js"
+        },
+        "convert": {
+          "path": "js/data-map/ConvertToaDo_ThanhPhoDaNang.js",
+          "size": 7280711,
+          "url": "js/data-map/ConvertToaDo_ThanhPhoDaNang.js"
+        },
+        "mapael": {
+          "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoDaNang.js",
+          "size": 2240505,
+          "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoDaNang.js"
+        }
+      },
+      "download": "download/ThanhPhoDaNang.zip",
+      "geojson": "api/maps/ThanhPhoDaNang.geojson",
+      "stale": false
+    },
+    {
       "name": "ThanhPhoHaiPhong",
       "scope": {
         "type": "province",
         "signature": "province:30"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "a7ca8cc321474575251e35e366830c7ca9496560a62f75a2695e24d33e54926f",
+      "level": 18,
+      "version": 2,
+      "hash": "7ac5dab179da19b785b9b72b6faa3c47ff27e4d8db44ddef83f432e0b565a2c9",
       "createdAt": "2026-12-09T03:48:20.100Z",
-      "updatedAt": "2026-12-09T03:48:20.082Z",
+      "updatedAt": "2026-12-09T07:06:44.041Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 114,
-      "points": 46731,
+      "points": 68490,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/ThanhPhoHaiPhong.js",
-          "size": 4895273,
+          "size": 7152895,
           "url": "js/data-map/ThanhPhoHaiPhong.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_ThanhPhoHaiPhong.js",
-          "size": 2210927,
+          "size": 3231307,
           "url": "js/data-map/ConvertToaDo_ThanhPhoHaiPhong.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoHaiPhong.js",
-          "size": 638572,
+          "size": 931370,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoHaiPhong.js"
         }
       },
@@ -193,29 +193,29 @@
         "type": "province",
         "signature": "province:29"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "3aab24eade8cda51a61cfc9d7fdbe80bf91e531dfbbb619e2c343a3704045a32",
+      "level": 18,
+      "version": 2,
+      "hash": "63ad57544c30d19a31877a0ff953ec02953bf176249e4a6cc8555798079e517f",
       "createdAt": "2026-12-09T03:48:15.991Z",
-      "updatedAt": "2026-12-09T03:48:15.963Z",
+      "updatedAt": "2026-12-09T07:06:40.502Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 54,
-      "points": 76182,
+      "points": 112025,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhQuangNinh.js",
-          "size": 7968931,
+          "size": 11687930,
           "url": "js/data-map/TinhQuangNinh.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhQuangNinh.js",
-          "size": 3695407,
+          "size": 5413264,
           "url": "js/data-map/ConvertToaDo_TinhQuangNinh.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhQuangNinh.js",
-          "size": 1052283,
+          "size": 1541647,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhQuangNinh.js"
         }
       },
@@ -229,29 +229,29 @@
         "type": "province",
         "signature": "province:28"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "e4fd2ae81e79a52358fcc269155c364fecac2084457c7589718913da4fec6732",
+      "level": 18,
+      "version": 2,
+      "hash": "1b05cec5c3169f5edb75124be939ade4a50108d1c49e9d137dbcb04636814e9c",
       "createdAt": "2026-12-09T03:48:11.661Z",
-      "updatedAt": "2026-12-09T03:48:11.650Z",
+      "updatedAt": "2026-12-09T07:06:36.250Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 64,
-      "points": 24986,
+      "points": 36156,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhCaMau.js",
-          "size": 2612531,
+          "size": 3771581,
           "url": "js/data-map/TinhCaMau.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhCaMau.js",
-          "size": 1159161,
+          "size": 1672819,
           "url": "js/data-map/ConvertToaDo_TinhCaMau.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhCaMau.js",
-          "size": 347443,
+          "size": 500281,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhCaMau.js"
         }
       },
@@ -265,29 +265,29 @@
         "type": "province",
         "signature": "province:27"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "d3e614166fe3d8c465c977d23888994e0815a10cfd75c5a3ca6cfbba8db81bfa",
+      "level": 18,
+      "version": 2,
+      "hash": "91b97a8a4616482a49e9233856c448d734ac33a731cb5928b456452e2d898f0c",
       "createdAt": "2026-12-09T03:48:09.231Z",
-      "updatedAt": "2026-12-09T03:48:09.221Z",
+      "updatedAt": "2026-12-09T07:06:33.830Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 102,
-      "points": 27826,
+      "points": 47548,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhDongThap.js",
-          "size": 2918292,
+          "size": 4964775,
           "url": "js/data-map/TinhDongThap.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhDongThap.js",
-          "size": 1283449,
+          "size": 2186204,
           "url": "js/data-map/ConvertToaDo_TinhDongThap.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhDongThap.js",
-          "size": 386589,
+          "size": 658718,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhDongThap.js"
         }
       },
@@ -301,29 +301,29 @@
         "type": "province",
         "signature": "province:26"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "43aa893af6092d15b02ab914acbc5e35c32f6698e9b6a3bf928603c4e8d1ccf0",
+      "level": 18,
+      "version": 2,
+      "hash": "b3c81ac1bc5e11e726e0e9b277d7c3e456ffe87ee31340df1a4a7317ecac79e6",
       "createdAt": "2026-12-09T03:48:05.283Z",
-      "updatedAt": "2026-12-09T03:48:05.263Z",
+      "updatedAt": "2026-12-09T07:06:30.971Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 124,
-      "points": 40830,
+      "points": 63847,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhVinhLong.js",
-          "size": 4274186,
+          "size": 6662400,
           "url": "js/data-map/TinhVinhLong.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhVinhLong.js",
-          "size": 1878953,
+          "size": 2932181,
           "url": "js/data-map/ConvertToaDo_TinhVinhLong.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhVinhLong.js",
-          "size": 563117,
+          "size": 875546,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhVinhLong.js"
         }
       },
@@ -337,29 +337,29 @@
         "type": "province",
         "signature": "province:25"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "a55e0e4209802d9ab617d15db3a4927f0b073a48084c5945250911cc32a84f94",
+      "level": 18,
+      "version": 2,
+      "hash": "583bb2c341e853e03ea08aea5d4dc4cb6c1834c2e02b31eff6d0a0539ea236ef",
       "createdAt": "2026-12-09T03:48:01.292Z",
-      "updatedAt": "2026-12-09T03:48:01.273Z",
+      "updatedAt": "2026-12-09T07:06:27.284Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 103,
-      "points": 33098,
+      "points": 59020,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/ThanhPhoCanTho.js",
-          "size": 3465742,
+          "size": 6155614,
           "url": "js/data-map/ThanhPhoCanTho.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_ThanhPhoCanTho.js",
-          "size": 1524333,
+          "size": 2710729,
           "url": "js/data-map/ConvertToaDo_ThanhPhoCanTho.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoCanTho.js",
-          "size": 460499,
+          "size": 814916,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoCanTho.js"
         }
       },
@@ -373,29 +373,29 @@
         "type": "province",
         "signature": "province:24"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "b6904f9f41b8439058fde26558a5c16ae41cae4cfdb42ddff0d834a327123aae",
+      "level": 18,
+      "version": 2,
+      "hash": "00d5fe8018cadc5a538fd059234a9db292941873f30e1ac0b0d3be219fd6bedc",
       "createdAt": "2026-12-09T03:47:58.019Z",
-      "updatedAt": "2026-12-09T03:47:58.000Z",
+      "updatedAt": "2026-12-09T07:06:24.295Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 129,
-      "points": 33356,
+      "points": 58801,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhNinhBinh.js",
-          "size": 3499841,
+          "size": 6139992,
           "url": "js/data-map/TinhNinhBinh.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhNinhBinh.js",
-          "size": 1539079,
+          "size": 2705752,
           "url": "js/data-map/ConvertToaDo_TinhNinhBinh.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhNinhBinh.js",
-          "size": 464473,
+          "size": 812874,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhNinhBinh.js"
         }
       },
@@ -409,29 +409,29 @@
         "type": "province",
         "signature": "province:23"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "bf59ccfa418fbf4f78cd4f1e41652fa5c8ba498413484fd5ae2628d4bace5554",
+      "level": 18,
+      "version": 2,
+      "hash": "342af1a970913e5bdf610d2f2b1263d8e74c0dd806233b18c5f7f7fb157778d2",
       "createdAt": "2026-12-09T03:47:54.310Z",
-      "updatedAt": "2026-12-09T03:47:54.291Z",
+      "updatedAt": "2026-12-09T07:06:20.429Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 126,
-      "points": 35304,
+      "points": 59689,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/ThanhPhoHaNoi.js",
-          "size": 3701517,
+          "size": 6231623,
           "url": "js/data-map/ThanhPhoHaNoi.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_ThanhPhoHaNoi.js",
-          "size": 1626202,
+          "size": 2741978,
           "url": "js/data-map/ConvertToaDo_ThanhPhoHaNoi.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoHaNoi.js",
-          "size": 489081,
+          "size": 820744,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoHaNoi.js"
         }
       },
@@ -440,34 +440,70 @@
       "stale": false
     },
     {
+      "name": "TinhPhuTho",
+      "scope": {
+        "type": "province",
+        "signature": "province:22"
+      },
+      "level": 18,
+      "version": 2,
+      "hash": "44eca90af934197f84f0417fadf46c0fa245af8152b26c88b8764eb69d85d0de",
+      "createdAt": "2026-12-09T03:34:46.908Z",
+      "updatedAt": "2026-12-09T07:06:17.238Z",
+      "unitsCapturedAt": "2026-10-15",
+      "unitCount": 148,
+      "points": 195749,
+      "complete": true,
+      "files": {
+        "geojson": {
+          "path": "js/data-map/TinhPhuTho.js",
+          "size": 20355134,
+          "url": "js/data-map/TinhPhuTho.js"
+        },
+        "convert": {
+          "path": "js/data-map/ConvertToaDo_TinhPhuTho.js",
+          "size": 8974400,
+          "url": "js/data-map/ConvertToaDo_TinhPhuTho.js"
+        },
+        "mapael": {
+          "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhPhuTho.js",
+          "size": 2689549,
+          "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhPhuTho.js"
+        }
+      },
+      "download": "download/TinhPhuTho.zip",
+      "geojson": "api/maps/TinhPhuTho.geojson",
+      "stale": false
+    },
+    {
       "name": "TinhThaiNguyen",
       "scope": {
         "type": "province",
         "signature": "province:21"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "2b48d441d6e6ecbbaa97ae244fb63adf4ae0bff3fcac0cabe6f48fe85d5f0f89",
+      "level": 18,
+      "version": 2,
+      "hash": "5e550b137bcaace451435743ed36091613cd252b6353b2c3777f196c9503ab44",
       "createdAt": "2026-12-09T03:47:50.601Z",
-      "updatedAt": "2026-12-09T03:47:50.574Z",
+      "updatedAt": "2026-12-09T07:06:11.417Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 92,
-      "points": 95330,
+      "points": 149718,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhThaiNguyen.js",
-          "size": 9918943,
+          "size": 15562379,
           "url": "js/data-map/TinhThaiNguyen.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhThaiNguyen.js",
-          "size": 4370994,
+          "size": 6859926,
           "url": "js/data-map/ConvertToaDo_TinhThaiNguyen.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhThaiNguyen.js",
-          "size": 1299889,
+          "size": 2047056,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhThaiNguyen.js"
         }
       },
@@ -481,29 +517,29 @@
         "type": "province",
         "signature": "province:20"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "84d5a68ff0196041bb3457887019bb45be9452f7295655400abd43fb697ab85a",
+      "level": 18,
+      "version": 2,
+      "hash": "0de73d8b4e999cd4c1cd4f0fcaebdda5259f4dd6a187a9f41ec751f3cfbfb603",
       "createdAt": "2026-12-09T03:47:45.691Z",
-      "updatedAt": "2026-12-09T03:47:45.673Z",
+      "updatedAt": "2026-12-09T07:06:07.355Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 99,
-      "points": 64225,
+      "points": 108546,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhBacNinh.js",
-          "size": 6693781,
+          "size": 11292320,
           "url": "js/data-map/TinhBacNinh.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhBacNinh.js",
-          "size": 2948117,
+          "size": 4976038,
           "url": "js/data-map/ConvertToaDo_TinhBacNinh.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhBacNinh.js",
-          "size": 878947,
+          "size": 1480793,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhBacNinh.js"
         }
       },
@@ -517,29 +553,29 @@
         "type": "province",
         "signature": "province:19"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "bf0a3ba423ff8573fa9055f27aa8cca1bd61bb013a462debe418240cbbf3191f",
+      "level": 18,
+      "version": 2,
+      "hash": "e30c07822ccaf59af545380bd36a469870ac2e0dce91a34cd595492aa3e673cb",
       "createdAt": "2026-12-09T03:47:40.835Z",
-      "updatedAt": "2026-12-09T03:47:40.797Z",
+      "updatedAt": "2026-12-09T07:06:03.715Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 124,
-      "points": 130758,
+      "points": 242928,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhTuyenQuang.js",
-          "size": 13604352,
+          "size": 25243412,
           "url": "js/data-map/TinhTuyenQuang.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhTuyenQuang.js",
-          "size": 5993392,
+          "size": 11126592,
           "url": "js/data-map/ConvertToaDo_TinhTuyenQuang.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhTuyenQuang.js",
-          "size": 1829884,
+          "size": 3388707,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhTuyenQuang.js"
         }
       },
@@ -553,29 +589,29 @@
         "type": "province",
         "signature": "province:18"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "b818b245d92a0dc93a5028e9c0bb722e546f7c96a0d3196de8d4739f8111128c",
+      "level": 18,
+      "version": 2,
+      "hash": "11c905b213a700d6844a0ff3023e2eb8c8adddc89391c08d24af7d3fb226e50a",
       "createdAt": "2026-12-09T03:47:34.289Z",
-      "updatedAt": "2026-12-09T03:47:34.263Z",
+      "updatedAt": "2026-12-09T07:05:57.535Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 56,
-      "points": 61781,
+      "points": 101875,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhCaoBang.js",
-          "size": 6427161,
+          "size": 10587298,
           "url": "js/data-map/TinhCaoBang.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhCaoBang.js",
-          "size": 2834378,
+          "size": 4669063,
           "url": "js/data-map/ConvertToaDo_TinhCaoBang.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhCaoBang.js",
-          "size": 854170,
+          "size": 1405081,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhCaoBang.js"
         }
       },
@@ -584,70 +620,34 @@
       "stale": false
     },
     {
-      "name": "TinhTayNinh",
-      "scope": {
-        "type": "province",
-        "signature": "province:17"
-      },
-      "level": 12,
-      "version": 1,
-      "hash": "50b1f4b9b79119ac2776e79e19c835196d8618eda557075bdeab2e47e356271b",
-      "createdAt": "2026-12-09T03:47:31.382Z",
-      "updatedAt": "2026-12-09T03:47:31.362Z",
-      "unitsCapturedAt": "2026-10-15",
-      "unitCount": 96,
-      "points": 41659,
-      "complete": true,
-      "files": {
-        "geojson": {
-          "path": "js/data-map/TinhTayNinh.js",
-          "size": 4351769,
-          "url": "js/data-map/TinhTayNinh.js"
-        },
-        "convert": {
-          "path": "js/data-map/ConvertToaDo_TinhTayNinh.js",
-          "size": 1915726,
-          "url": "js/data-map/ConvertToaDo_TinhTayNinh.js"
-        },
-        "mapael": {
-          "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhTayNinh.js",
-          "size": 564947,
-          "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhTayNinh.js"
-        }
-      },
-      "download": "download/TinhTayNinh.zip",
-      "geojson": "api/maps/TinhTayNinh.geojson",
-      "stale": false
-    },
-    {
       "name": "TinhSonLa",
       "scope": {
         "type": "province",
         "signature": "province:16"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "463df8ae808347eca4fd5fbf6655ece6eab02c911edc1bdb794e5d76e6beed28",
+      "level": 18,
+      "version": 2,
+      "hash": "16e2adac9c13072b5c334be5b3e6d454ba447fbe03fddff16f964b4841730a4d",
       "createdAt": "2026-12-09T03:47:28.141Z",
-      "updatedAt": "2026-12-09T03:47:28.111Z",
+      "updatedAt": "2026-12-09T07:05:54.854Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 75,
-      "points": 71232,
+      "points": 85799,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhSonLa.js",
-          "size": 7413621,
+          "size": 8924941,
           "url": "js/data-map/TinhSonLa.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhSonLa.js",
-          "size": 3272934,
+          "size": 3941408,
           "url": "js/data-map/ConvertToaDo_TinhSonLa.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhSonLa.js",
-          "size": 996562,
+          "size": 1198920,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhSonLa.js"
         }
       },
@@ -661,29 +661,29 @@
         "type": "province",
         "signature": "province:15"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "362c49f192c79ebb876075a2595920eff2161f32a69a4b28dbe88bce3d4095f1",
+      "level": 18,
+      "version": 2,
+      "hash": "14ae83a552289aea21df007d00db6141beae26633af0d11ed41c404c9ffe5dae",
       "createdAt": "2026-12-09T03:47:25.386Z",
-      "updatedAt": "2026-12-09T03:47:25.349Z",
+      "updatedAt": "2026-12-09T07:05:52.033Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 95,
-      "points": 113582,
+      "points": 199443,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/ThanhPhoDongNai.js",
-          "size": 11814980,
+          "size": 20724273,
           "url": "js/data-map/ThanhPhoDongNai.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_ThanhPhoDongNai.js",
-          "size": 5207593,
+          "size": 9136948,
           "url": "js/data-map/ConvertToaDo_ThanhPhoDongNai.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoDongNai.js",
-          "size": 1554764,
+          "size": 2733924,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoDongNai.js"
         }
       },
@@ -697,29 +697,29 @@
         "type": "province",
         "signature": "province:14"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "6e599a443356de1d269748279d20c6c49122d1d43ff28399107026ce666ee4be",
+      "level": 18,
+      "version": 2,
+      "hash": "64e6992b4708f95f96fe44d9d97eef57e52dd0fbae5997b8bd0f9af627eb0e3b",
       "createdAt": "2026-12-09T03:47:20.893Z",
-      "updatedAt": "2026-12-09T03:47:20.869Z",
+      "updatedAt": "2026-12-09T07:05:47.275Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 96,
-      "points": 67822,
+      "points": 89668,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhQuangNgai.js",
-          "size": 7066709,
+          "size": 9333363,
           "url": "js/data-map/TinhQuangNgai.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhQuangNgai.js",
-          "size": 3121512,
+          "size": 4125506,
           "url": "js/data-map/ConvertToaDo_TinhQuangNgai.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhQuangNgai.js",
-          "size": 919675,
+          "size": 1214857,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhQuangNgai.js"
         }
       },
@@ -733,29 +733,29 @@
         "type": "province",
         "signature": "province:13"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "e58700d1d2e89803968f082cfe77ff2b97f53e5824d8f423091d0ae182f9fe27",
+      "level": 18,
+      "version": 2,
+      "hash": "e66b9d9f2edfbf53fae5d2fc7482cf336aad2c024f67092b6e7bd0a74e2a0626",
       "createdAt": "2026-12-09T03:47:17.286Z",
-      "updatedAt": "2026-12-09T03:47:17.248Z",
+      "updatedAt": "2026-12-09T07:05:44.008Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 166,
-      "points": 114706,
+      "points": 182820,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhThanhHoa.js",
-          "size": 11952541,
+          "size": 19020148,
           "url": "js/data-map/TinhThanhHoa.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhThanhHoa.js",
-          "size": 5267033,
+          "size": 8395408,
           "url": "js/data-map/ConvertToaDo_TinhThanhHoa.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhThanhHoa.js",
-          "size": 1601454,
+          "size": 2547435,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhThanhHoa.js"
         }
       },
@@ -769,29 +769,29 @@
         "type": "province",
         "signature": "province:12"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "c7e470fb0d9ddb9439337fa45e273e5039d0d445398fabe7f3334424f9daf76c",
+      "level": 18,
+      "version": 2,
+      "hash": "34de7c124c5e812cbe3e5fe156f17537b33380f3ff433d4447005623c8d37fd9",
       "createdAt": "2026-12-09T03:47:11.591Z",
-      "updatedAt": "2026-12-09T03:47:11.577Z",
+      "updatedAt": "2026-12-09T07:05:38.239Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 40,
-      "points": 32975,
+      "points": 49560,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/ThanhPhoHue.js",
-          "size": 3433755,
+          "size": 5154570,
           "url": "js/data-map/ThanhPhoHue.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_ThanhPhoHue.js",
-          "size": 1516287,
+          "size": 2275340,
           "url": "js/data-map/ConvertToaDo_ThanhPhoHue.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoHue.js",
-          "size": 455201,
+          "size": 682458,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/ThanhPhoHue.js"
         }
       },
@@ -805,29 +805,29 @@
         "type": "province",
         "signature": "province:11"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "ee0b2a71914756e8a76f0e32a23efbdd44dc41bb97c3b485c48e4023ed79ced9",
+      "level": 18,
+      "version": 2,
+      "hash": "2a1aca107b6cb6d76542420ede188ff5aa8adbe4c37802dd5affba6a870e7a68",
       "createdAt": "2026-12-09T03:47:09.898Z",
-      "updatedAt": "2026-12-09T03:47:09.877Z",
+      "updatedAt": "2026-12-09T07:05:36.573Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 65,
-      "points": 81183,
+      "points": 128749,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhLangSon.js",
-          "size": 8442745,
+          "size": 13378006,
           "url": "js/data-map/TinhLangSon.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhLangSon.js",
-          "size": 3722340,
+          "size": 5898773,
           "url": "js/data-map/ConvertToaDo_TinhLangSon.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLangSon.js",
-          "size": 1113527,
+          "size": 1763119,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLangSon.js"
         }
       },
@@ -841,29 +841,29 @@
         "type": "province",
         "signature": "province:10"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "7e67d21a24b39628c8cb974ae2153d7063af6a257f6076ef30c3e435a7a66e88",
+      "level": 18,
+      "version": 2,
+      "hash": "8225de5bd7a1959390e3ea0dbb0f029059bc7feaaa001945bf0fbcc9c777bcd1",
       "createdAt": "2026-12-09T03:47:06.960Z",
-      "updatedAt": "2026-12-09T03:47:06.913Z",
+      "updatedAt": "2026-12-09T07:05:33.274Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 124,
-      "points": 162823,
+      "points": 254974,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhLamDong.js",
-          "size": 16933612,
+          "size": 26495326,
           "url": "js/data-map/TinhLamDong.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhLamDong.js",
-          "size": 7475891,
+          "size": 11697635,
           "url": "js/data-map/ConvertToaDo_TinhLamDong.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLamDong.js",
-          "size": 2291943,
+          "size": 3584713,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLamDong.js"
         }
       },
@@ -877,29 +877,29 @@
         "type": "province",
         "signature": "province:9"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "04e9a20b52a94ca3e115a865666af59bd321b8d090d31ebbe870d94b9c8c087a",
+      "level": 18,
+      "version": 2,
+      "hash": "57e76078e2f213db3bea69a40bbe135289c7f1a3678632fce3dbe22437402fa7",
       "createdAt": "2026-12-09T03:46:59.441Z",
-      "updatedAt": "2026-12-09T03:46:59.407Z",
+      "updatedAt": "2026-12-09T07:05:26.523Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 102,
-      "points": 141864,
+      "points": 202605,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhDakLak.js",
-          "size": 14756642,
+          "size": 21059484,
           "url": "js/data-map/TinhDakLak.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhDakLak.js",
-          "size": 6543110,
+          "size": 9342234,
           "url": "js/data-map/ConvertToaDo_TinhDakLak.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhDakLak.js",
-          "size": 1992967,
+          "size": 2841571,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhDakLak.js"
         }
       },
@@ -913,29 +913,29 @@
         "type": "province",
         "signature": "province:8"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "6071f26b287ba344b98f8f1086605efbb35ea1b697a715045e00c17418815e39",
+      "level": 18,
+      "version": 2,
+      "hash": "38a2fe008cf4dd9e4fe04639131699cae3d4f1d837c1a4e74e136882bf01e0d2",
       "createdAt": "2026-12-09T03:46:53.906Z",
-      "updatedAt": "2026-12-09T03:46:53.866Z",
+      "updatedAt": "2026-12-09T07:05:19.207Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 135,
-      "points": 151043,
+      "points": 247427,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhGiaLai.js",
-          "size": 15718376,
+          "size": 25719488,
           "url": "js/data-map/TinhGiaLai.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhGiaLai.js",
-          "size": 6950704,
+          "size": 11391720,
           "url": "js/data-map/ConvertToaDo_TinhGiaLai.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhGiaLai.js",
-          "size": 2129790,
+          "size": 3502454,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhGiaLai.js"
         }
       },
@@ -949,29 +949,29 @@
         "type": "province",
         "signature": "province:7"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "02094665eec7b77b051bc299c23450c1c28c704934df9b2cacb8817603a9a308",
+      "level": 18,
+      "version": 2,
+      "hash": "2b7b6dfad53da6c7ecc7bf94adfbe0170746cee4aa59aa0910813c5a96a27e43",
       "createdAt": "2026-12-09T03:46:46.992Z",
-      "updatedAt": "2026-12-09T03:46:46.973Z",
+      "updatedAt": "2026-12-09T07:05:03.460Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 69,
-      "points": 49268,
+      "points": 74069,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhHaTinh.js",
-          "size": 5133544,
+          "size": 7706770,
           "url": "js/data-map/TinhHaTinh.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhHaTinh.js",
-          "size": 2272150,
+          "size": 3412162,
           "url": "js/data-map/ConvertToaDo_TinhHaTinh.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhHaTinh.js",
-          "size": 681671,
+          "size": 1022858,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhHaTinh.js"
         }
       },
@@ -980,34 +980,70 @@
       "stale": false
     },
     {
+      "name": "TinhNgheAn",
+      "scope": {
+        "type": "province",
+        "signature": "province:6"
+      },
+      "level": 18,
+      "version": 2,
+      "hash": "1afe1038d8398cb165b36161cb9cae04beecc6e4e23d94ea6a4e3d545370935d",
+      "createdAt": "2026-10-15T04:16:04.034Z",
+      "updatedAt": "2026-12-09T07:05:00.772Z",
+      "unitsCapturedAt": "2026-10-15",
+      "unitCount": 130,
+      "points": 211071,
+      "complete": true,
+      "files": {
+        "geojson": {
+          "path": "js/data-map/TinhNgheAn.js",
+          "size": 21939698,
+          "url": "js/data-map/TinhNgheAn.js"
+        },
+        "convert": {
+          "path": "js/data-map/ConvertToaDo_TinhNgheAn.js",
+          "size": 9681140,
+          "url": "js/data-map/ConvertToaDo_TinhNgheAn.js"
+        },
+        "mapael": {
+          "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhNgheAn.js",
+          "size": 3030076,
+          "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhNgheAn.js"
+        }
+      },
+      "download": "download/TinhNgheAn.zip",
+      "geojson": "api/maps/TinhNgheAn.geojson",
+      "stale": false
+    },
+    {
       "name": "TinhHungYen",
       "scope": {
         "type": "province",
         "signature": "province:5"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "e41f3880321ae37dd01a7b25fa8be25077ad69337ca29381a8773b2809a873a4",
+      "level": 18,
+      "version": 2,
+      "hash": "2b0e41e93c4463ccf31e1d5ef24ab9cb048f5fb17fa7258c8ba43fdb09a1e434",
       "createdAt": "2026-12-09T03:46:43.548Z",
-      "updatedAt": "2026-12-09T03:46:43.538Z",
+      "updatedAt": "2026-12-09T07:04:55.001Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 104,
-      "points": 32589,
+      "points": 49666,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhHungYen.js",
-          "size": 3413039,
+          "size": 5184718,
           "url": "js/data-map/TinhHungYen.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhHungYen.js",
-          "size": 1505545,
+          "size": 2289174,
           "url": "js/data-map/ConvertToaDo_TinhHungYen.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhHungYen.js",
-          "size": 447444,
+          "size": 678035,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhHungYen.js"
         }
       },
@@ -1021,29 +1057,29 @@
         "type": "province",
         "signature": "province:4"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "c697b812c0fb92869e7cfd13a7e7dd22bdd1dc9569cb2af9095683a40d5634dd",
+      "level": 18,
+      "version": 2,
+      "hash": "7b6be4d8f0bd98f46a5553b5f67cd909ed142a8d642d59c9dfa6bef9bb64550a",
       "createdAt": "2026-12-09T03:46:39.627Z",
-      "updatedAt": "2026-12-09T03:46:39.601Z",
+      "updatedAt": "2026-12-09T07:04:51.930Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 78,
-      "points": 71880,
+      "points": 107008,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhQuangTri.js",
-          "size": 7482505,
+          "size": 11127287,
           "url": "js/data-map/TinhQuangTri.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhQuangTri.js",
-          "size": 3307620,
+          "size": 4919306,
           "url": "js/data-map/ConvertToaDo_TinhQuangTri.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhQuangTri.js",
-          "size": 1028459,
+          "size": 1532726,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhQuangTri.js"
         }
       },
@@ -1057,29 +1093,29 @@
         "type": "province",
         "signature": "province:3"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "09fbea7f70a5d58c4484735335e8d2ccd725638bc50ffa10e767b78898d02b9c",
+      "level": 18,
+      "version": 2,
+      "hash": "ee28553ed2ce2e215d3db3ce53f03fe650ae09cc46360ba631b53ac02ab314b6",
       "createdAt": "2026-12-09T03:46:35.788Z",
-      "updatedAt": "2026-12-09T03:46:35.765Z",
+      "updatedAt": "2026-12-09T07:04:48.767Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 45,
-      "points": 65254,
+      "points": 107646,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhDienBien.js",
-          "size": 6783873,
+          "size": 11182350,
           "url": "js/data-map/TinhDienBien.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhDienBien.js",
-          "size": 2992492,
+          "size": 4932233,
           "url": "js/data-map/ConvertToaDo_TinhDienBien.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhDienBien.js",
-          "size": 907586,
+          "size": 1492930,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhDienBien.js"
         }
       },
@@ -1093,29 +1129,29 @@
         "type": "province",
         "signature": "province:2"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "f6784ee5761849ba0481831a6514a3a16446ed090631539a0fdd83e7228d5bf9",
+      "level": 18,
+      "version": 2,
+      "hash": "50c17bf98136b1a3cb702cf09e9150d97e1b1f3871d3efc8ce05f6cfe7fa9e50",
       "createdAt": "2026-12-09T03:46:33.059Z",
-      "updatedAt": "2026-12-09T03:46:33.038Z",
+      "updatedAt": "2026-12-09T07:04:46.146Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 38,
-      "points": 54354,
+      "points": 90776,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhLaiChau.js",
-          "size": 5650846,
+          "size": 9429586,
           "url": "js/data-map/TinhLaiChau.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhLaiChau.js",
-          "size": 2493502,
+          "size": 4159766,
           "url": "js/data-map/ConvertToaDo_TinhLaiChau.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLaiChau.js",
-          "size": 754496,
+          "size": 1256596,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLaiChau.js"
         }
       },
@@ -1129,29 +1165,29 @@
         "type": "province",
         "signature": "province:1"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "0861e60943a5d2e35aed00cb39dde758f3d8ec9d6e75c318cd9b5bde3b786213",
+      "level": 18,
+      "version": 2,
+      "hash": "0be2e5b6cf81a93f67ba6e75a9ca1d6e7e29668f1864fbd9f1809248065c2379",
       "createdAt": "2026-12-09T03:46:30.605Z",
-      "updatedAt": "2026-12-09T03:46:30.572Z",
+      "updatedAt": "2026-12-09T07:04:43.912Z",
       "unitsCapturedAt": "2026-10-15",
       "unitCount": 99,
-      "points": 99292,
+      "points": 150215,
       "complete": true,
       "files": {
         "geojson": {
           "path": "js/data-map/TinhLaoCai.js",
-          "size": 10332085,
+          "size": 15615877,
           "url": "js/data-map/TinhLaoCai.js"
         },
         "convert": {
           "path": "js/data-map/ConvertToaDo_TinhLaoCai.js",
-          "size": 4552587,
+          "size": 6882845,
           "url": "js/data-map/ConvertToaDo_TinhLaoCai.js"
         },
         "mapael": {
           "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLaoCai.js",
-          "size": 1378894,
+          "size": 2080900,
           "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhLaoCai.js"
         }
       },
@@ -1160,39 +1196,39 @@
       "stale": false
     },
     {
-      "name": "TinhPhuTho",
+      "name": "TinhTayNinh",
       "scope": {
         "type": "province",
-        "signature": "province:22"
+        "signature": "province:17"
       },
-      "level": 12,
-      "version": 1,
-      "hash": "b6ffd161f1c817886a53404f1cfe19f9bd54f6cc9b41c908f90d5c9ae60115d8",
-      "createdAt": "2026-12-09T03:34:46.908Z",
-      "updatedAt": "2026-12-09T03:34:46.874Z",
+      "level": 18,
+      "version": 2,
+      "hash": "d099f9814dc9852cd00be94521260f2c06eb53d4d01b9a2f69e20bea8d92e548",
+      "createdAt": "2026-12-09T03:47:31.382Z",
+      "updatedAt": "2026-12-09T07:03:47.255Z",
       "unitsCapturedAt": "2026-10-15",
-      "unitCount": 148,
-      "points": 124903,
+      "unitCount": 96,
+      "points": 69986,
       "complete": true,
       "files": {
         "geojson": {
-          "path": "js/data-map/TinhPhuTho.js",
-          "size": 13004295,
-          "url": "js/data-map/TinhPhuTho.js"
+          "path": "js/data-map/TinhTayNinh.js",
+          "size": 7291159,
+          "url": "js/data-map/TinhTayNinh.js"
         },
         "convert": {
-          "path": "js/data-map/ConvertToaDo_TinhPhuTho.js",
-          "size": 5726743,
-          "url": "js/data-map/ConvertToaDo_TinhPhuTho.js"
+          "path": "js/data-map/ConvertToaDo_TinhTayNinh.js",
+          "size": 3212150,
+          "url": "js/data-map/ConvertToaDo_TinhTayNinh.js"
         },
         "mapael": {
-          "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhPhuTho.js",
-          "size": 1718931,
-          "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhPhuTho.js"
+          "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhTayNinh.js",
+          "size": 945363,
+          "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhTayNinh.js"
         }
       },
-      "download": "download/TinhPhuTho.zip",
-      "geojson": "api/maps/TinhPhuTho.geojson",
+      "download": "download/TinhTayNinh.zip",
+      "geojson": "api/maps/TinhTayNinh.geojson",
       "stale": false
     },
     {
@@ -1265,42 +1301,6 @@
       },
       "download": "download/PhuongTruongVinh.zip",
       "geojson": "api/maps/PhuongTruongVinh.geojson",
-      "stale": false
-    },
-    {
-      "name": "TinhNgheAn",
-      "scope": {
-        "type": "province",
-        "signature": "province:6"
-      },
-      "level": 12,
-      "version": 1,
-      "hash": "f51c169c726d003d0e0870905fa114f0a3a9a5358caaf0efc5e90b8902dce397",
-      "createdAt": "2026-10-15T04:16:04.034Z",
-      "updatedAt": "2026-10-15T04:16:04.033Z",
-      "unitsCapturedAt": null,
-      "unitCount": 130,
-      "points": 122491,
-      "complete": true,
-      "files": {
-        "geojson": {
-          "path": "js/data-map/TinhNgheAn.js",
-          "size": 12748635,
-          "url": "js/data-map/TinhNgheAn.js"
-        },
-        "convert": {
-          "path": "js/data-map/ConvertToaDo_TinhNgheAn.js",
-          "size": 5621513,
-          "url": "js/data-map/ConvertToaDo_TinhNgheAn.js"
-        },
-        "mapael": {
-          "path": "lib/jQuery-Mapael-2.2.0/js/maps/TinhNgheAn.js",
-          "size": 1754401,
-          "url": "lib/jQuery-Mapael-2.2.0/js/maps/TinhNgheAn.js"
-        }
-      },
-      "download": "download/TinhNgheAn.zip",
-      "geojson": "api/maps/TinhNgheAn.geojson",
       "stale": false
     },
     {
