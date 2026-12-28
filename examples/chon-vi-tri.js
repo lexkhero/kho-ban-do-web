@@ -28,10 +28,24 @@
     };
 
     // ------------------------------------------------------------------ Bản đồ nền
-    var map = L.map('map', { zoomSnap: 0.25, preferCanvas: false }).setView([16.2, 106.5], 5);
+    // preferCanvas: ranh giới vẽ bằng canvas nên tỉnh có hàng trăm nghìn điểm vẫn kéo, phóng to mượt.
+    var map = L.map('map', { zoomSnap: 0.25, minZoom: 4, preferCanvas: true, zoomControl: false }).setView([16.2, 106.5], 5);
+    L.control.zoom({ position: 'bottomright', zoomInTitle: 'Phóng to', zoomOutTitle: 'Thu nhỏ' }).addTo(map);
+    // Nền OpenStreetMap chỉ hiện khi đã phóng tới cấp xã và chỉ trên đất liền: ở mức nhìn cả Biển Đông nền này ghi tên nước ngoài
+    // tại Hoàng Sa, Trường Sa. Hai quần đảo luôn vẽ bằng dữ liệu ranh giới của kho.
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-        maxZoom: 19, attribution: '&copy; OpenStreetMap'
+        minZoom: 9, maxZoom: 19, bounds: [[8.5, 102], [23.5, 109.5]], attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
     }).addTo(map);
+    map.attributionControl.setPrefix(false);
+    [['Quần đảo Hoàng Sa', 'Đà Nẵng', 17.3, 112.05], ['Quần đảo Trường Sa', 'Khánh Hòa', 11.9, 114.35]].forEach(function (q) {
+        L.tooltip({ permanent: true, direction: 'top', className: 'ten-dao', interactive: false }).setLatLng([q[2], q[3]]).setContent('<b>' + q[0] + '</b>(' + q[1] + ')').addTo(map);
+    });
+    var IT_CHUYEN_DONG = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // bayToi: đưa camera tới một vùng, chừa chỗ cho thanh đường dẫn ở mép trên. Có chuyển động, trừ khi máy người dùng đặt "giảm chuyển động".
+    function bayToi(bounds, le) {
+        var c = $('crumb'); le = le || 20;
+        map.flyToBounds(bounds, { paddingTopLeft: [le, c.offsetTop + c.offsetHeight + 10], paddingBottomRight: [le, le + 8], duration: 0.8, animate: !IT_CHUYEN_DONG });
+    }
 
     // ------------------------------------------------------------------ Gọi API
     function api(method, path, body) {
@@ -67,23 +81,25 @@
     }
 
     // ------------------------------------------------------------------ Giao diện phụ
-    function status(text, isErr) { var s = $('status'); s.textContent = text || ''; s.className = 'status' + (isErr ? ' err' : ''); }
+    function status(text, isErr) { var s = $('status'); s.textContent = text || ''; s.className = 'field-msg' + (isErr ? ' err' : ''); }
     function setProgress(frac, text) {
         $('prog').hidden = frac === null;
-        if (frac !== null) { $('progBar').style.width = Math.round(frac * 100) + '%'; status(text); }
+        if (frac !== null) { $('progBar').style.transform = 'scaleX(' + frac + ')'; status(text); }
     }
     function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+    // Đường dẫn phía trên bản đồ: bấm để quay lại cấp trên. Kèm đánh dấu bước nào đã xong ở bảng bên trái.
     function renderCrumb() {
-        var h = '<a data-go="nuoc">Việt Nam</a>';
-        if (S.tinh) h += ' › <a data-go="tinh">' + esc(S.tinh.name) + '</a>';
-        if (S.xa) h += ' › <b>' + esc(S.xa.name) + '</b>';
+        var h = S.tinh ? '<button type="button" data-go="nuoc">Việt Nam</button><i></i>' : '<b>Việt Nam</b>';
+        if (S.tinh) h += S.xa ? '<button type="button" data-go="tinh">' + esc(S.tinh.name) + '</button><i></i><b>' + esc(S.xa.name) + '</b>' : '<b>' + esc(S.tinh.name) + '</b>';
         $('crumb').innerHTML = h;
+        $('b1').classList.toggle('done', !!S.tinh); $('b2').classList.toggle('done', !!S.xa); $('b3').classList.toggle('done', !!S.point);
     }
     $('crumb').addEventListener('click', function (e) {
         var a = e.target.closest('[data-go]'); if (!a) return;
         if (a.dataset.go === 'nuoc') veCaNuoc(); else if (S.tinh) chonTinh(S.tinh.id);
     });
     function renderOut() {
+        $('b3').classList.toggle('done', !!S.point);
         $('out').textContent = JSON.stringify({
             tinh: S.tinh ? { id: S.tinh.id, ten: S.tinh.name } : null,
             xa: S.xa ? { id: S.xa.id, ten: S.xa.name } : null,
@@ -92,14 +108,23 @@
         }, null, 2);
     }
 
+    $('btnCopy').addEventListener('click', function () {
+        var b = this, text = $('out').textContent;
+        function xong(t) { b.textContent = t; setTimeout(function () { b.textContent = 'Sao chép'; }, 1600); }
+        // Trình duyệt chặn clipboard (trang không chạy HTTPS chẳng hạn) thì bôi đen sẵn nội dung để người dùng tự chép.
+        function chonTay() { var r = document.createRange(), s = getSelection(); r.selectNodeContents($('out')); s.removeAllRanges(); s.addRange(r); xong(document.execCommand('copy') ? 'Đã sao chép' : 'Bấm Ctrl + C'); }
+        if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(function () { xong('Đã sao chép'); }, chonTay); else chonTay();
+    });
+
     // ------------------------------------------------------------------ B1. Cả nước
-    var STYLE_TINH = { color: '#0f6b5c', weight: 1, fillColor: '#2bb5a0', fillOpacity: 0.35 };
+    var VIEN = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? '#8fcfc5' : '#2d5a6b';      // màu đường ranh theo nền tối / sáng
+    var STYLE_TINH = { color: VIEN, weight: 1, fillColor: '#2f8f8c', fillOpacity: 0.85 };
     function veCaNuoc() {
         var tk = ++S.token;
         S.tinh = S.xa = S.point = null; xoaGhim(); batChamViTri(false);
         $('selTinh').value = ''; resetXa('Chọn tỉnh trước'); renderCrumb(); renderOut();
         if (S.layerTinh) { map.removeLayer(S.layerTinh); S.layerTinh = null; }
-        if (S.layerNuoc) { S.layerNuoc.addTo(map); map.fitBounds(S.layerNuoc.getBounds()); status('Chọn một tỉnh/thành trên danh sách hoặc bấm lên bản đồ.'); return; }
+        if (S.layerNuoc) { S.layerNuoc.addTo(map); bayToi(S.layerNuoc.getBounds()); status('Chọn một tỉnh trong danh sách hoặc bấm lên bản đồ.'); return; }
         status('Đang tải bản đồ cả nước…');
         layBanDo({ scope: 'country' }, 'cả nước').then(function (geo) {
             if (tk !== S.token) return;
@@ -107,18 +132,18 @@
                 style: STYLE_TINH,
                 onEachFeature: function (f, l) {
                     l.bindTooltip(f.properties.name, { sticky: true });
-                    l.on('mouseover', function () { l.setStyle({ fillOpacity: 0.6 }); });
-                    l.on('mouseout', function () { l.setStyle({ fillOpacity: 0.35 }); });
+                    l.on('mouseover', function () { l.setStyle({ fillColor: '#f5c04a', fillOpacity: 0.9 }); });
+                    l.on('mouseout', function () { l.setStyle(STYLE_TINH); });
                     l.on('click', function () { if (f.properties.id) chonTinh(f.properties.id); });
                 }
             }).addTo(map);
-            map.fitBounds(S.layerNuoc.getBounds());
-            status('Chọn một tỉnh/thành trên danh sách hoặc bấm lên bản đồ.');
+            bayToi(S.layerNuoc.getBounds());
+            status('Chọn một tỉnh trong danh sách hoặc bấm lên bản đồ.');
         }).catch(function (e) { status(e.message, true); });
     }
 
     // ------------------------------------------------------------------ B2. Tỉnh
-    var STYLE_XA = { color: '#0f6b5c', weight: 0.8, fillColor: '#2bb5a0', fillOpacity: 0.25 };
+    var STYLE_XA = { color: VIEN, weight: 0.9, fillColor: '#2f8f8c', fillOpacity: 0.5 };
     function chonTinh(id) {
         var p = DS_TINH.find(function (x) { return x.id === Number(id); });
         if (!p) return;
@@ -135,6 +160,8 @@
                 style: STYLE_XA,
                 onEachFeature: function (f, l) {
                     l.bindTooltip(f.properties.name, { sticky: true });
+                    l.on('mouseover', function () { if (!S.xa) l.setStyle({ fillColor: '#f5c04a', fillOpacity: 0.7 }); });
+                    l.on('mouseout', function () { if (!S.xa) l.setStyle(STYLE_XA); });
                     l.on('click', function (e) {
                         // Đang chấm vị trí trong xã đã chọn thì để sự kiện bấm cho bản đồ xử lý.
                         if (S.xa && S.xa.id === f.properties.id) return;
@@ -142,14 +169,14 @@
                     });
                 }
             }).addTo(map);
-            map.fitBounds(S.layerTinh.getBounds());
+            bayToi(S.layerTinh.getBounds());
             // Ô chọn xã lấy từ chính bản đồ (bảo đảm xã nào chọn được cũng có ranh giới).
             var ds = geo.features.map(function (f) { return f.properties; }).filter(function (x) { return x.id; })
                 .sort(function (a, b) { return a.name.localeCompare(b.name, 'vi'); });
-            $('selXa').innerHTML = '<option value="">-- Chọn xã/phường (' + ds.length + ') --</option>' +
+            $('selXa').innerHTML = '<option value="">Chọn trong ' + ds.length + ' xã, phường</option>' +
                 ds.map(function (x) { return '<option value="' + x.id + '">' + esc(x.name) + '</option>'; }).join('');
             $('selXa').disabled = false;
-            status('Chọn xã/phường trên danh sách hoặc bấm lên bản đồ.');
+            status('Chọn xã, phường trong danh sách hoặc bấm lên bản đồ.');
         }).catch(function (e) { if (tk === S.token) { status(e.message, true); resetXa('Không tải được'); } });
     }
     function resetXa(text) { $('selXa').innerHTML = '<option value="">' + esc(text) + '</option>'; $('selXa').disabled = true; }
@@ -160,7 +187,7 @@
         var found = null;
         S.layerTinh.eachLayer(function (l) {
             var hit = l.feature.properties.id === Number(id);
-            l.setStyle(hit ? { color: '#f2b705', weight: 3, fillColor: '#ffe28a', fillOpacity: 0.25 } : { color: '#0f6b5c', weight: 0.6, fillColor: '#94a3b8', fillOpacity: 0.12 });
+            l.setStyle(hit ? { color: '#e08a00', weight: 3.5, fillColor: '#f5c04a', fillOpacity: 0.16 } : { color: '#0d4150', weight: 0.6, fillColor: '#5f7b85', fillOpacity: 0.16 });
             if (hit) { found = l; l.bringToFront(); }
         });
         if (!found) return;
@@ -168,33 +195,35 @@
         $('selXa').value = String(S.xa.id);
         // Ghim cũ nằm ngoài xã mới thì bỏ.
         if (S.point && !trongXa(S.point.lat, S.point.lng)) { S.point = null; xoaGhim(); }
-        map.fitBounds(found.getBounds(), { padding: [20, 20] });
+        bayToi(found.getBounds(), 40);
         batChamViTri(true); renderCrumb(); renderOut();
-        status('Bấm vào bên trong ranh giới ' + S.xa.name + ' để chấm vị trí.');
+        status('');
     }
 
     // ------------------------------------------------------------------ B4. Chấm vị trí
+    var GHIM = '<svg viewBox="0 0 34 44"><path d="M17 1.5a14 14 0 0 0-14 14C3 26 17 42.5 17 42.5S31 26 31 15.5a14 14 0 0 0-14-14z"/><circle cx="17" cy="15.5" r="5.2"/></svg>';
     function batChamViTri(on) {
         map.getContainer().classList.toggle('picking', !!on);
-        ['txtLat', 'txtLng'].forEach(function (k) { $(k).disabled = !on; if (!on) $(k).value = ''; });
-        if (!on) msg('', '');
+        ['Lat', 'Lng'].forEach(function (k) { $('txt' + k).disabled = !on; loi(k, ''); if (!on) $('txt' + k).value = ''; });
+        msg('', '');
     }
     map.on('click', function (e) {
         if (!S.xa) return;
         datViTri(e.latlng.lat, e.latlng.lng, true);
     });
     function datViTri(lat, lng, fromMap) {
-        if (!trongXa(lat, lng)) { msg('err', 'Điểm nằm ngoài ranh giới ' + S.xa.name + '.'); return false; }
+        if (!trongXa(lat, lng)) { msg('err', 'Điểm này nằm ngoài ranh giới ' + S.xa.name + '. Hãy chọn trong vùng viền vàng.'); return false; }
         lat = Math.round(lat * 1e6) / 1e6; lng = Math.round(lng * 1e6) / 1e6;
         S.point = { lat: lat, lng: lng };
         if (!S.marker) {
-            S.marker = L.marker([lat, lng], { draggable: true }).addTo(map);
+            S.marker = L.marker([lat, lng], { draggable: true, autoPan: true, title: 'Kéo để chỉnh vị trí', icon: L.divIcon({ className: 'ghim roi', iconSize: [34, 44], iconAnchor: [17, 43], html: GHIM }) }).addTo(map);
             S.marker.on('dragend', function () {
                 var p = S.marker.getLatLng();
                 if (!datViTri(p.lat, p.lng, true) && S.point) S.marker.setLatLng([S.point.lat, S.point.lng]);   // kéo ra ngoài -> trả về chỗ cũ
             });
         } else S.marker.setLatLng([lat, lng]);
         if (fromMap) { $('txtLat').value = lat.toFixed(6); $('txtLng').value = lng.toFixed(6); }
+        loi('Lat', ''); loi('Lng', '');
         msg('ok', 'Đã chọn vị trí trong ' + S.xa.name + '.');
         renderOut();
         return true;
@@ -202,24 +231,29 @@
     function xoaGhim() { if (S.marker) { map.removeLayer(S.marker); S.marker = null; } }
     function msg(kind, text) { var m = $('coordMsg'); m.className = 'field-msg' + (kind ? ' ' + kind : ''); m.textContent = text; }
 
-    // Ô nhập toạ độ: chỉ cho gõ số, dấu chấm, dấu trừ; kiểm tra khoảng giá trị và phải nằm trong xã.
-    var RX_SO = /^-?\d{1,3}(\.\d{1,7})?$/;
-    ['txtLat', 'txtLng'].forEach(function (k) {
-        $(k).addEventListener('input', function () {
-            var v = this.value.replace(',', '.').replace(/[^\d.\-]/g, '');
-            if (v !== this.value) this.value = v;
+    // Ô nhập toạ độ: lúc gõ chỉ nhận số và một dấu chấm; rời ô thì kiểm khoảng giá trị, báo lỗi ngay dưới ô sai.
+    var KHOANG = { Lat: [6, 24, 'Vĩ độ ở Việt Nam từ 6 đến 24.'], Lng: [102, 118, 'Kinh độ ở Việt Nam từ 102 đến 118.'] };
+    ['Lat', 'Lng'].forEach(function (k) {
+        var o = $('txt' + k);
+        o.addEventListener('input', function () {
+            var v = o.value.replace(/,/g, '.').replace(/[^\d.]/g, '').replace(/^\.+/, '').replace(/(\..*)\./g, '$1').replace(/^(\d{3})\d+/, '$1').replace(/(\.\d{7})\d+$/, '$1');
+            if (v !== o.value) o.value = v;
+            loi(k, ''); msg('', '');
         });
-        $(k).addEventListener('change', apDungToaDo);
-        $(k).addEventListener('keydown', function (e) { if (e.key === 'Enter') apDungToaDo(); });
+        o.addEventListener('change', apDungToaDo);
+        o.addEventListener('keydown', function (e) { if (e.key === 'Enter') apDungToaDo(); });
     });
+    function loi(k, text) { $('f' + k).classList.toggle('bad', !!text); var m = $('msg' + k); m.className = 'field-msg' + (text ? ' err' : ''); m.textContent = text; if (text) $('txt' + k).setAttribute('aria-invalid', 'true'); else $('txt' + k).removeAttribute('aria-invalid'); }
+    function kiemO(k) {
+        var v = $('txt' + k).value, r = KHOANG[k]; if (!v) return null;
+        if (!/^\d{1,3}(\.\d{1,7})?$/.test(v) || +v < r[0] || +v > r[1]) { loi(k, r[2]); return null; }
+        loi(k, ''); return +v;
+    }
     function apDungToaDo() {
-        var a = $('txtLat').value.trim(), b = $('txtLng').value.trim();
-        if (!a || !b) { msg('', ''); return; }
-        if (!RX_SO.test(a) || !RX_SO.test(b)) { msg('err', 'Toạ độ là số thập phân, dùng dấu chấm, tối đa 7 chữ số lẻ.'); return; }
-        var lat = Number(a), lng = Number(b);
-        if (lat < 6 || lat > 24) { msg('err', 'Vĩ độ ở Việt Nam trong khoảng 6 - 24.'); return; }
-        if (lng < 102 || lng > 118) { msg('err', 'Kinh độ ở Việt Nam trong khoảng 102 - 118.'); return; }
-        if (datViTri(lat, lng, false)) map.panTo([lat, lng]);
+        var lat = kiemO('Lat'), lng = kiemO('Lng');
+        if (lat !== null && lng !== null && datViTri(lat, lng, false)) { map.panTo([lat, lng]); return; }
+        // Toạ độ gõ vào chưa dùng được: bỏ vị trí cũ để dữ liệu gửi đi không lệch với ô nhập.
+        S.point = null; xoaGhim(); renderOut();
     }
 
     // trongXa: điểm có nằm trong (Multi)Polygon của xã không - thuật toán tia (ray casting), tính cả lỗ trong vùng.
@@ -248,7 +282,7 @@
     $('selXa').addEventListener('change', function () { if (this.value) chonXa(this.value); });
     api('GET', '/units').then(function (d) {
         DS_TINH = d.provinces.slice().sort(function (a, b) { return a.name.localeCompare(b.name, 'vi'); });
-        $('selTinh').innerHTML = '<option value="">-- Cả nước (chọn tỉnh/thành) --</option>' +
+        $('selTinh').innerHTML = '<option value="">Cả nước</option>' +
             DS_TINH.map(function (p) { return '<option value="' + p.id + '">' + esc(p.name) + '</option>'; }).join('');
         $('selTinh').disabled = false;
         veCaNuoc();

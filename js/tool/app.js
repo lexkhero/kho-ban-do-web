@@ -1,331 +1,321 @@
 /*!
- * app.js - Giao diện "Công cụ tạo dữ liệu bản đồ"
- *   Tab 1: Bản đồ có sẵn (quét thư mục dự án qua /api/maps)
- *   Tab 2: Tạo bản đồ mới (chọn tỉnh -> xã/phường -> lấy ranh giới Vietbando -> sinh 3 file -> ghi vào dự án)
+ * app.js - Điều khiển giao diện "Kho bản đồ"
+ *   Bản đồ có sẵn : quét thư mục dự án qua /api/maps, bấm tỉnh trên bản đồ hoặc chọn trong danh sách để xem
+ *   Tạo bản đồ mới: chọn tỉnh -> xã/phường -> lấy ranh giới Vietbando -> sinh 3 file -> ghi vào dự án
  */
 // ======================================================================
-// HƯỚNG DẪN ĐỌC FILE NÀY (dành cho người mới)
+// HƯỚNG DẪN ĐỌC FILE NÀY
 // ----------------------------------------------------------------------
-// app.js chạy TRONG TRÌNH DUYỆT (không phải Node). Nó điều khiển trang index.html:
-// bắt thao tác của người dùng (click, gõ chữ...), gọi server.js qua HTTP (fetch), rồi vẽ kết quả lên trang.
+// app.js chạy TRONG TRÌNH DUYỆT. Nó điều khiển trang index.html: bắt thao tác của người dùng, gọi server.js qua HTTP
+// rồi hiện kết quả. Mọi việc ghi file / gọi Vietbando đều nhờ server.js (trình duyệt không làm được).
 //
-// SO SÁNH VỚI server.js:
-//   server.js : Node, có fs/http, không có document. Ghi file, gọi Vietbando.
-//   app.js    : trình duyệt, có document/window/DOM, KHÔNG ghi được file, KHÔNG gọi được Vietbando (CORS).
-//               -> mọi việc cần ghi file / gọi Vietbando đều nhờ server.js qua các API /api/...
+// CÁC FILE CÙNG LÀM GIAO DIỆN (thư mục js/tool):
+//   stage.js        : sân khấu bản đồ (vẽ, bay, phóng to, chọn trên bản đồ). app.js chỉ ra lệnh, không tự vẽ.
+//   geo-view.js     : đọc "bản hiển thị" nhẹ của bản đồ
+//   geo-topology.js : tính bản hiển thị nhẹ (máy chủ và build-worker.js dùng chung)
+//   build-worker.js : dựng nội dung 3 file trong luồng riêng để trang không bị khựng
+//   embed-code.js   : sinh mã nhúng Mapael / Leaflet
+//   map-builder.js  : đổi toạ độ ranh giới thành dữ liệu của 3 file
 //
-// CẤU TRÚC FILE (đọc từ trên xuống):
-//   1. Tiện ích      : $, esc, fmt, toast, copyText, api (gọi server)
-//   2. Trạng thái S  : MỘT object duy nhất giữ mọi dữ liệu đang dùng của trang
-//   3. Tab           : chuyển giữa 'Bản đồ có sẵn' và 'Tạo bản đồ mới'
-//   4. Combobox      : ô chọn có gõ để lọc (tỉnh, xã/phường)
-//   5. Chọn đơn vị   : thêm/bỏ xã/phường, đặt tên, kiểm tra tên
-//   6. Lấy ranh giới : gọi /api/boundary, dựng 3 file bằng map-builder.js, xem trước
-//   7. Lưu           : gọi /api/save
-//   8. Danh sách bản đồ + chi tiết (vẽ Leaflet / Mapael, sinh mã nhúng)
-//   9. Khởi động     : gọi /api/health, tải danh sách bản đồ và danh sách tỉnh/xã
+// CẤU TRÚC FILE:
+//   1. Tiện ích         2. Trạng thái S        3. Kiểm form (báo lỗi tại từng ô)
+//   4. Chuyển màn hình và địa chỉ (#list, #map/<Tên>, #map/<Tên>/<id xã>, #create)
+//   5. Combobox         6. Chọn đơn vị         7. Tên bản đồ, độ chi tiết
+//   8. Sân khấu bản đồ  9. Lấy ranh giới      10. Xem trước và ghi file
+//  11. Danh sách       12. Chi tiết bản đồ    13. Danh sách đơn vị hành chính   14. Khởi động
 //
-// THỨ TỰ CHẠY KHI TRANG MỞ:
-//   a. Trình duyệt tải index.html, rồi nạp các <script> theo thứ tự (jQuery, Bootstrap, Leaflet, map-builder.js, app.js...)
-//   b. app.js chạy từ trên xuống: tạo hàm, gắn bộ lắng nghe sự kiện (addEventListener), dựng 2 combobox
-//   c. Ba dòng cuối file: showTab(...) -> renderFilePlan(...) -> init() (init gọi server, là bất đồng bộ)
-//   d. Từ đó trang 'ngồi chờ' người dùng thao tác; mỗi thao tác kích hoạt đúng hàm đã đăng ký ở bước b
-//   (Mô hình hướng sự kiện, giống Node nhưng sự kiện đến từ giao diện thay vì từ mạng.)
-//
-// PHONG CÁCH CODE: ES5 (var, function, .then) thay vì let/const/async-await/mũi tên,
-// vì file này giữ đồng bộ với phong cách các file JS cũ trong dự án. Ý nghĩa tương đương:
-//   p.then(a).catch(b).then(c)  ≈  try { await p; a() } catch { b() } finally { c() }
+// PHONG CÁCH CODE: ES5 (var, function, .then) cho đồng bộ với các file JS khác trong dự án.
+// BẢN XEM TRÊN GITHUB PAGES dùng lại đúng file này: tools/build-pages.js đặt window.KHO_STATIC = true, khi đó chỉ xem và tải.
 // ======================================================================
-//
-// IIFE: cả file bọc trong (function () { ... })(); để các biến var bên trong KHÔNG rò ra biến toàn cục window
-// (tránh đụng tên với jQuery, Leaflet...).
 (function () {
-    // Chế độ nghiêm ngặt: bắt các lỗi âm thầm như dùng biến chưa khai báo.
     'use strict';
 
-    // MapBuilder do map-builder.js tạo ra (file đó phải được nạp TRƯỚC app.js trong index.html).
     var MB = window.MapBuilder;
-    // Bảng màu xoay vòng để tô các xã/phường: đơn vị thứ i dùng PALETTE[i % số_màu].
-    var PALETTE = ['#14b8a6', '#6366f1', '#f59e0b', '#ec4899', '#22c55e', '#0ea5e9', '#f97316', '#a855f7', '#84cc16', '#ef4444'];
+    // STATIC: đang chạy trên GitHub Pages (không có máy chủ). ROOT: gốc đường dẫn file (Pages dùng đường dẫn tương đối).
+    var STATIC = !!window.KHO_STATIC, ROOT = STATIC ? '' : '/';
 
-    // ================================================================= Tiện ích
-    // $: viết tắt document.querySelector (tìm 1 phần tử theo CSS selector, vd $('#btnSave')). r = phần tử gốc để tìm trong đó. (Đây là hàm tự viết, KHÔNG phải jQuery.)
+    // ================================================================= 1. Tiện ích
     function $(s, r) { return (r || document).querySelector(s); }
-    // $$: tìm TẤT CẢ phần tử khớp, trả về mảng thật (querySelectorAll trả NodeList nên đổi sang mảng để dùng forEach/map).
     function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
-    // esc: mã hoá ký tự HTML đặc biệt (& < > " ') thành &amp; &lt; ... BẮT BUỘC dùng khi chèn text vào chuỗi HTML
-    // (innerHTML) để chống XSS - nếu không, tên đơn vị chứa <script> sẽ bị trình duyệt chạy như code.
+    // esc: mã hoá ký tự HTML đặc biệt. BẮT BUỘC dùng khi chèn chữ vào chuỗi HTML để chống XSS.
     function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
-    // fmt: định dạng số theo kiểu Việt Nam, vd 3321 -> '3.321' (dấu chấm ngăn cách hàng nghìn).
     function fmt(n) { return Number(n || 0).toLocaleString('vi-VN'); }
-    // fmtSize: số byte -> chuỗi dễ đọc (B / KB / MB). 1048576 = 1024*1024.
-    function fmtSize(b) { return b < 1024 ? b + ' B' : b < 1048576 ? (b / 1024).toFixed(1) + ' KB' : (b / 1048576).toFixed(2) + ' MB'; }
-    // fmtDate: mili-giây -> 'dd/mm/yyyy hh:mm'. Nhớ getMonth() tính từ 0 nên +1; padStart đệm số 0.
-    function fmtDate(ms) {
+    function fmtSize(b) { return b < 1024 ? b + ' B' : b < 1048576 ? (b / 1024).toLocaleString('vi-VN', { maximumFractionDigits: 0 }) + ' KB' : (b / 1048576).toLocaleString('vi-VN', { maximumFractionDigits: 1 }) + ' MB'; }
+    function fmtDate(ms, time) {
         if (!ms) return '-';
         var d = new Date(ms), p = function (n) { return String(n).padStart(2, '0'); };
-        return p(d.getDate()) + '/' + p(d.getMonth() + 1) + '/' + d.getFullYear() + ' ' + p(d.getHours()) + ':' + p(d.getMinutes());
+        return p(d.getDate()) + '/' + p(d.getMonth() + 1) + '/' + d.getFullYear() + (time ? ' ' + p(d.getHours()) + ':' + p(d.getMinutes()) : '');
     }
-    // norm: chuẩn hoá để tìm kiếm không phân biệt dấu/hoa thường (dùng lại MB.boDau): 'Nghệ An' -> 'nghe an'.
+    // norm: chuẩn hoá để tìm không phân biệt dấu/hoa thường: 'Nghệ An' -> 'nghe an'.
     function norm(s) { return MB.boDau(s); }
-    // debounce: gom nhiều lần gọi liên tiếp thành 1 lần sau khi ngừng ms mili-giây.
-    // Dùng cho ô tìm kiếm: gõ nhanh 5 chữ chỉ vẽ lại danh sách 1 lần thay vì 5 lần.
-    // Cách hoạt động: mỗi lần gọi xoá bộ đếm cũ (clearTimeout) và đặt bộ đếm mới (setTimeout). t được giữ lại nhờ closure.
+    // clean: bỏ ký tự điều khiển và khoảng trắng thừa trong ô tìm kiếm.
+    function clean(s) { return String(s || '').replace(/[\u0000-\u001f\u007f]+/g, ' ').replace(/\s+/g, ' ').trim(); }
     function debounce(fn, ms) { var t; return function () { var a = arguments, c = this; clearTimeout(t); t = setTimeout(function () { fn.apply(c, a); }, ms); }; }
-
-    // toast: thông báo nhỏ nổi ở góc màn hình, tự biến mất (lỗi hiển thị lâu hơn: 6,5 giây so với 3,2 giây).
-    function toast(msg, type) {
-        // Tạo thẻ <div>, gán class, đổ HTML (icon + nội dung đã esc), gắn vào hộp #toasts.
-        var box = $('#toasts'), n = document.createElement('div');
-        n.className = 'toast-x ' + (type || 'ok');
-        n.innerHTML = '<i class="fa-solid ' + (type === 'err' ? 'fa-circle-exclamation' : 'fa-circle-check') + '"></i><div>' + esc(msg) + '</div>';
-        box.appendChild(n);
-        // Sau một lúc: mờ dần (opacity 0 trong .25s) rồi xoá khỏi trang (n.remove()).
-        setTimeout(function () { n.style.transition = 'opacity .25s'; n.style.opacity = '0'; setTimeout(function () { n.remove(); }, 260); }, type === 'err' ? 6500 : 3200);
+    function icon(n, cls) { return '<i class="' + (cls || 'fa-solid') + ' fa-' + n + '" aria-hidden="true"></i>'; }
+    // mark: tô nền đoạn khớp với từ khoá (so trên chuỗi đã bỏ dấu, cắt trên chuỗi gốc theo cùng vị trí).
+    function mark(text, q) {
+        var i = q ? norm(text).indexOf(q) : -1; if (i < 0) return esc(text);
+        return esc(text.slice(0, i)) + '<mark>' + esc(text.slice(i, i + q.length)) + '</mark>' + esc(text.slice(i + q.length));
     }
-    // copyText: sao chép chữ vào clipboard. Có 2 cách: API hiện đại (cần HTTPS hoặc localhost) và cách dự phòng cũ.
+    // PHONE: bố cục điện thoại (bản đồ ở trên, bảng trượt lên). Phải khớp với mục 12 trong css/tool.css.
+    var PHONE = window.matchMedia('(max-width: 860px) and (max-aspect-ratio: 3/2)');
+
+    // toast: thông báo ngắn ở cuối màn hình, tự biến mất (lỗi hiện lâu hơn).
+    function toast(msg, type) {
+        var n = document.createElement('div');
+        n.className = 'toast-x ' + (type || 'ok');
+        n.innerHTML = icon(type === 'err' ? 'circle-exclamation' : 'circle-check') + '<div>' + esc(msg) + '</div>';
+        $('#toasts').appendChild(n);
+        setTimeout(function () { n.classList.add('out'); setTimeout(function () { n.remove(); }, 240); }, type === 'err' ? 6500 : 3200);
+    }
+    // copyText: sao chép vào clipboard; trình duyệt chặn API mới thì dùng cách cũ (ô textarea ẩn).
     function copyText(text, okMsg) {
-        // Hàm báo thành công, dùng chung cho cả hai cách.
         function done() { toast(okMsg || 'Đã sao chép.'); }
-        // Cách hiện đại: promise .then(thành_công, thất_bại). Thất bại -> chạy fallback.
-        if (navigator.clipboard && window.isSecureContext) {
-            navigator.clipboard.writeText(text).then(done, fallback);
-        } else fallback();
-        // Cách cũ: tạo ô textarea ẩn, chọn chữ trong đó rồi gọi lệnh copy, cuối cùng xoá ô đó.
         function fallback() {
-            var ta = document.createElement('textarea');
-            ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+            var ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
             document.body.appendChild(ta); ta.select();
-            try { document.execCommand('copy'); done(); } catch (e) { toast('Không sao chép được.', 'err'); }
+            try { document.execCommand('copy'); done(); } catch (e) { toast('Trình duyệt không cho sao chép. Hãy bôi đen rồi bấm Ctrl + C.', 'err'); }
             ta.remove();
         }
+        if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, fallback); else fallback();
     }
-    // download: tải một đoạn chữ về máy dưới dạng file. Cách làm: tạo Blob (khối dữ liệu trong bộ nhớ) -> URL tạm ->
-    // thẻ <a download> ẩn -> giả lập click -> thu hồi URL (revokeObjectURL) để giải phóng bộ nhớ.
     function download(name, text) {
         var a = document.createElement('a');
         a.href = URL.createObjectURL(new Blob([text], { type: 'text/javascript;charset=utf-8' }));
         a.download = name; document.body.appendChild(a); a.click();
         setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
     }
-
-    // api: lớp bọc nhỏ để gọi server.js. get() cho dữ liệu, post() cho thao tác thay đổi.
-    // QUAN TRỌNG: post luôn gắn header 'X-Tool: 1' - server.js từ chối POST thiếu header này (chống trang web lạ gọi lén).
+    // api: gọi server.js. post luôn gắn header 'X-Tool: 1' (máy chủ từ chối nếu thiếu, chống trang web lạ gọi lén).
     var api = {
-        get: function (url) { return request(url, { cache: 'no-store' }); },
-        post: function (url, body) {
-            return request(url, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Tool': '1' }, body: JSON.stringify(body || {}) });
-        }
+        get: function (url, signal) { return request(url, { cache: STATIC ? 'no-cache' : 'no-store', signal: signal }); },
+        post: function (url, body, signal) { return request(url, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Tool': '1' }, body: JSON.stringify(body || {}), signal: signal }); }
     };
-    // request: gọi fetch rồi chuẩn hoá kết quả. fetch trả về Promise (lời hứa sẽ có kết quả); .then(...) chạy khi có kết quả.
-    //   - r.text() cũng là Promise (đọc nội dung phản hồi) nên có .then lồng bên trong.
-    //   - Cố gắng JSON.parse; không phải JSON thì data = null (nhánh catch rỗng chủ ý).
-    //   - fetch KHÔNG tự báo lỗi khi server trả 400/404/500 -> phải tự kiểm tra r.ok và throw Error.
-    //     Thông báo lấy từ trường 'error' mà server.js trả về (xem HttpError / sendJson bên server.js).
-    //   - Kết quả là Promise: nơi gọi dùng .then(dữ_liệu) và .catch(lỗi).
     function request(url, opt) {
         return fetch(url, opt).then(function (r) {
             return r.text().then(function (t) {
                 var data = null; try { data = t ? JSON.parse(t) : null; } catch (e) { /* không phải JSON */ }
-                if (!r.ok) {
-                    var err = new Error((data && data.error) || ('Lỗi HTTP ' + r.status));
-                    err.status = r.status; err.data = data; throw err;
-                }
+                if (!r.ok) { var err = new Error((data && data.error) || ('Máy chủ trả lỗi HTTP ' + r.status + '.')); err.status = r.status; err.data = data; throw err; }
                 return data;
             });
         });
     }
+    // loadScript: nạp thư viện khi thật sự cần (mỗi địa chỉ một lần).
+    var scripts = {};
+    function loadScript(src) {
+        return scripts[src] = scripts[src] || new Promise(function (ok, no) {
+            var s = document.createElement('script'); s.src = src; s.onload = function () { ok(); }; s.onerror = function () { delete scripts[src]; s.remove(); no(new Error('Không nạp được ' + src)); };
+            document.head.appendChild(s);
+        });
+    }
 
-    // ================================================================= Trạng thái
-    // S = "state" (trạng thái) của cả trang, tập trung ở MỘT chỗ. Mọi hàm đọc/ghi S thay vì rải biến khắp nơi.
-    // Khi muốn biết 'dữ liệu X đang nằm đâu?', hãy tìm trong S. Giá trị ban đầu là rỗng/null.
+    // ================================================================= 2. Trạng thái
+    // S = trạng thái của cả trang, tập trung một chỗ. Muốn biết dữ liệu nào đang nằm đâu thì tìm ở đây.
     var S = {
-        layout: null,           // đường dẫn file theo máy chủ
-        units: null,            // snapshot tỉnh/xã
-        maps: [],               // danh sách bản đồ có sẵn
-        selected: [],           // đơn vị đã chọn [{id, adminId, name, provinceId, provinceName}]
+        layout: null,           // mẫu đường dẫn 3 file, theo máy chủ
+        units: null,            // danh sách tỉnh/xã của Vietbando
+        maps: [],               // các bản đồ có sẵn
+        scope: 'all',           // bộ lọc cấp hành chính của danh sách
+        detail: null,           // bản đồ đang xem
+        base: null,             // nền người dùng đã tự chọn (null = tự chọn theo bản đồ)
+        selected: [],           // đơn vị đã chọn để tạo bản đồ [{id, adminId, name, provinceId, provinceName, kind}]
         province: null,
         nameTouched: false,
-        fetched: null,          // { units:[{name, polygons}], result, texts, level, mapName }
+        pick: null,             // bản đồ tỉnh đang dùng để bấm chọn xã { pid, view, ids, layer }
+        step: 'create',         // màn hình hiện tại của phần tạo mới: create | loading | preview | done
+        fetched: null,          // kết quả lấy ranh giới { units, texts, stats, width, height, level, mapName, view }
         activeFile: 'geojson',
         templates: null
     };
+    window.EmbedCode.use(S);
 
-    // ================================================================= Tab
-    // Ánh xạ tên tab -> selector của vùng nội dung tương ứng trong index.html.
-    var TABS = { list: '#tab-list', create: '#tab-create' };
-    // showTab: hiện 1 tab, ẩn tab còn lại (thuộc tính hidden), đánh dấu nút tab đang chọn (class 'active', aria-selected cho trình đọc màn hình).
-    // Ghi tên tab vào #hash của URL (history.replaceState) để tải lại trang vẫn ở đúng tab, không tạo thêm mục lịch sử.
-    function showTab(name) {
-        if (!TABS[name]) name = 'list';
-        Object.keys(TABS).forEach(function (k) { $(TABS[k]).hidden = k !== name; });
-        $$('.app-tab').forEach(function (b) {
-            var on = b.dataset.tab === name; b.classList.toggle('active', on); b.setAttribute('aria-selected', on);
-        });
-        if (location.hash.slice(1) !== name) history.replaceState(null, '', '#' + name);
-        // Sang tab tạo mới: chờ 30ms cho trang vẽ xong rồi đưa con trỏ vào ô chọn tỉnh.
-        if (name === 'create') setTimeout(function () { if (!S.province) cbProvince.focus(); }, 30);
+    // ================================================================= 3. Kiểm form: báo lỗi NGAY DƯỚI TỪNG Ô
+    // Cùng cách làm với CMS.KiemForm: ô sai viền đỏ kèm lý do nằm sát ô đó, bấm gửi thì trỏ tới ô sai đầu tiên.
+    //   Check.set('fName', 'err' | 'warn' | 'ok' | '', 'nội dung')   Check.clear('fName')
+    var Check = {
+        set: function (id, kind, text) {
+            var f = $('#' + id), m = $('.field-msg', f), input = $('input, select', f);
+            m.className = 'field-msg' + (kind ? ' ' + kind : ''); m.textContent = text || '';
+            f.classList.toggle('bad', kind === 'err');
+            if (input) { if (kind === 'err') input.setAttribute('aria-invalid', 'true'); else input.removeAttribute('aria-invalid'); }
+            return kind !== 'err';
+        },
+        clear: function (id) { this.set(id, '', ''); },
+        // focus: đưa con trỏ tới ô sai đầu tiên và rung nhẹ để thấy ngay.
+        focus: function (id) {
+            var f = $('#' + id), input = $('input, select', f);
+            f.classList.remove('shake'); void f.offsetWidth; f.classList.add('shake');
+            // quiet: combobox nhận con trỏ nhưng chưa bung danh sách, để không che mất dòng báo lỗi ngay dưới ô.
+            if (input) { input.dataset.quiet = '1'; input.focus({ preventScroll: true }); delete input.dataset.quiet; } f.scrollIntoView({ block: 'center', behavior: 'smooth' });
+        }
+    };
+
+    // ================================================================= 4. Chuyển màn hình và địa chỉ
+    var ORDER = { list: 0, detail: 1, create: 1, loading: 2, preview: 3, done: 4 }, cur = null, scrolls = {};
+    // showView: hiện một màn hình của bảng điều khiển, ẩn màn hình cũ. Đi tới thì trượt từ phải vào, quay lại thì trượt từ trái vào.
+    function showView(name) {
+        if (cur === name) return;
+        var old = cur && $('#view-' + cur), now = $('#view-' + name), back = cur && ORDER[name] < ORDER[cur];
+        if (old) { scrolls[cur] = PHONE.matches ? window.scrollY : old.scrollTop; old.hidden = true; }
+        now.hidden = false; now.classList.remove('in-next', 'in-back');
+        if (cur) { void now.offsetWidth; now.classList.add(back ? 'in-back' : 'in-next'); }
+        cur = name; $('#app').dataset.view = name;
+        pageTitle();
+        // Danh sách mở lại đúng chỗ đang cuộn dở; màn hình khác bắt đầu từ đầu.
+        var y = name === 'list' ? scrolls.list || 0 : 0;
+        if (PHONE.matches) window.scrollTo(0, y); else now.scrollTop = y;
+        var tab = name === 'list' || name === 'detail' ? 'list' : 'create';
+        $$('#tabs .tab').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.tab === tab); });
+        slideInk($('#tabs'));
     }
-    // Gắn sự kiện click cho từng nút tab.
-    $$('.app-tab').forEach(function (b) { b.addEventListener('click', function () { showTab(b.dataset.tab); }); });
-    // "Ủy quyền sự kiện" (event delegation): thay vì gắn click cho từng nút, gắn 1 bộ lắng nghe ở document rồi dùng
-    // e.target.closest(selector) để tìm xem phần tử được bấm (hoặc cha của nó) có thuộc tính data-goto không.
-    // Cách này hoạt động cả với nút được tạo động sau này (vd nút 'Tạo bản đồ mới' trong màn hình rỗng).
+    function pageTitle() { document.title = (cur === 'detail' ? S.detail.info.title + ' - ' : cur === 'list' ? '' : 'Tạo bản đồ mới - ') + 'Kho bản đồ hành chính Việt Nam'; }
+    // slideInk: vạch màu dưới tab trượt tới tab đang chọn.
+    function slideInk(box) {
+        var on = $('.tab[aria-selected="true"]', box), ink = $('.tabs-ink', box); if (!on || !on.offsetWidth) return;
+        ink.style.setProperty('--x', on.offsetLeft + 'px'); ink.style.setProperty('--w', on.offsetWidth);
+    }
+    // Mũi tên trái/phải để chuyển tab bằng bàn phím.
+    function arrowTabs(box) {
+        box.addEventListener('keydown', function (e) {
+            if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+            var t = $$('.tab', box).filter(function (b) { return b.offsetWidth; }), i = t.indexOf(document.activeElement); if (i < 0) return;
+            e.preventDefault(); i = (i + (e.key === 'ArrowRight' ? 1 : t.length - 1)) % t.length; t[i].focus(); t[i].click();
+        });
+    }
+    arrowTabs($('#tabs')); arrowTabs($('#detailTabs'));
+
+    // Địa chỉ trang quyết định màn hình: gửi link #map/TinhNgheAn cho người khác là mở đúng bản đồ đó, nút Quay lại của trình duyệt cũng chạy đúng.
+    function go(hash) { if (location.hash === hash) route(); else location.hash = hash; }
+    function route() {
+        if (!S.layout) return;
+        var p = decodeURIComponent(location.hash.slice(1)).split('/');
+        if (p[0] === 'map' && p[1]) return openMap(p[1], /^\d+$/.test(p[2] || '') ? +p[2] : null);
+        if (p[0] === 'create' && !STATIC) return openCreate();
+        openList();
+    }
+    window.addEventListener('hashchange', route);
+    $('#tabs').addEventListener('click', function (e) { var b = e.target.closest('.tab'); if (b) go('#' + b.dataset.tab); });
     document.addEventListener('click', function (e) {
-        var g = e.target.closest('[data-goto]'); if (g) showTab(g.dataset.goto);
+        var g = e.target.closest('[data-goto]'); if (g) go('#' + g.dataset.goto);
+        if (e.target.closest('[data-back]')) go('#' + e.target.closest('[data-back]').dataset.back);
     });
 
-    // ================================================================= Combobox
-    // ---- Combobox: ô chọn có tìm kiếm tự viết (không dùng thư viện) ----
-    // Hàm khởi tạo kiểu cũ (dùng với 'new Combobox(...)'): root = phần tử chứa, opt = tuỳ chọn:
-    //   placeholder, onSelect(item), onClear(), clearOnSelect (chọn xong xoá ô để chọn tiếp - dùng cho ô xã/phường).
-    // Mỗi item có dạng { label, sub, disabled, data }. Các hàm công khai: setItems, setValue, setDisabled, focus, refresh.
-    // Biến nội bộ: items = toàn bộ lựa chọn; shown = lựa chọn đang hiển thị sau khi lọc; active = vị trí đang tô sáng.
-    // Bàn phím: mũi tên lên/xuống để di chuyển, Enter để chọn, Esc để đóng.
-    function Combobox(root, opt) {
-        // self = this để các hàm lồng bên trong vẫn truy cập được đối tượng Combobox (this trong callback bị đổi nghĩa).
-        var self = this, items = [], shown = [], active = -1, id = 'cb' + Math.random().toString(36).slice(2, 7);
-        // Dựng HTML bên trong: ô nhập, mũi tên, danh sách ul. Các thuộc tính role/aria-* giúp trình đọc màn hình hiểu đây là combobox.
-        root.innerHTML = '<input class="cb-input" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" autocomplete="off" spellcheck="false">' +
-            '<i class="fa-solid fa-chevron-down cb-caret"></i><ul class="cb-list" role="listbox" hidden></ul>';
-        // Lấy phần tử vừa tạo; đặt id cho danh sách và liên kết với ô nhập (aria-controls).
-        var input = $('input', root), list = $('ul', root);
-        list.id = id; input.setAttribute('aria-controls', id);
-        input.placeholder = opt.placeholder || '';
+    // Chế độ Ngày / Đêm. Màu mới loang ra từ nút bấm nếu trình duyệt hỗ trợ View Transitions.
+    function paintTheme() {
+        var dark = document.documentElement.getAttribute('data-bs-theme') === 'dark';
+        $('#themeText').textContent = dark ? 'Ngày' : 'Đêm'; $('#btnTheme i').className = 'fa-solid fa-' + (dark ? 'sun' : 'moon');
+        $('#btnTheme').title = dark ? 'Chuyển sang nền sáng' : 'Chuyển sang nền tối'; $('#btnTheme').setAttribute('aria-pressed', dark);
+        $('meta[name="theme-color"]').content = dark ? '#0b2530' : '#ffffff';
+    }
+    $('#btnTheme').addEventListener('click', function () {
+        var root = document.documentElement, next = root.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark', r = this.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+        function apply() { root.setAttribute('data-bs-theme', next); paintTheme(); stage.theme(); stage.redraw(true); }
+        try { localStorage.setItem('kbd.theme', next); } catch (e) { /* trình duyệt chặn lưu: vẫn đổi được, chỉ không nhớ */ }
+        root.style.setProperty('--vt-x', x + 'px'); root.style.setProperty('--vt-y', y + 'px'); root.style.setProperty('--vt-r', Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y)) + 'px');
+        if (document.startViewTransition && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(apply); else apply();
+    });
 
-        // open/close: hiện/ẩn danh sách (thuộc tính hidden) và cập nhật aria-expanded.
+    // ================================================================= 5. Combobox: ô chọn có tìm kiếm
+    // new Combobox(khung, { placeholder, label, msgId, onSelect(item), onClear(), onStray(chữ), clearOnSelect })
+    // Mỗi item: { label, sub, disabled, data }. Bàn phím: mũi tên để chọn, Enter để nhận, Esc để đóng.
+    function Combobox(root, opt) {
+        var self = this, items = [], shown = [], active = -1, id = root.id + 'List';
+        root.innerHTML = '<input class="form-control" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="' + id + '" aria-label="' + esc(opt.label) + '" aria-describedby="' + opt.msgId + '" maxlength="60" autocomplete="off" spellcheck="false">' +
+            icon('chevron-down', 'cb-caret fa-solid') + '<ul class="cb-list" id="' + id + '" role="listbox" hidden></ul>';
+        var input = $('input', root), list = $('ul', root);
+        input.placeholder = opt.placeholder || '';
         function open() { list.hidden = false; input.setAttribute('aria-expanded', 'true'); }
-        function close() { list.hidden = true; input.setAttribute('aria-expanded', 'false'); active = -1; }
-        // highlight: bôi vàng đoạn khớp với từ khoá bằng thẻ <mark>. Tìm vị trí trên chuỗi đã bỏ dấu (norm), cắt trên chuỗi gốc theo cùng vị trí (hai chuỗi cùng độ dài).
-        function highlight(label, q) {
-            if (!q) return esc(label);
-            var i = norm(label).indexOf(q); if (i < 0) return esc(label);
-            return esc(label.slice(0, i)) + '<mark>' + esc(label.slice(i, i + q.length)) + '</mark>' + esc(label.slice(i + q.length));
-        }
-        // render: lọc items theo từ khoá (không dấu, không phân biệt hoa thường), lấy tối đa 300 mục rồi dựng <li> cho từng mục.
+        function close() { list.hidden = true; input.setAttribute('aria-expanded', 'false'); input.removeAttribute('aria-activedescendant'); active = -1; }
         function render() {
-            var q = norm(input.value.trim());
-            // Ô đang hiện đúng mục đã chọn thì không lọc (để mở ra thấy đủ danh sách).
-            if (self.current && input.value === self.current.label) q = '';
+            var q = norm(clean(input.value));
+            if (self.current && input.value === self.current.label) q = '';       // ô đang hiện mục đã chọn: mở ra thấy đủ danh sách
             shown = items.filter(function (it) { return !q || norm(it.label).indexOf(q) >= 0; }).slice(0, 300);
-            if (!shown.length) { list.innerHTML = '<li class="cb-empty">Không tìm thấy kết quả</li>'; return; }
+            if (!shown.length) { list.innerHTML = '<li class="cb-empty">Không có “' + esc(clean(input.value)) + '” trong danh sách.</li>'; return; }
             list.innerHTML = shown.map(function (it, i) {
-                return '<li role="option" id="' + id + '_' + i + '" class="cb-item' + (it.disabled ? ' disabled' : '') + '" data-i="' + i + '"><span>' +
-                    highlight(it.label, q) + '</span>' + (it.sub ? '<span class="sub">' + esc(it.sub) + '</span>' : '') + '</li>';
+                return '<li role="option" id="' + id + i + '" class="cb-item' + (it.disabled ? ' disabled' : '') + '" data-i="' + i + '" aria-disabled="' + !!it.disabled + '"><span>' + mark(it.label, q) + '</span>' + (it.sub ? '<span class="sub">' + esc(it.sub) + '</span>' : '') + '</li>';
             }).join('');
-            // Tô sáng mục đầu tiên chưa bị vô hiệu hoá (findIndex trả -1 nếu không có).
             setActive(shown.findIndex(function (it) { return !it.disabled; }));
         }
-        // setActive: tô sáng mục thứ i, cuộn danh sách để mục đó hiện ra (scrollIntoView), báo cho trình đọc màn hình.
         function setActive(i) {
-            active = i;
-            $$('.cb-item', list).forEach(function (n, k) { n.classList.toggle('active', k === i); });
-            if (i >= 0) {
-                var n = $('#' + id + '_' + i); if (n) { n.scrollIntoView({ block: 'nearest' }); input.setAttribute('aria-activedescendant', n.id); }
-            }
+            var was = $('.cb-item.active', list); if (was) { was.classList.remove('active'); was.setAttribute('aria-selected', 'false'); }
+            active = i; var n = i >= 0 && list.children[i];
+            if (n) { n.classList.add('active'); n.setAttribute('aria-selected', 'true'); n.scrollIntoView({ block: 'nearest' }); input.setAttribute('aria-activedescendant', n.id); }
+            if (opt.onActive) opt.onActive(n ? shown[i] : null);
         }
-        // choose: xử lý khi chọn 1 mục. clearOnSelect: xoá ô nhập; ngược lại hiện nhãn mục vừa chọn. Sau đó đóng danh sách và gọi onSelect của nơi dùng.
         function choose(it) {
             if (!it || it.disabled) return;
             if (opt.clearOnSelect) { input.value = ''; self.current = null; } else { self.current = it; input.value = it.label; }
-            close(); opt.onSelect && opt.onSelect(it);
-            if (opt.clearOnSelect) { render(); }
+            close(); if (opt.onSelect) opt.onSelect(it);
         }
-        // Các hàm công khai: gán self.<tên> = function để bên ngoài gọi được (cbProvince.setItems(...)).
         self.setItems = function (arr) { items = arr || []; if (!list.hidden) render(); };
         self.setValue = function (it) { self.current = it || null; input.value = it ? it.label : ''; };
         self.setDisabled = function (d, ph) { input.disabled = !!d; if (ph != null) input.placeholder = ph; if (d) close(); };
-        self.focus = function () { input.focus(); };
-        self.refresh = function () { if (!list.hidden) render(); };
-
-        // Các sự kiện của ô nhập: focus (chọn toàn bộ chữ, mở danh sách), click, input (gõ -> bỏ lựa chọn cũ, lọc lại).
-        input.addEventListener('focus', function () { input.select(); render(); open(); });
+        self.focus = function () { input.focus({ preventScroll: true }); };
+        input.addEventListener('focus', function () { input.select(); if (input.dataset.quiet) return; render(); open(); });
         input.addEventListener('click', function () { if (list.hidden) { render(); open(); } });
-        input.addEventListener('input', function () { self.current = null; opt.onClear && opt.onClear(); render(); open(); });
-        // keydown: xử lý bàn phím.
+        input.addEventListener('input', function () { self.current = null; if (opt.onClear) opt.onClear(); render(); open(); });
         input.addEventListener('keydown', function (e) {
-            // Mũi tên: nhảy qua các mục bị vô hiệu hoá (vòng do...while). e.preventDefault() chặn hành vi mặc định (đưa con trỏ chữ về đầu/cuối).
+            if (e.isComposing) return;
             if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
-                e.preventDefault(); if (list.hidden) { render(); open(); }
+                e.preventDefault(); if (list.hidden) { render(); open(); return; }
                 var dir = e.key === 'ArrowDown' ? 1 : -1, i = active;
                 do { i += dir; } while (i >= 0 && i < shown.length && shown[i].disabled);
                 if (i >= 0 && i < shown.length) setActive(i);
-            } else if (e.key === 'Enter') {
-                e.preventDefault(); if (!list.hidden && active >= 0) choose(shown[active]);
-            } else if (e.key === 'Escape') { close(); }
+            } else if (e.key === 'Enter') { e.preventDefault(); if (!list.hidden && active >= 0) choose(shown[active]); }
+            else if (e.key === 'Escape' && !list.hidden) { e.stopPropagation(); close(); }
         });
-        // Chặn mousedown làm ô nhập mất focus (nếu mất focus thì sự kiện blur đóng danh sách trước khi kịp nhận click).
-        list.addEventListener('mousedown', function (e) { e.preventDefault(); });
-        // Click vào mục: li.dataset.i đọc thuộc tính data-i; dấu + ép sang số.
+        list.addEventListener('mousedown', function (e) { e.preventDefault(); });      // giữ con trỏ trong ô nhập khi bấm vào danh sách
         list.addEventListener('click', function (e) { var li = e.target.closest('.cb-item'); if (li) choose(shown[+li.dataset.i]); });
-        list.addEventListener('mousemove', function (e) { var li = e.target.closest('.cb-item'); if (li && !li.classList.contains('disabled')) setActive(+li.dataset.i); });
-        // blur (rời khỏi ô): đóng danh sách. Nếu gõ dở mà chỉ có đúng 1 mục khớp (kể cả bỏ tiền tố 'tỉnh '/'thành phố ') thì tự chọn.
+        list.addEventListener('mousemove', function (e) { var li = e.target.closest('.cb-item'); if (li && !li.classList.contains('disabled') && +li.dataset.i !== active) setActive(+li.dataset.i); });
+        // Rời ô khi đang gõ dở: khớp đúng một mục (kể cả bỏ tiền tố Tỉnh, Thành phố, Xã, Phường) thì tự chọn, không khớp thì báo lỗi tại ô.
         input.addEventListener('blur', function () {
-            close();
-            if (!opt.clearOnSelect && self.current) input.value = self.current.label;
-            else if (!opt.clearOnSelect && input.value && !self.current) { // gõ dở: nếu khớp duy nhất thì chọn
-                var q = norm(input.value.trim()), m = items.filter(function (it) { return norm(it.label) === q || norm(it.label).replace(/^(tinh|thanh pho) /, '') === q; });
-                if (m.length === 1) choose(m[0]);
-            }
+            close(); if (opt.onActive) opt.onActive(null);
+            var text = clean(input.value); if (self.current) { input.value = self.current.label; return; } if (!text) { input.value = ''; return; }
+            var q = norm(text), m = items.filter(function (it) { var n = norm(it.label); return !it.disabled && (n === q || n.replace(/^(tinh|thanh pho|xa|phuong|dac khu) /, '') === q); });
+            if (m.length === 1) choose(m[0]); else if (opt.onStray) opt.onStray(text);
         });
     }
-
-    // Hai combobox của trang: chọn tỉnh, rồi chọn (nhiều) xã/phường thuộc tỉnh đó.
     var cbProvince = new Combobox($('#cbProvince'), {
-        placeholder: 'Gõ để tìm tỉnh/thành, VD: nghe an…',
+        placeholder: 'Gõ để tìm, ví dụ: nghe an', label: 'Tỉnh, thành phố', msgId: 'msgProvince',
         onSelect: function (it) { setProvince(it.data); },
-        onClear: function () { if (S.province) { S.province = null; syncCommuneBox(); } }
+        onClear: function () { Check.clear('fProvince'); if (S.province) { S.province = null; syncCommuneBox(); syncPick(); } },
+        onStray: function (t) { Check.set('fProvince', 'err', 'Không có tỉnh, thành phố “' + t + '”. Hãy chọn một mục trong gợi ý.'); }
     });
-    // clearOnSelect: chọn xong ô tự xoá để chọn tiếp xã khác; xã được thêm vào danh sách 'chip' phía dưới.
     var cbCommune = new Combobox($('#cbCommune'), {
-        placeholder: 'Chọn tỉnh trước',
-        clearOnSelect: true,
-        onSelect: function (it) { addUnit(it.data); setTimeout(function () { cbCommune.focus(); }, 0); }
+        placeholder: 'Chọn tỉnh trước', label: 'Xã, phường', msgId: 'msgCommune', clearOnSelect: true,
+        onSelect: function (it) { addUnit(it.data); setTimeout(function () { cbCommune.focus(); }, 0); },
+        onClear: function () { Check.clear('fCommune'); },
+        onStray: function (t) { Check.set('fCommune', 'err', 'Không có xã, phường “' + t + '” trong ' + (S.province ? shortProvince(S.province.name) : 'danh sách') + '.'); }
     });
-    // Ban đầu khoá ô xã/phường cho tới khi chọn tỉnh.
     cbCommune.setDisabled(true);
 
-    // Đổi danh sách tỉnh (S.units.provinces) thành các item {label, sub, data} cho combobox.
-    function provinceItems() {
-        return (S.units ? S.units.provinces : []).map(function (p) { return { label: p.name, sub: fmt(p.communes.length) + ' đơn vị', data: p }; });
+    function provinceItems() { return (S.units ? S.units.provinces : []).map(function (p) { return { label: p.name, sub: fmt(p.communes.length) + ' đơn vị', data: p }; }); }
+    function setProvince(p, quiet) {
+        S.province = p; cbProvince.setValue({ label: p.name, data: p }); Check.clear('fProvince'); Check.clear('fCommune');
+        syncCommuneBox(); syncPick(); if (!quiet && !PHONE.matches) cbCommune.focus();
     }
-    // Chọn tỉnh: lưu vào S.province, hiện tên trong ô, nạp lại danh sách xã và chuyển con trỏ sang ô xã.
-    function setProvince(p) {
-        S.province = p; cbProvince.setValue({ label: p.name, data: p });
-        syncCommuneBox(); cbCommune.focus();
-    }
-    // syncCommuneBox: nạp danh sách xã/phường của tỉnh đang chọn; xã đã chọn thì ghi 'đã chọn' và vô hiệu hoá.
+    function chosenIds() { var o = {}; S.selected.forEach(function (u) { o[u.id] = 1; }); return o; }
+    function communeUnit(c, p) { return { id: c.id, adminId: c.adminId, name: c.name, provinceId: p.id, provinceName: p.name }; }
+    // syncCommuneBox: nạp danh sách xã/phường của tỉnh đang chọn; xã đã chọn thì ghi 'đã chọn' và khoá lại.
     function syncCommuneBox() {
-        syncBulkBar();
+        syncBulkBar(); $$('.step')[0].classList.toggle('done', !!S.province || (S.selected[0] || {}).kind === 'P');
         if (!S.province) { cbCommune.setItems([]); cbCommune.setDisabled(true, 'Chọn tỉnh trước'); return; }
-        // chosen: tập tra nhanh các id đã chọn dạng { id: 1 } (tra object nhanh hơn duyệt mảng nhiều lần).
-        var chosen = {}; S.selected.forEach(function (u) { chosen[u.id] = 1; });
-        cbCommune.setItems(S.province.communes.map(function (c) {
-            return { label: c.name, sub: chosen[c.id] ? 'đã chọn' : '', disabled: !!chosen[c.id], data: { id: c.id, adminId: c.adminId, name: c.name, provinceId: S.province.id, provinceName: S.province.name } };
-        }));
-        cbCommune.setDisabled(false, 'Gõ để tìm xã/phường (' + fmt(S.province.communes.length) + ' đơn vị)…');
+        var chosen = chosenIds();
+        cbCommune.setItems(S.province.communes.map(function (c) { return { label: c.name, sub: chosen[c.id] ? 'đã chọn' : '', disabled: !!chosen[c.id], data: communeUnit(c, S.province) }; }));
+        cbCommune.setDisabled(false, 'Tìm trong ' + fmt(S.province.communes.length) + ' xã, phường');
     }
 
-    // ================================================================= Chọn / bỏ tất cả xã phường của tỉnh
-    // MANY_UNITS: vượt ngưỡng này thì coi là 'nhiều' (cảnh báo file lớn). MAX_CHIPS: số chip tối đa hiện ra trước khi gộp '+N đơn vị khác'.
+    // ================================================================= 6. Chọn đơn vị
+    // MANY_UNITS: nhiều hơn số này thì nhắc file sẽ lớn. MAX_CHIPS: số chip hiện ra trước khi gộp lại.
     var MANY_UNITS = 30, MAX_CHIPS = 24;
-    // Bỏ tiền tố 'Tỉnh '/'Thành phố ' cho gọn.
-    function shortProvince(name) { return String(name || '').replace(/^(Tỉnh|Thành Phố|Thành phố) /, ''); }
-    // syncBulkBar: cập nhật thanh 'Chọn tất cả / Bỏ chọn tất cả' (ẩn/hiện, vô hiệu hoá, nội dung nút) theo trạng thái chọn hiện tại.
+    function shortProvince(name) { return String(name || '').replace(/^(Tỉnh|Thành phố) /i, ''); }
     function syncBulkBar() {
-        var p = S.province, chosen = {}, left = 0;
-        S.selected.forEach(function (u) { chosen[u.id] = 1; });
-        if (p) left = p.communes.filter(function (c) { return !chosen[c.id]; }).length;
+        var p = S.province, chosen = chosenIds(), left = p ? p.communes.filter(function (c) { return !chosen[c.id]; }).length : 0, all = $('#btnSelectAll');
         $('#bulkBar').hidden = !p && S.selected.length < 2;
-        var all = $('#btnSelectAll');
-        all.hidden = !p;
-        all.disabled = !left;
-        if (p) all.innerHTML = left
-            ? '<i class="fa-solid fa-check-double"></i> Chọn tất cả ' + (left < p.communes.length ? fmt(left) + ' xã/phường còn lại' : fmt(p.communes.length) + ' xã/phường') + ' của ' + esc(shortProvince(p.name))
-            : '<i class="fa-solid fa-check-double"></i> Đã chọn tất cả xã/phường của ' + esc(shortProvince(p.name));
+        all.hidden = !p; all.disabled = !left;
+        if (p) all.innerHTML = icon('check-double') + (left ? ' Chọn ' + (left < p.communes.length ? fmt(left) + ' đơn vị còn lại' : 'cả ' + fmt(p.communes.length) + ' đơn vị') + ' của ' + esc(shortProvince(p.name)) : ' Đã chọn cả ' + esc(shortProvince(p.name)));
         $('#btnClearAll').hidden = S.selected.length < 2;
     }
-    /** Đơn vị đã chọn đúng bằng toàn bộ xã/phường của một tỉnh thì trả về tỉnh đó (dùng đặt tên mặc định). */
+    /** Đơn vị đã chọn đúng bằng toàn bộ xã/phường của một tỉnh thì trả về tỉnh đó (để đặt tên mặc định). */
     function wholeProvince() {
         if (!S.selected.length || !S.units) return null;
         var pid = S.selected[0].provinceId;
@@ -333,995 +323,666 @@
         var p = S.units.provinces.find(function (x) { return x.id === pid; });
         return p && p.communes.length === S.selected.length ? p : null;
     }
-    // Nút 'Chọn tất cả xã/phường của tỉnh': thêm các xã chưa chọn vào S.selected.
     $('#btnSelectAll').addEventListener('click', function () {
         var p = S.province; if (!p) return;
-        // Lại tạo tập id đã chọn để không thêm trùng.
-        var chosen = {}; S.selected.forEach(function (u) { chosen[u.id] = 1; });
-        p.communes.forEach(function (c) {
-            if (!chosen[c.id]) S.selected.push({ id: c.id, adminId: c.adminId, name: c.name, provinceId: p.id, provinceName: p.name });
-        });
-        // Nhiều đơn vị ở mức chi tiết cao làm file rất lớn: tự hạ về level 12 (vẫn đổi lại được)
-        // Chọn nhiều đơn vị ở mức chi tiết cao -> file cực lớn -> tự hạ về level 12 và báo cho người dùng.
-        if (S.selected.length > MANY_UNITS && +$('#levelSel').value > 12) {
-            $('#levelSel').value = '12';
-            toast('Đã chọn ' + fmt(S.selected.length) + ' đơn vị - độ chi tiết tự hạ về level 12 để file nhẹ hơn.');
-        }
-        // Mọi thay đổi danh sách chọn đều đi qua onSelectionChange để giao diện luôn đồng bộ.
+        if (S.selected.length && S.selected[0].kind === 'P') S.selected = [];
+        var chosen = chosenIds();
+        p.communes.forEach(function (c) { if (!chosen[c.id]) S.selected.push(communeUnit(c, p)); });
         onSelectionChange();
     });
-    // Nút 'Bỏ chọn tất cả'.
-    $('#btnClearAll').addEventListener('click', function () {
-        S.selected = []; S.chipsExpanded = false; onSelectionChange();
-        if (S.province) cbCommune.focus();
-    });
-    // Cảnh báo dưới ô chọn level khi chọn nhiều đơn vị mà level cao (+ ép số: dấu + trước biểu thức).
-    function syncLevelMsg() {
-        var n = S.selected.length, level = +$('#levelSel').value, msg = $('#levelMsg');
-        msg.className = 'field-msg';
-        msg.textContent = '';
-        if (n > MANY_UNITS && level > 12) {
-            msg.textContent = fmt(n) + ' đơn vị ở level ' + level + ' sẽ cho file rất lớn và lấy lâu; nên dùng level 12 hoặc 9.';
-            msg.classList.add('warn');
-        }
-    }
+    $('#btnClearAll').addEventListener('click', function () { S.selected = []; S.chipsExpanded = false; onSelectionChange(); });
 
-    // ================================================================= Bản đồ cả nước Việt Nam
-    // Bấm nút: chọn toàn bộ tỉnh/thành (kind 'P' -> server lấy ranh giới cấp tỉnh), đặt tên VietNam và hạ level về 7 vì dữ liệu rất lớn.
-    // provinceId = 0 để chip không lặp tên tỉnh; wholeProvince() sẽ trả null nên không tự đặt tên theo tỉnh.
+    // Bản đồ cả nước: chọn toàn bộ tỉnh/thành (kind 'P' -> máy chủ lấy ranh giới cấp tỉnh), level 7 vì dữ liệu rất lớn.
     var COUNTRY_NAME = 'VietNam', COUNTRY_LEVEL = '7';
     function syncCountryBtn() { $('#btnCountry').disabled = !(S.units && S.units.provinces && S.units.provinces.length); }
     $('#btnCountry').addEventListener('click', function () {
         if (!S.units || !S.units.provinces.length) return;
-        S.province = null; cbProvince.setValue(null);
-        S.selected = S.units.provinces.map(function (p) {
-            return { id: p.id, adminId: p.adminId, name: p.name, provinceId: 0, provinceName: 'Việt Nam', kind: 'P' };
-        });
-        S.chipsExpanded = false; S.nameTouched = true;
-        $('#levelSel').value = COUNTRY_LEVEL;
+        S.province = null; cbProvince.setValue(null); Check.clear('fProvince');
+        S.selected = S.units.provinces.map(function (p) { return { id: p.id, adminId: p.adminId, name: p.name, provinceId: 0, provinceName: 'Việt Nam', kind: 'P' }; });
+        S.chipsExpanded = false; S.nameTouched = true; $('#levelSel').value = COUNTRY_LEVEL; $('#mapName').value = COUNTRY_NAME;
         onSelectionChange();
-        $('#mapName').value = COUNTRY_NAME; validateName();
-        toast('Đã chọn ' + fmt(S.selected.length) + ' tỉnh/thành để ghép bản đồ cả nước (level 7). Bấm "Lấy ranh giới" - khoảng vài chục giây.');
     });
 
-    // ================================================================= Đơn vị đã chọn
-    // addUnit: thêm đơn vị nếu chưa có (some() trả true nếu có phần tử thoả điều kiện).
     function addUnit(u) {
+        if (S.selected.length && S.selected[0].kind === 'P') { S.selected = []; S.nameTouched = false; }    // đang chọn cả nước mà bấm xã: chuyển sang chọn xã
         if (S.selected.some(function (x) { return x.id === u.id; })) return;
-        S.selected.push(u); onSelectionChange();
+        S.selected.push(u); S.lastAdded = u.id; onSelectionChange();
     }
-    // removeUnit: bỏ đơn vị bằng filter() - tạo mảng mới không chứa id cần bỏ.
     function removeUnit(id) { S.selected = S.selected.filter(function (x) { return x.id !== id; }); onSelectionChange(); }
-
-    // onSelectionChange: "hàm đồng bộ giao diện" sau mỗi lần thêm/bỏ đơn vị. Các việc, theo thứ tự:
-    //   1. Vẽ lại các chip đơn vị đã chọn (tối đa MAX_CHIPS chip, còn lại gộp thành nút '+N đơn vị khác')
-    //   2. Nạp lại ô xã/phường  3. Đặt tên bản đồ mặc định nếu người dùng chưa tự gõ (S.nameTouched)
-    //   4. Cập nhật cảnh báo level  5. Đánh dấu bước 2 hoàn thành  6. Kiểm tra tên và HUỶ bản xem trước cũ (vì dữ liệu đã đổi)
+    // onSelectionChange: đồng bộ giao diện sau mỗi lần thêm/bỏ đơn vị: chip, ô xã, tên mặc định, cảnh báo, bản đồ bấm chọn.
     function onSelectionChange() {
-        var box = $('#selectedChips'), n = S.selected.length;
-        // mixed: true nếu các đơn vị thuộc nhiều tỉnh khác nhau -> khi đó chip hiện thêm tên tỉnh.
-        var mixed = S.selected.some(function (x) { return x.provinceId !== S.selected[0].provinceId; });
-        // Nhiều đơn vị (chọn cả tỉnh) thì chỉ hiện một phần, bấm để xem hết
+        var n = S.selected.length, first = S.selected[0] || {}, mixed = S.selected.some(function (x) { return x.provinceId !== first.provinceId; });
         if (n <= MAX_CHIPS) S.chipsExpanded = false;
-        var shown = S.chipsExpanded ? S.selected : S.selected.slice(0, MAX_CHIPS);
-        // Dựng HTML cho từng chip (esc mọi dữ liệu chèn vào). Nút xoá mang thuộc tính data-rm = id để xử lý bằng event delegation.
-        box.innerHTML = shown.map(function (u) {
-            return '<span class="chip" title="' + esc(u.provinceName) + '">' + esc(u.name) + (mixed ? ' <small>' + esc(shortProvince(u.provinceName)) + '</small>' : '') +
-                '<button type="button" data-rm="' + u.id + '" aria-label="Bỏ ' + esc(u.name) + '"><i class="fa-solid fa-xmark"></i></button></span>';
-        }).join('') + (n > MAX_CHIPS
-            ? '<button type="button" class="chips-more" data-more="1">' + (S.chipsExpanded ? 'Thu gọn' : '+' + fmt(n - MAX_CHIPS) + ' đơn vị khác') + '</button>'
-            : '');
-        syncCommuneBox();
-        // Tên mặc định: 1 đơn vị -> tên đơn vị dạng Pascal (vd XaNghiaHung); chọn trọn cả tỉnh -> tên tỉnh; ngược lại để trống cho người dùng đặt.
+        $('#selectedChips').innerHTML = (S.chipsExpanded ? S.selected : S.selected.slice(0, MAX_CHIPS)).map(function (u) {
+            return '<span class="chip' + (u.id === S.lastAdded ? ' new' : '') + '">' + esc(u.name) + (mixed ? ' <small>' + esc(shortProvince(u.provinceName)) + '</small>' : '') + '<button type="button" data-rm="' + u.id + '" aria-label="Bỏ ' + esc(u.name) + '">' + icon('xmark') + '</button></span>';
+        }).join('') + (n > MAX_CHIPS ? '<button type="button" class="chips-more" data-more="1">' + (S.chipsExpanded ? 'Thu gọn' : 'Xem thêm ' + fmt(n - MAX_CHIPS) + ' đơn vị') + '</button>' : '');
+        S.lastAdded = null; syncCommuneBox();
+        // Tên mặc định: 1 đơn vị -> tên đơn vị; chọn trọn tỉnh -> tên tỉnh; nhóm xã -> để trống cho người dùng đặt.
         if (!S.nameTouched) {
             var whole = wholeProvince();
-            $('#mapName').value = n === 1 ? MB.pascal(S.selected[0].name) : whole ? MB.pascal(whole.name) : '';
-            $('#mapName').placeholder = n > 1 ? 'Đặt tên cho nhóm, VD: TpVinh' : 'VD: XaNghiaHung';
+            $('#mapName').value = n === 1 ? MB.pascal(first.name) : whole ? MB.pascal(whole.name) : '';
+            $('#mapName').placeholder = n > 1 ? 'Đặt tên cho nhóm, ví dụ: TpVinh' : 'Ví dụ: XaNghiaHung';
         }
-        syncLevelMsg();
-        $$('.step')[1].classList.toggle('done', S.selected.length > 0);
-        // Kiểm tra lại tên + bỏ bản xem trước cũ.
-        validateName(); invalidatePreview();
+        $$('.step')[1].classList.toggle('done', n > 0);
+        if (n) Check.clear('fCommune');
+        syncLevelMsg(); validateName(); S.fetched = null; syncPick();
     }
-    // Event delegation cho chip: bấm '+N đơn vị khác' (data-more) hoặc nút xoá (data-rm).
     $('#selectedChips').addEventListener('click', function (e) {
         if (e.target.closest('[data-more]')) { S.chipsExpanded = !S.chipsExpanded; onSelectionChange(); return; }
         var b = e.target.closest('[data-rm]'); if (b) removeUnit(+b.dataset.rm);
     });
 
-    // ================================================================= Tên bản đồ & kế hoạch file
-    // Tìm bản đồ đã tồn tại cùng tên (không phân biệt hoa thường) trong S.maps.
-    function existingMap(name) { return S.maps.find(function (m) { return m.name.toLowerCase() === (name || '').toLowerCase(); }); }
-    // validateName: kiểm tra tên bản đồ và cập nhật thông báo màu (err đỏ / warn vàng / ok xanh):
-    //   chưa chọn đơn vị -> im lặng; trống; sai quy tắc (MB.isValidMapName); trùng tên (cảnh báo ghi đè, vẫn hợp lệ); hợp lệ.
-    // Cuối hàm: vẽ danh sách file sẽ tạo, bật/tắt nút 'Lấy ranh giới' và trả true/false.
-    function validateName() {
-        var v = $('#mapName').value.trim(), msg = $('#mapNameMsg'), ok = false;
-        msg.className = 'field-msg';
-        if (!S.selected.length) { msg.textContent = ''; }
-        else if (!v) { msg.textContent = 'Nhập tên bản đồ.'; msg.classList.add('err'); }
-        else if (!MB.isValidMapName(v)) { msg.textContent = 'Chỉ dùng chữ cái không dấu, số, gạch dưới; bắt đầu bằng chữ cái.'; msg.classList.add('err'); }
-        else if (existingMap(v)) { msg.textContent = 'Bản đồ này đã có. Tạo mới sẽ ghi đè (bản cũ được sao lưu vào data/backup).'; msg.classList.add('warn'); ok = true; }
-        else { msg.textContent = 'Tên hợp lệ.'; msg.classList.add('ok'); ok = true; }
-        renderFilePlan(ok ? v : (v || '{TenBanDo}'));
-        $('#btnFetch').disabled = !(ok && S.selected.length && S.layout);
-        return ok;
+    // ================================================================= 7. Tên bản đồ, độ chi tiết, danh sách file sẽ ghi
+    function findMap(name) { return S.maps.find(function (m) { return m.name.toLowerCase() === (name || '').toLowerCase(); }); }
+    // validateName: kiểm tên bản đồ. strict = true khi bấm nút (ô trống cũng là lỗi); lúc đang nhập thì ô trống chưa báo gì.
+    function validateName(strict) {
+        var v = $('#mapName').value, ok = true;
+        if (!v) ok = strict ? Check.set('fName', 'err', 'Nhập tên bản đồ.') : Check.set('fName', '', '');
+        else if (!MB.isValidMapName(v)) ok = Check.set('fName', 'err', 'Tên cần ít nhất 2 ký tự.');
+        else if (findMap(v)) Check.set('fName', 'warn', 'Kho đã có bản đồ này. Tạo mới sẽ ghi đè, bản cũ được giữ trong data/backup.');
+        else Check.set('fName', 'ok', 'Tên dùng được.');
+        renderFilePlan(v || '{TenBanDo}');
+        $$('.step')[2].classList.toggle('done', ok && !!v);
+        return ok && !!v;
     }
-    // renderFilePlan: liệt kê 3 đường dẫn file sẽ được ghi (lấy mẫu đường dẫn từ server: S.layout), đánh dấu 'sẽ ghi đè' nếu file đã có.
+    // Ràng buộc ngay lúc gõ: bỏ dấu tiếng Việt, khoảng trắng và mọi ký tự không dùng được trong tên file.
+    $('#mapName').addEventListener('input', function (e) {
+        if (e.isComposing) return;
+        // Gõ "nhom xa" thì khoảng trắng bị bỏ và chữ kế tiếp tự viết hoa: "nhomXa".
+        var caret = this.selectionStart, raw = this.value;
+        if (this.dataset.up && caret) raw = raw.slice(0, caret - 1) + raw.charAt(caret - 1).toUpperCase() + raw.slice(caret);
+        if (/\s$/.test(raw.slice(0, caret))) this.dataset.up = '1'; else delete this.dataset.up;
+        var v = MB.boDau(raw.replace(/\s+(\S)/g, function (a, c) { return c.toUpperCase(); }), true).replace(/[^A-Za-z0-9_]/g, '').replace(/^[^A-Za-z]+/, ''), at = caret - (raw.length - v.length);
+        S.nameTouched = !!v; raw = this.value;
+        if (v !== raw) { this.value = v; this.setSelectionRange(Math.max(0, at), Math.max(0, at)); }
+        validateName();
+        if (v !== raw && !findMap(v)) Check.set('fName', 'warn', 'Tên file chỉ nhận chữ không dấu, số và gạch dưới, bắt đầu bằng chữ cái. Ký tự khác đã được bỏ.');
+    });
+    $('#mapName').addEventListener('compositionend', function () { this.dispatchEvent(new Event('input')); });
+    $('#mapName').addEventListener('blur', function () { validateName(); });
+    function syncLevelMsg() {
+        var n = S.selected.length, level = +$('#levelSel').value, p = n && S.selected[0].kind === 'P';
+        if (p && level > 9) Check.set('fLevel', 'warn', 'Cả nước ở level ' + level + ' cho file rất lớn, có thể vượt giới hạn 64 MB. Nên dùng level 7.');
+        else if (n > MANY_UNITS && level > 12) Check.set('fLevel', 'warn', fmt(n) + ' đơn vị ở level ' + level + ': file có thể tới vài chục MB và lấy lâu hơn.');
+        else Check.clear('fLevel');
+    }
+    $('#levelSel').addEventListener('change', syncLevelMsg);
     function renderFilePlan(n) {
-        var L = S.layout || { geojson: 'js/data-map/{n}.js', convert: 'js/data-map/ConvertToaDo_{n}.js', mapael: 'lib/jQuery-Mapael-2.2.0/js/maps/{n}.js' };
-        var ex = existingMap(n);
+        var L = S.layout || { geojson: 'js/data-map/{n}.js', convert: 'js/data-map/ConvertToaDo_{n}.js', mapael: 'lib/jQuery-Mapael-2.2.0/js/maps/{n}.js' }, ex = findMap(n);
         $('#filePlan').innerHTML = ['geojson', 'convert', 'mapael'].map(function (k) {
-            var path = L[k].replace('{n}', n);
-            var e = ex && ex.files[k] && ex.files[k].exists;
-            return '<div class="row-f"><i class="fa-regular fa-file-code"></i><span>' + esc(path) + '</span>' + (e ? '<em>sẽ ghi đè</em>' : '') + '</div>';
+            return '<div class="row-f"><code>' + esc(L[k].replace('{n}', n)) + '</code>' + (ex && ex.files[k] && ex.files[k].exists ? '<em>sẽ ghi đè</em>' : '') + '</div>';
         }).join('');
     }
-    // Người dùng tự gõ tên -> từ nay không tự đặt tên mặc định nữa (nameTouched).
-    $('#mapName').addEventListener('input', function () { S.nameTouched = true; validateName(); invalidatePreview(); });
-    $('#levelSel').addEventListener('change', function () { syncLevelMsg(); invalidatePreview(); });
-
-    // ================================================================= Lấy ranh giới
-    // Lựa chọn/tên/level đổi thì bản xem trước cũ không còn đúng -> xoá.
-    function invalidatePreview() {
-        if (S.fetched) { S.fetched = null; showPreview('empty'); }
-    }
-    // Vùng xem trước có 4 trạng thái; chỉ hiện đúng 1 vùng: empty (chưa có), loading, content (đã có), done (đã lưu).
-    function showPreview(which) {
-        $('#previewEmpty').hidden = which !== 'empty';
-        $('#previewLoading').hidden = which !== 'loading';
-        $('#previewContent').hidden = which !== 'content';
-        $('#previewDone').hidden = which !== 'done';
+    // checkForm: kiểm cả form khi bấm nút, báo lỗi tại TỪNG ô rồi trỏ tới ô sai đầu tiên.
+    function checkForm() {
+        var bad = [];
+        if (!S.selected.length) {
+            if (!S.province) { Check.set('fProvince', 'err', S.units ? 'Chọn tỉnh, thành phố hoặc bấm vào bản đồ.' : 'Chưa tải được danh sách tỉnh. Bấm "Cập nhật danh sách đơn vị" ở cuối bảng.'); bad.push('fProvince'); }
+            Check.set('fCommune', 'err', 'Chọn ít nhất một xã, phường.'); bad.push('fCommune');
+        }
+        if (!validateName(true)) bad.push('fName');
+        if (bad.length) Check.focus(bad[0]);
+        return !bad.length;
     }
 
-    // loadTemplates: tải 3 file mẫu (js/tool/templates/*.tpl.js) từ server, chỉ tải 1 lần rồi nhớ trong S.templates.
-    //   Promise.all([...]) chờ NHIỀU promise chạy song song, xong hết mới đi tiếp, trả mảng kết quả theo đúng thứ tự.
-    //   Chuẩn hoá nội dung mẫu: CRLF -> LF, bỏ BOM đầu file (để các hàm render* thay chỗ giữ chỗ chính xác).
+    // ================================================================= 8. Sân khấu bản đồ
+    var stage = new window.BanDoStage($('#stage'), {
+        onHover: hoverStage, onClick: clickStage,
+        onEmpty: function () { if (cur === 'detail') { markUnit(-1); stage.focusUnit(null); } }
+    });
+    // atlas: bản đồ cả nước dùng để duyệt kho. ids[i] = id tỉnh của vùng thứ i, at[id] = ngược lại.
+    var atlas = { ids: [], at: {}, ready: null };
+    function provinceMap(pid) { return S.maps.find(function (m) { return m.info.kind === 'province' && m.info.pid === pid; }); }
+    function bounds(b) { return L.latLngBounds([b[1], b[0]], [b[3], b[2]]); }
+    // note: dòng hướng dẫn nổi trên bản đồ. html đã được esc ở nơi gọi.
+    function note(html) { var n = $('#stageNote'); if (n.dataset.h === (html || '')) return; n.dataset.h = html || ''; n.hidden = !html; if (html) { n.innerHTML = html; n.style.animation = 'none'; void n.offsetWidth; n.style.animation = ''; } }
+    // syncPad: phần bản đồ bị che (điện thoại: thanh trên và bảng dưới) để khi bay tới đâu thì hình nằm giữa phần còn thấy.
+    function syncPad() {
+        // Phần tạo mới có dòng hướng dẫn nổi ở mép trên bản đồ nên chừa thêm chỗ cho nó.
+        if (PHONE.matches) stage.setPad({ t: $('.top').offsetHeight + (cur === 'create' ? 44 : 0), b: Math.max(0, $('#stage').offsetHeight - $('#panel').offsetTop) });
+        else stage.setPad({ t: 14 });
+    }
+    // loadView: nạp bản hiển thị nhẹ của một bản đồ, nhớ vài bản gần nhất.
+    var geo = {}, geoKeys = [];
+    function viewUrl(m, lod) { return '/api/maps/' + encodeURIComponent(m.name) + '/view/' + lod + (m.view ? '?v=' + encodeURIComponent(m.view.stamp) : ''); }
+    function loadView(m, lod) {
+        var k = m.name + '|' + lod + '|' + Math.round(m.files.geojson.mtime || 0);
+        if (!geo[k]) {
+            geoKeys.push(k); if (geoKeys.length > 14) delete geo[geoKeys.shift()];
+            geo[k] = fetch(viewUrl(m, lod)).then(function (r) { if (!r.ok) return r.json().catch(function () { return {}; }).then(function (d) { throw new Error(d.error || 'Không đọc được bản đồ ' + m.name + ' (HTTP ' + r.status + ').'); }); return r.json(); }).then(window.GeoView.parse);
+            geo[k].catch(function () { delete geo[k]; });
+        }
+        return geo[k];
+    }
+    // afterFlight: chạy việc nặng khi camera đã dừng, để lúc bay không bị khựng.
+    function afterFlight(fn) { var done = false, el = $('#stage'); function run() { if (done) return; done = true; el.removeEventListener('stage:settle', run); setTimeout(fn, 60); } el.addEventListener('stage:settle', run); setTimeout(run, 1900); }
+
+    // loadAtlas: đưa bản đồ cả nước lên sân khấu (một lần, hoặc khi file VietNam đổi).
+    function loadAtlas() {
+        var m = S.maps.find(function (x) { return x.info.kind === 'country' && x.files.geojson.exists; });
+        if (!m) { atlas.ready = null; if (!STATIC && S.maps.length) note('Kho chưa có bản đồ cả nước nên chưa bấm chọn tỉnh trên bản đồ được. <button type="button" class="btn btn-sm btn-soft" data-make="country">' + icon('earth-asia') + ' Tạo bản đồ cả nước</button>'); return Promise.resolve(); }
+        var key = m.name + Math.round(m.files.geojson.mtime);
+        if (atlas.ready === key) { stage.setMissing(missingProvinces()); return Promise.resolve(); }
+        return loadView(m, 'fit').then(function (v) {
+            atlas.ready = key; atlas.ids = unitIds(m, v); atlas.at = {}; atlas.ids.forEach(function (id, i) { if (id) atlas.at[id] = i; });
+            stage.setCountry(v, missingProvinces());
+        }).catch(function (e) { toast(e.message, 'err'); });
+    }
+    function missingProvinces() { var out = []; atlas.ids.forEach(function (id, i) { if (id && !provinceMap(id)) out.push(i); }); return out; }
+    // unitIds: id đơn vị ứng với từng vùng trong bản hiển thị (file do tool tạo giữ đúng thứ tự meta.units; kiểm lại bằng tên).
+    function unitIds(m, v) {
+        var u = (m.meta && m.meta.units) || [], byName = {}; u.forEach(function (x) { byName[norm(x.name)] = x.id; });
+        return v.units.map(function (x, i) { return u[i] && u[i].name === x.name ? u[i].id : byName[norm(x.name)] || null; });
+    }
+    document.addEventListener('click', function (e) { if (e.target.closest('[data-make="country"]')) { note(''); go('#create'); setTimeout(function () { $('#btnCountry').click(); }, 60); } });
+
+    // ---- Rê chuột trên bản đồ: trả về nội dung chú thích (HTML), null = không có gì
+    function hoverStage(h) {
+        if (cur === 'list') rowOf(h && atlas.ids[h.i]);
+        if (!h) { if (cur === 'preview') hoverRow(-1); return null; }
+        var name = '<b>' + esc(h.unit.name) + '</b>', p, id;
+        if (h.layer === stage.current()) {
+            if (cur === 'create' && S.pick) { id = S.pick.ids[h.i]; return name + '<span>' + (!id ? 'Không còn trong danh sách đơn vị hiện tại' : chosenIds()[id] ? 'Đã chọn, bấm để bỏ' : 'Bấm để chọn') + '</span>'; }
+            if (cur === 'preview') hoverRow(h.i);
+            if (cur === 'detail') hoverUnit(h.i);
+            return name;
+        }
+        p = provinceMap(atlas.ids[h.i]);
+        if (cur === 'list') return name + '<span>' + (p ? esc(p.info.count) : 'Chưa có bản đồ trong kho' + (STATIC ? '' : ', bấm để tạo')) + '</span>';
+        if (cur === 'create') return name + '<span>Bấm để chọn xã, phường</span>';
+        return name;
+    }
+    function clickStage(h) {
+        if (h.layer === stage.current()) {
+            if (cur === 'create' && S.pick) {
+                var id = S.pick.ids[h.i], c = id && S.province.communes.find(function (x) { return x.id === id; });
+                if (!c) return toast('“' + h.unit.name + '” không còn trong danh sách đơn vị hiện tại.', 'err');
+                var on = !chosenIds()[id]; stage.select(h.i, on, h.x, h.y);
+                if (on) addUnit(communeUnit(c, S.province)); else removeUnit(id);
+            } else if (cur === 'detail') { markUnit(h.i, true); stage.focusUnit(h.i); }
+            return;
+        }
+        var pid = atlas.ids[h.i], m = provinceMap(pid), p = S.units && S.units.provinces.find(function (x) { return x.id === pid; });
+        if (cur === 'list') {
+            if (m) go('#map/' + m.name); else if (!STATIC && p) { go('#create'); setTimeout(function () { setProvince(p, true); }, 0); }
+        } else if (cur === 'create' && p) {
+            if (S.selected.length && S.selected[0].kind === 'P') { S.selected = []; S.nameTouched = false; $('#levelSel').value = '18'; onSelectionChange(); }
+            setProvince(p, true);
+        }
+    }
+
+    // syncPick: bản đồ để bấm chọn theo bước đang làm. Chưa chọn tỉnh -> cả nước; đã chọn tỉnh -> các xã của tỉnh đó.
+    var pickSeq = 0;
+    function syncPick() {
+        if (cur !== 'create') return;
+        var all = S.selected.length && S.selected[0].kind === 'P', p = S.province;
+        if (all || !p) {
+            pickSeq++; if (S.pick || stage.current()) { S.pick = null; stage.showCountry(); }
+            stage.markCountry(all ? atlas.ids.map(function (x, i) { return i; }) : []);
+            note(!stage.hasCountry() ? '' : all ? 'Đã chọn <b>cả nước</b>: ' + fmt(S.selected.length) + ' tỉnh, thành phố.' : 'Bấm vào một <b>tỉnh</b> để chọn xã, phường.');
+            return;
+        }
+        if (S.pick && S.pick.pid === p.id) return paintPick();
+        var m = provinceMap(p.id), tk = ++pickSeq, at = atlas.at[p.id], cv = stage.countryView();
+        if (!m || !m.files.geojson.exists) {
+            S.pick = null; if (stage.current()) stage.showCountry(); stage.markCountry(at === undefined ? [] : [at]);
+            if (at !== undefined) stage.fit(cv.latLngBounds(cv.units[at]));
+            note('Kho chưa có bản đồ <b>' + esc(shortProvince(p.name)) + '</b> để bấm chọn. Hãy tìm xã, phường theo tên trong bảng.'); return;
+        }
+        stage.markCountry([]); if (at !== undefined && cv) stage.fit(m.view ? bounds(m.view.bbox) : cv.latLngBounds(cv.units[at]));
+        loadView(m, 'fit').then(function (v) {
+            if (tk !== pickSeq || cur !== 'create') return;
+            var known = {}; p.communes.forEach(function (c) { known[c.id] = 1; });
+            stage.setBase('mau'); stage.setFocus(at);
+            S.pick = { pid: p.id, view: v, ids: unitIds(m, v).map(function (id) { return known[id] ? id : null; }), layer: stage.showMap(v, { stay: at !== undefined && !!cv }) };
+            paintPick(); note('Bấm vào <b>xã, phường</b> để chọn hoặc bỏ chọn.');
+        }).catch(function (e) { toast(e.message, 'err'); });
+    }
+    // paintPick: tô các xã đang chọn. Đổi ít thì cho màu loang từng xã, đổi hàng loạt thì tô ngay.
+    function paintPick() {
+        var ids = chosenIds(), have = S.pick.layer.sel, diff = [], want = [];
+        S.pick.ids.forEach(function (id, i) { var on = !!(id && ids[id]); if (on) want.push(i); if (on !== !!have[i]) diff.push(i); });
+        if (diff.length > 14) stage.setSelection(want); else diff.forEach(function (i) { stage.select(i, want.indexOf(i) >= 0, undefined, undefined, S.pick.layer); });
+    }
+
+    // Nền bản đồ, nút phóng to / thu nhỏ
+    function paintBase(b) { $$('#baseTabs .seg-btn').forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.base === b); }); $('.st-foot').classList.toggle('by-on', b === 'duong' || b === 'vetinh'); }
+    function setBase(b) {
+        paintBase(b);
+        if (b === 'mapael') return showMapael(S.detail);
+        hideMapael(); stage.setBase(b);
+    }
+    $('#baseTabs').addEventListener('click', function (e) { var b = e.target.closest('.seg-btn'); if (!b) return; if (b.dataset.base !== 'mapael') S.base = b.dataset.base; setBase(b.dataset.base); });
+    $('#zoomBox').addEventListener('click', function (e) {
+        var b = e.target.closest('[data-zoom]'); if (!b) return;
+        if (b.dataset.zoom !== 'fit') return stage.zoomBy(b.dataset.zoom === 'in' ? 1 : -1);
+        var l = stage.current(); if (l) { if (cur === 'detail') { markUnit(-1); stage.focusUnit(null); } stage.fit(l.view.latLngBounds(l.view.box)); } else stage.home();
+    });
+
+    // ================================================================= 9. Lấy ranh giới
+    // loadTemplates: tải 3 file mẫu (js/tool/templates/*.tpl.js), chỉ tải một lần.
     function loadTemplates() {
         if (S.templates) return Promise.resolve(S.templates);
-        // Tên 3 loại mẫu.
         var names = ['geojson', 'convert', 'mapael'];
         return Promise.all(names.map(function (n) {
-            return fetch('/js/tool/templates/' + n + '.tpl.js', { cache: 'no-store' }).then(function (r) {
-                if (!r.ok) throw new Error('Không đọc được mẫu ' + n + '.tpl.js'); return r.text();
-            });
+            return fetch('/js/tool/templates/' + n + '.tpl.js', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error('Không đọc được mẫu ' + n + '.tpl.js'); return r.text(); });
         })).then(function (arr) {
-            S.templates = {}; names.forEach(function (n, i) { S.templates[n] = arr[i].replace(/\r\n/g, '\n').replace(/^﻿/, ''); });
-            // mẫu geojson có thể bị thêm xuống dòng cuối
-            // Cắt bớt các dòng trống thừa ở cuối mẫu geojson.
-            S.templates.geojson = S.templates.geojson.replace(/\n+$/, '');
-            return S.templates;
+            var t = {}; names.forEach(function (n, i) { t[n] = arr[i].replace(/\r\n/g, '\n').replace(/^\uFEFF/, ''); });
+            t.geojson = t.geojson.replace(/\n+$/, '');       // mẫu geojson có thể bị thêm dòng trống ở cuối
+            return S.templates = t;
         });
     }
-
-    // Nút 'Lấy ranh giới & xem trước'.
-    $('#btnFetch').addEventListener('click', fetchBoundaries);
-    // fetchBoundaries: LUỒNG CHÍNH của tính năng tạo bản đồ. Thứ tự:
-    //   1. Kiểm tra tên; sao chép danh sách chọn (slice) để thay đổi giữa chừng không ảnh hưởng
-    //   2. Hiện màn hình tải + thanh tiến độ; khoá nút
-    //   3. Tải 3 mẫu (loadTemplates)
-    //   4. Gọi POST /api/boundary cho TỪNG đơn vị, chạy tối đa 4 yêu cầu song song (kiểu 'hồ công nhân' - worker pool)
-    //   5. Có đủ polygon -> MB.build() tính toạ độ -> dựng nội dung 3 file (S.fetched) -> vẽ xem trước
-    //   6. Lỗi ở bất kỳ bước nào -> về màn hình rỗng + toast lỗi
-    //   7. Dù thành công hay lỗi đều chạy lại validateName() để bật lại nút
+    // buildFiles: dựng nội dung 3 file trong luồng riêng (build-worker.js) để trang vẫn mượt dù file hàng chục MB.
+    function buildFiles(mapName, units, T) {
+        return new Promise(function (ok, no) {
+            var w = new Worker('/js/tool/build-worker.js');
+            w.onmessage = function (e) { w.terminate(); if (e.data.ok) ok(e.data); else no(new Error(e.data.error)); };
+            w.onerror = function (e) { w.terminate(); no(new Error('Lỗi khi dựng file: ' + (e.message || 'không chạy được build-worker.js'))); };
+            w.postMessage({ mapName: mapName, units: units.map(function (u) { return { name: u.name, polygons: u.polygons }; }), templates: T });
+        });
+    }
+    // selectionBox: khung kinh vĩ độ của các đơn vị đã chọn, đoán trước từ bản đồ đang có để camera đứng sẵn đúng chỗ.
+    function selectionBox(sel) {
+        var b = null, v, at;
+        function add(view, u) { var q = view.latLngBounds(u); b = b ? b.extend(q) : q; }
+        if (sel[0].kind === 'P') return [101.8, 6.4, 118, 23.6];
+        if (S.pick) sel.forEach(function (u) { at = S.pick.ids.indexOf(u.id); if (at >= 0) add(S.pick.view, S.pick.view.units[at]); });
+        v = stage.countryView(); if (v) sel.forEach(function (u) { if (S.pick && S.pick.ids.indexOf(u.id) >= 0) return; at = atlas.at[u.provinceId]; if (at !== undefined) add(v, v.units[at]); });
+        return b ? [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()] : [101.8, 6.4, 118, 23.6];
+    }
+    var job = null;       // lượt lấy ranh giới đang chạy (để bấm Dừng lại)
+    $('#createForm').addEventListener('submit', function (e) { e.preventDefault(); if (checkForm()) fetchBoundaries(); });
+    $('#btnStopFetch').addEventListener('click', function () { if (job) { job.stopped = true; job.abort.abort(); } });
+    // fetchBoundaries: LUỒNG CHÍNH của việc tạo bản đồ.
+    //   1. Gọi POST /api/boundary cho TỪNG đơn vị, tối đa 4 yêu cầu cùng lúc; xã nào về trước thì hiện lên bản đồ trước
+    //   2. Đủ ranh giới -> dựng nội dung 3 file trong luồng riêng -> màn hình xem trước
+    //   3. Lỗi hoặc bấm Dừng lại -> về form, lựa chọn vẫn còn nguyên
     function fetchBoundaries() {
-        // Dừng nếu tên sai hoặc chưa chọn đơn vị.
-        if (!validateName() || !S.selected.length) return;
-        // slice() không tham số = sao chép mảng. level, mapName lấy từ ô nhập (dấu + ép sang số).
-        var sel = S.selected.slice(), level = +$('#levelSel').value, mapName = $('#mapName').value.trim();
-        showPreview('loading'); setProgress(0, 'Chuẩn bị…');
-        $('#btnFetch').disabled = true;
-        // units: mảng kết quả, ĐÚNG THỨ TỰ đã chọn (ghi theo chỉ số i dù đơn vị nào xong trước).
-        // next: chỉ số đơn vị kế tiếp cần lấy; done: số đã xong; failed: lỗi đầu tiên gặp phải (dừng các worker còn lại).
-        var units = new Array(sel.length), next = 0, done = 0, failed = null;
-        // Lấy song song vài đơn vị một lúc (chọn cả tỉnh có thể >100 đơn vị), giữ đúng thứ tự đã chọn; lỗi mạng/máy chủ thì thử lại 1 lần
-        // getOne: gọi API cho 1 đơn vị. Lỗi 4xx (lỗi do dữ liệu gửi) thì không thử lại; lỗi mạng / 5xx thì thử lại đúng 1 lần (đệ quy với retry=false).
+        if (!S.layout) return toast('Chưa kết nối được máy chủ của tool.', 'err');
+        var sel = S.selected.slice(), level = +$('#levelSel').value, mapName = $('#mapName').value, units = new Array(sel.length), next = 0, done = 0, failed = null;
+        var me = job = { stopped: false, abort: new AbortController() }, tints = {};
+        if (S.pick) S.pick.ids.forEach(function (id, i) { if (id) tints[id] = S.pick.view.units[i].tint; });
+        var box = selectionBox(sel), layer;
+        S.step = 'loading'; S.fetched = null; showView('loading'); note(''); $('#baseTabs').hidden = true;
+        $('#loadingTotal').textContent = '/ ' + fmt(sel.length); progress(0, 'Đang chuẩn bị…');
+        // Tỉnh đang chọn làm nền mờ (thấy các xã lân cận); lấy trọn cả tỉnh thì không cần nền.
+        var around = S.pick && !wholeProvince() ? S.pick.view : null;
+        stage.setFocus(S.pick ? atlas.at[S.pick.pid] : null);
+        layer = stage.beginBuild(box, sel.length); stage.setParent(around); S.pick = null;
         function getOne(u, retry) {
-            return api.post('/api/boundary', { id: u.id, level: level, type: u.kind === 'P' ? 'P' : 'W' }).catch(function (e) {
-                if (retry && !(e.status >= 400 && e.status < 500)) return getOne(u, false);
+            return api.post('/api/boundary', { id: u.id, level: level, type: u.kind === 'P' ? 'P' : 'W' }, me.abort.signal).catch(function (e) {
+                // Lỗi do dữ liệu gửi (4xx) thì thôi; lỗi mạng hoặc máy chủ thì thử lại một lần.
+                if (retry && !me.stopped && !(e.status >= 400 && e.status < 500)) return getOne(u, false);
                 throw e;
             });
         }
-        // worker: một 'công nhân': lấy đơn vị kế tiếp, xử lý xong thì TỰ GỌI LẠI chính nó để lấy tiếp, cho đến khi hết việc hoặc có lỗi.
-        // Bắt đầu 4 worker song song (xem pool bên dưới) -> tối đa 4 yêu cầu cùng lúc, không dồn dập server/Vietbando.
         function worker() {
-            // Hết việc hoặc đã có lỗi -> kết thúc worker này (Promise.resolve() = lời hứa đã hoàn thành).
-            if (failed || next >= sel.length) return Promise.resolve();
-            // Lấy việc: i = chỉ số hiện tại rồi next tăng lên 1. Vì JS chạy 1 luồng nên không bị 2 worker lấy trùng.
+            if (failed || me.stopped || next >= sel.length) return Promise.resolve();
             var i = next++, u = sel[i];
-            // .then(thành_công, thất_bại): hai hàm cho hai trường hợp.
             return getOne(u, true).then(function (r) {
-                // Lưu kết quả đúng vị trí i; ref giữ đối tượng đơn vị gốc (để ghi meta khi lưu).
-                units[i] = { name: u.name, polygons: r.polygons, ref: u };
-                done++;
-                // Cập nhật thanh tiến độ rồi nhận việc tiếp theo (return worker() nối chuỗi các lời hứa).
-                setProgress(done / sel.length, 'Đã lấy ' + done + '/' + sel.length + ': ' + u.name);
-                return worker();
-            }, function (e) {
-                // Lỗi đầu tiên: ghi nhớ kèm tên đơn vị để báo, rồi ném tiếp để Promise.all dừng lại.
-                if (!failed) { e.message = u.name + ': ' + e.message; failed = e; }
-                throw failed;
+                units[i] = { name: u.name, polygons: r.polygons, ref: u }; done++;
+                stage.addBuilt(layer, i, u.name, tints[u.id] !== undefined ? tints[u.id] : i % 6, r.polygons);
+                progress(done / sel.length, u.name, done); return worker();
+            }, function (e) { if (!failed) { failed = e; if (!me.stopped) e.message = u.name + ': ' + e.message; } throw failed; });
+        }
+        loadTemplates().then(function (T) {
+            var pool = []; for (var k = 0; k < Math.min(4, sel.length); k++) pool.push(worker());
+            return Promise.all(pool).then(function () {
+                if (me.stopped) throw new Error('stop');
+                progress(1, 'Đang dựng nội dung file…', done); return buildFiles(mapName, units, T);
             });
-        }
-        // Chuỗi .then: mẫu tải xong -> chạy các worker -> dựng nội dung file. Một .catch cuối cùng bắt lỗi của tất cả bước trước.
-        loadTemplates().then(function () {
-            setProgress(0, 'Đang lấy ranh giới ' + sel.length + ' đơn vị…');
-            // Khởi động tối đa 4 worker; Promise.all chờ cả 4 xong.
-            var pool = [];
-            for (var k = 0; k < Math.min(4, sel.length); k++) pool.push(worker());
-            return Promise.all(pool);
-        }).then(function () {
-            // Đã có đủ polygon. Từ đây là phép tính cục bộ trong trình duyệt (không còn gọi mạng).
-            setProgress(1, 'Đang tạo nội dung file…');
-            // Tính toàn bộ toạ độ (xem map-builder.js, hàm build).
-            var result = MB.build(units);
-            var T = S.templates;
-            // Lưu kết quả vào trạng thái: dữ liệu gốc, kết quả tính, và nội dung văn bản 3 file sẵn sàng để ghi.
-            // Định dạng cuối: geojson & convert theo kiểu Visual Studio (CRLF + BOM), mapael dùng LF.
-            S.fetched = {
-                units: units, result: result, level: level, mapName: mapName,
-                texts: {
-                    geojson: MB.toCrlfBom(MB.renderGeoJsonJs(T.geojson, mapName, result) + '\n'),
-                    convert: MB.toCrlfBom(MB.renderConvertJs(T.convert, units)),
-                    mapael: MB.toLf(MB.renderMapaelJs(T.mapael, mapName, result))
-                }
-            };
-            // Vẽ màn hình xem trước rồi chuyển sang trạng thái 'content'.
+        }).then(function (r) {
+            if (me.stopped || job !== me) throw new Error('stop');
+            r.units = units; r.level = level; r.mapName = mapName; r.view = window.GeoView.parse(r.view);
+            S.fetched = r; S.step = 'preview'; job = null;
             renderPreview();
-            showPreview('content');
+            if (cur === 'loading') { stage.showMap(r.view, { fit: r.view.latLngBounds(r.view.box) }); showView('preview'); $('#pvTitle').focus({ preventScroll: true }); }
         }).catch(function (e) {
-            // .catch: có lỗi -> quay về trạng thái rỗng và báo lỗi.
-            showPreview('empty'); toast(e.message, 'err');
-        // .then đặt SAU .catch luôn chạy (giống finally): bật lại nút Lấy ranh giới tuỳ theo tên hợp lệ.
-        }).then(function () { validateName(); });
-    }
-    // Đặt độ rộng thanh tiến độ theo phần trăm và dòng chữ mô tả.
-    function setProgress(frac, text) {
-        $('#loadingBar').style.width = Math.round(frac * 100) + '%'; $('#loadingText').textContent = text;
-    }
-
-    // ================================================================= Xem trước
-    // Nhãn hiển thị cho từng loại file.
-    var FILE_LABELS = { geojson: 'GeoJSON', convert: 'ConvertToaDo', mapael: 'Mapael' };
-    // renderPreview: vẽ màn hình xem trước gồm: hình SVG, bảng thống kê, bảng đơn vị, tab nội dung 3 file, thanh lưu.
-    function renderPreview() {
-        // f = dữ liệu vừa lấy; r = kết quả MB.build; names = các khoá vùng.
-        var f = S.fetched, r = f.result, names = Object.keys(r.elems);
-        // SVG
-        // Vẽ hình bằng SVG: viewBox = '0 0 chiều_rộng chiều_cao' khớp đúng hệ toạ độ đã tính ở map-builder.js,
-        // nên chuỗi path d dán thẳng vào là hiện đúng hình. preserveAspectRatio 'meet' = co vừa khung, giữ tỉ lệ.
-        var svg = '<svg viewBox="0 0 ' + r.width + ' ' + r.height + '" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Ranh giới ' + esc(f.mapName) + '">';
-        // Mỗi đơn vị là một <path> tô một màu trong PALETTE; <title> là chú thích khi rê chuột.
-        names.forEach(function (k, i) {
-            svg += '<path data-i="' + i + '" fill="' + PALETTE[i % PALETTE.length] + '" fill-opacity=".85" d="' + r.elems[k] + '"><title>' + esc(r.stats.units[i].name) + '</title></path>';
+            if (job !== me && !me.stopped) return;
+            var stopped = me.stopped; job = null; S.step = 'create';
+            if (cur === 'loading') backToForm();
+            if (stopped) toast('Đã dừng. Lựa chọn của bạn vẫn còn nguyên.'); else toast(e.message, 'err');
         });
-        $('#previewSvgWrap').innerHTML = svg + '</svg>';
-
-        $('#pvTitle').textContent = f.mapName;
-        // Ước lượng tổng dung lượng 3 file bằng tổng độ dài chuỗi.
-        var jsonSize = f.texts.geojson.length + f.texts.mapael.length + f.texts.convert.length;
-        // Các ô thống kê (dt = nhãn, dd = giá trị).
-        $('#pvStats').innerHTML =
-            '<div><dt>Đơn vị</dt><dd>' + fmt(names.length) + '</dd></div>' +
-            '<div><dt>Số điểm</dt><dd>' + fmt(r.stats.points) + '</dd></div>' +
-            '<div><dt>Tổng dung lượng</dt><dd>' + fmtSize(jsonSize) + '</dd></div>' +
-            '<div><dt>Kích thước (px)</dt><dd class="sm">' + r.width + ' × ' + r.height + '</dd></div>' +
-            '<div><dt>Level</dt><dd>' + f.level + '</dd></div>' +
-            '<div><dt>Khoá Mapael</dt><dd class="sm" style="white-space:normal;word-break:break-all;font-size:13px">' + esc(names.length === 1 ? names[0] : names.length + ' khoá') + '</dd></div>';
-
-        // Bảng chi tiết từng đơn vị: tên + màu, số vòng, số điểm.
-        $('#pvUnits').innerHTML = '<thead><tr><th>Đơn vị</th><th></th><th>Vòng</th><th>Điểm</th></tr></thead><tbody>' +
-            r.stats.units.map(function (u, i) {
-                return '<tr data-i="' + i + '"><td><span class="swatch" style="background:' + PALETTE[i % PALETTE.length] + '"></span>' + esc(u.name) + '</td><td></td><td>' + u.rings + '</td><td>' + fmt(u.points) + '</td></tr>';
-            }).join('') + '</tbody>';
-
-        // tab file
-        // Các tab xem nội dung từng file; tên file lấy phần cuối của đường dẫn (split('/').pop()).
-        $('#fileTabBar').innerHTML = ['geojson', 'convert', 'mapael'].map(function (k) {
-            var path = (S.layout[k] || '').replace('{n}', f.mapName).split('/').pop();
-            return '<button type="button" role="tab" class="file-tab" data-k="' + k + '">' + FILE_LABELS[k] + '<small>' + esc(path) + '</small></button>';
-        }).join('');
-        // Hiện nội dung tab đang chọn (mặc định geojson).
-        setActiveFile(S.activeFile || 'geojson');
-
-        // thanh lưu
-        // Thanh lưu: bản đồ đã tồn tại -> bắt buộc tick 'Ghi đè' mới bật nút Lưu; chưa có -> bật luôn.
-        var ex = existingMap(f.mapName), msg = $('#saveMsg');
-        if (ex) {
-            msg.className = 'save-msg warn';
-            msg.innerHTML = '<label><input type="checkbox" id="chkOverwrite"> Ghi đè bản đồ "' + esc(f.mapName) + '" đã có</label><div style="font-weight:400;font-size:12px;margin-top:2px">Bản cũ được sao lưu vào data/backup/.</div>';
-            $('#btnSave').disabled = true;
-            // Nút Lưu chỉ bật khi ô tick được chọn (this = ô checkbox vì dùng function thường).
-            $('#chkOverwrite').addEventListener('change', function () { $('#btnSave').disabled = !this.checked; });
-        } else {
-            msg.className = 'save-msg';
-            msg.textContent = 'Sẽ ghi 3 file vào dự án và thêm "' + f.mapName + '" vào danh sách bản đồ.';
-            $('#btnSave').disabled = false;
-        }
     }
-    // rê chuột bảng <-> bản đồ
-    (function () {
-        // IIFE nhỏ: rê chuột lên hình thì sáng dòng tương ứng trong bảng và ngược lại (class 'hl' = highlight).
-        var wrap = $('#previewSvgWrap'), table = $('#pvUnits');
-        // hl(i): tô sáng phần tử thứ i trong cả hình và bảng; hl(null) = bỏ tô. So sánh qua chuỗi vì dataset luôn là chuỗi.
-        function hl(i) {
-            $$('path', wrap).forEach(function (p) { p.classList.toggle('hl', p.dataset.i === String(i)); });
-            $$('tr[data-i]', table).forEach(function (t) { t.classList.toggle('hl', t.dataset.i === String(i)); });
-            wrap.classList.toggle('dim', i != null);
-        }
-        wrap.addEventListener('mouseover', function (e) { var p = e.target.closest('path'); if (p) hl(p.dataset.i); });
-        wrap.addEventListener('mouseleave', function () { hl(null); });
-        table.addEventListener('mouseover', function (e) { var t = e.target.closest('tr[data-i]'); if (t) hl(t.dataset.i); });
-        table.addEventListener('mouseleave', function () { hl(null); });
-    })();
+    // backToForm: từ màn hình đang lấy / xem trước quay về form, lựa chọn vẫn còn nguyên.
+    function backToForm() { S.step = 'create'; showView('create'); stage.setParent(null); syncPick(); }
+    function progress(frac, text, done) {
+        $('#loadingBar').style.transform = 'scaleX(' + frac + ')'; $('#loadingBarBox').setAttribute('aria-valuenow', Math.round(frac * 100));
+        $('#loadingDone').textContent = fmt(done || 0); $('#loadingText').textContent = text;
+    }
 
-    // setActiveFile: hiện nội dung 1 file trong khung code. Chỉ hiện 80 dòng đầu, mỗi dòng cắt 220 ký tự
-    // (file có thể hàng chục MB, vẽ hết sẽ treo trình duyệt). Dùng 'Sao chép' / 'Tải về' để lấy đủ nội dung.
+    // ================================================================= 10. Xem trước và ghi file
+    var FILE_LABELS = { geojson: 'GeoJSON', convert: 'ConvertToaDo', mapael: 'Mapael' };
+    function dab(tint) { return '<span class="dab" style="--c:var(--map-t' + (tint || 0) + ')"></span>'; }
+    function facts(list) { return list.map(function (x) { return '<div><dt>' + x[0] + '</dt><dd>' + x[1] + '</dd></div>'; }).join(''); }
+    function renderPreview() {
+        var f = S.fetched, size = f.texts.geojson.length + f.texts.mapael.length + f.texts.convert.length, ex = findMap(f.mapName);
+        $('#pvTitle').textContent = f.mapName;
+        $('#pvStats').innerHTML = facts([['Đơn vị', fmt(f.units.length)], ['Số điểm', fmt(f.stats.points)], ['Dung lượng', 'khoảng ' + fmtSize(size)], ['Level', f.level]]);
+        $('#pvUnits').innerHTML = '<thead><tr><th scope="col">Đơn vị</th><th scope="col">Số vòng</th><th scope="col">Số điểm</th></tr></thead><tbody>' +
+            f.stats.units.map(function (u, i) { return '<tr data-i="' + i + '"><td>' + dab(f.view.units[i].tint) + esc(u.name) + '</td><td>' + fmt(u.rings) + '</td><td>' + fmt(u.points) + '</td></tr>'; }).join('') + '</tbody>';
+        $('#fileTabBar').innerHTML = Object.keys(FILE_LABELS).map(function (k) { return '<button type="button" class="seg-btn" data-k="' + k + '">' + FILE_LABELS[k] + '</button>'; }).join('');
+        setActiveFile(S.activeFile || 'geojson');
+        // Bản đồ đã có trong kho: phải tích ô "Ghi đè" mới ghi được.
+        $('#fOverwrite').hidden = !ex; $('#chkOverwrite').checked = false; Check.clear('fOverwrite');
+        $('#overwriteText').textContent = 'Ghi đè bản đồ “' + f.mapName + '” đã có. Bản cũ được giữ trong data/backup.';
+        resetSave();
+    }
+    // Bảng đơn vị và bản đồ sáng theo nhau khi rê chuột.
+    function hoverRow(i) { $$('#pvUnits tr.on').forEach(function (r) { r.classList.remove('on'); }); var r = i >= 0 && $('#pvUnits tr[data-i="' + i + '"]'); if (r) r.classList.add('on'); }
+    $('#pvUnits').addEventListener('mouseover', function (e) { var r = e.target.closest('tr[data-i]'); if (r) stage.highlight(+r.dataset.i); });
+    $('#pvUnits').addEventListener('mouseleave', function () { stage.highlight(null); });
+    $('#pvUnits').addEventListener('click', function (e) { var r = e.target.closest('tr[data-i]'); if (r) stage.focusUnit(+r.dataset.i); });
+    // setActiveFile: chỉ hiện 80 dòng đầu, mỗi dòng cắt 220 ký tự (file có thể hàng chục MB). Sao chép / Tải về vẫn đủ nội dung.
     function setActiveFile(k) {
-        S.activeFile = k;
-        $$('.file-tab').forEach(function (b) { b.classList.toggle('active', b.dataset.k === k); b.setAttribute('aria-selected', b.dataset.k === k); });
-        // Bỏ BOM + đổi CRLF->LF để hiển thị; esc() trước khi gắn vào HTML.
-        var text = S.fetched.texts[k].replace(/^﻿/, '').replace(/\r\n/g, '\n'), lines = text.split('\n'), MAX = 80;
-        var head = lines.slice(0, MAX).map(function (l) { return l.length > 220 ? l.slice(0, 220) + ' …' : l; }).join('\n');
-        $('#codeView').innerHTML = esc(head) + (lines.length > MAX ? '\n<span class="more">… còn ' + fmt(lines.length - MAX) + ' dòng (' + fmtSize(text.length) + ' tổng). Dùng "Sao chép" hoặc "Tải về" để lấy đủ nội dung.</span>' : '');
+        S.activeFile = k; $$('#fileTabBar .seg-btn').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.k === k); });
+        var full = S.fetched.texts[k], head = full.slice(full.charCodeAt(0) === 0xFEFF ? 1 : 0, 60000).replace(/\r\n/g, '\n').split('\n'), cut = full.length > 60000 || head.length > 80;
+        $('#filePath').textContent = S.layout[k].replace('{n}', S.fetched.mapName);
+        $('#codeView').innerHTML = esc(head.slice(0, 80).map(function (l) { return l.length > 220 ? l.slice(0, 220) + ' …' : l; }).join('\n')) + (cut ? '\n<span class="more">… còn tiếp, cả file ' + fmtSize(full.length) + '. Bấm Sao chép hoặc Tải về để lấy đủ.</span>' : '');
         $('#codeView').scrollTop = 0;
     }
-    // Bấm tab file / Sao chép / Tải về / Đặt lại xem trước.
-    $('#fileTabBar').addEventListener('click', function (e) { var b = e.target.closest('.file-tab'); if (b) setActiveFile(b.dataset.k); });
-    $('#btnCopyFile').addEventListener('click', function () { copyText(S.fetched.texts[S.activeFile].replace(/^﻿/, ''), 'Đã sao chép nội dung file ' + FILE_LABELS[S.activeFile] + '.'); });
-    $('#btnDownloadFile').addEventListener('click', function () {
-        var n = (S.layout[S.activeFile] || '').replace('{n}', S.fetched.mapName).split('/').pop(); download(n, S.fetched.texts[S.activeFile]);
-    });
-    $('#btnResetPreview').addEventListener('click', function () { S.fetched = null; showPreview('empty'); validateName(); });
+    $('#fileTabBar').addEventListener('click', function (e) { var b = e.target.closest('.seg-btn'); if (b) setActiveFile(b.dataset.k); });
+    $('#btnCopyFile').addEventListener('click', function () { copyText(S.fetched.texts[S.activeFile].replace(/^\uFEFF/, ''), 'Đã sao chép nội dung file ' + FILE_LABELS[S.activeFile] + '.'); });
+    $('#btnDownloadFile').addEventListener('click', function () { download(S.layout[S.activeFile].replace('{n}', S.fetched.mapName).split('/').pop(), S.fetched.texts[S.activeFile]); });
+    $('#btnResetPreview').addEventListener('click', function () { S.fetched = null; backToForm(); });
+    $('#chkOverwrite').addEventListener('change', function () { if (this.checked) Check.clear('fOverwrite'); });
 
-    // ================================================================= Lưu
-    // Nút 'Tạo file & thêm vào danh sách'.
+    function resetSave() { var b = $('#btnSave'); b.disabled = false; b.innerHTML = icon('floppy-disk') + ' Tạo file và thêm vào kho'; }
     $('#btnSave').addEventListener('click', saveFiles);
-    // saveFiles: gửi nội dung 3 file lên server để GHI VÀO Ổ ĐĨA (trình duyệt tự không ghi được).
-    // Thứ tự: kiểm tra dung lượng -> khoá nút -> gom meta (dùng cho 'Tạo lại từ Vietbando') -> POST /api/save
-    //   -> thành công: hiện màn hình hoàn tất + tải lại danh sách bản đồ; lỗi: toast; cuối cùng luôn bật lại nút.
+    // saveFiles: gửi nội dung 3 file lên server.js để ghi vào dự án.
     function saveFiles() {
-        var f = S.fetched; if (!f) return;
-        // Máy chủ chỉ nhận tối đa 64 MB mỗi lần ghi
-        // Server giới hạn body 64 MB (readBody trong server.js) -> kiểm tra trước ở phía trình duyệt cho nhanh và báo lỗi dễ hiểu.
+        var f = S.fetched, btn = $('#btnSave'), ow = $('#chkOverwrite').checked; if (!f) return;
+        if (!$('#fOverwrite').hidden && !ow) { Check.set('fOverwrite', 'err', 'Tích vào ô này nếu muốn thay bản đồ cũ, hoặc quay lại để đổi tên.'); return Check.focus('fOverwrite'); }
         var total = f.texts.geojson.length + f.texts.convert.length + f.texts.mapael.length;
-        if (total > 60 * 1024 * 1024) {
-            toast('Ba file tổng cộng ' + fmtSize(total) + ', vượt giới hạn ghi 64 MB. Hạ độ chi tiết (level 12 hoặc 9) rồi lấy lại ranh giới.', 'err');
-            return;
-        }
-        // ow: ô tick ghi đè (có thể không tồn tại nếu bản đồ chưa có).
-        var ow = $('#chkOverwrite'), btn = $('#btnSave');
-        btn.disabled = true; btn.innerHTML = '<span class="spinner-border spinner-border-sm"></span> Đang ghi file…';
-        // meta: thông tin nguồn (id đơn vị, level, số điểm...) lưu vào data/maps-index.json để sau này tạo lại.
+        if (total > 60 * 1024 * 1024) return toast('Ba file tổng cộng ' + fmtSize(total) + ', vượt giới hạn ghi 64 MB. Hãy quay lại chọn độ chi tiết thấp hơn.', 'err');
+        btn.disabled = true; btn.innerHTML = icon('rotate', 'spin fa-solid') + ' Đang ghi file…';
+        // meta: nguồn của bản đồ (id đơn vị, level, số điểm...) lưu vào data/maps-index.json để sau này tạo lại được.
         var meta = {
-            source: 'vietbando', level: f.level, points: f.result.stats.points, width: f.result.width, height: f.result.height,
+            source: 'vietbando', level: f.level, points: f.stats.points, width: f.width, height: f.height,
             units: f.units.map(function (u) { return { name: u.name, id: u.ref.id, adminId: u.ref.adminId, provinceId: u.ref.provinceId, provinceName: u.ref.provinceName, kind: u.ref.kind === 'P' ? 'P' : 'W' }; })
         };
-        // Gửi: tên, nội dung 3 file, meta, cờ ghi đè. Trường 'files' khớp đúng những gì saveMap() ở server.js đọc.
-        api.post('/api/save', { mapName: f.mapName, files: f.texts, meta: meta, overwrite: !!(ow && ow.checked) }).then(function (r) {
-            // r = phản hồi của server (danh sách file đã ghi, nơi sao lưu).
-            showDone(r, f);
-            // return một promise -> .then/.catch phía sau chờ nó xong (tải lại danh sách để thẻ bản đồ mới xuất hiện).
-            return loadMaps();
-        }).catch(function (e) {
-            // Lỗi 409 (đã tồn tại) kèm danh sách file trùng trong e.data.exists.
-            toast(e.message + (e.data && e.data.exists ? '\n' + e.data.exists.join('\n') : ''), 'err');
-        }).then(function () {
-            // Khôi phục nút (đặt SAU .catch nên luôn chạy).
-            btn.innerHTML = '<i class="fa-solid fa-floppy-disk"></i> Tạo file &amp; thêm vào danh sách'; btn.disabled = false;
-        });
+        api.post('/api/save', { mapName: f.mapName, files: f.texts, meta: meta, overwrite: ow }).then(function (r) {
+            return loadMaps().then(function () { showDone(r, f); });
+        }).catch(function (e) { toast(e.message + (e.data && e.data.exists ? '\n' + e.data.exists.join('\n') : ''), 'err'); }).then(resetSave);
     }
-    // showDone: màn hình báo thành công liệt kê file đã ghi và 3 nút hành động (xem / về danh sách / tạo tiếp). Dùng .onclick = hàm cho nút vừa tạo động.
     function showDone(r, f) {
-        var rows = r.written.map(function (w) {
-            return '<div><i class="fa-solid fa-circle-check"></i><code>' + esc(w.path) + '</code><small>' + fmtSize(w.size) + '</small></div>';
-        }).join('');
-        $('#previewDone').innerHTML =
-            '<div class="ok-badge"><i class="fa-solid fa-check"></i></div><h3>Đã tạo bản đồ "' + esc(f.mapName) + '"</h3>' +
-            '<p class="text-secondary mb-0">Đã ghi vào dự án và thêm vào danh sách bản đồ có sẵn.' + (r.backedUp ? '<br>Bản cũ được sao lưu ở <code style="background:#eef1f4;color:inherit">' + esc(r.backedUp) + '</code>.' : '') + '</p>' +
-            '<div class="written">' + rows + '</div>' +
-            '<div class="done-actions"><button type="button" class="btn btn-primary" id="doneView"><i class="fa-solid fa-eye"></i> Xem bản đồ</button>' +
-            '<button type="button" class="btn btn-outline-primary" id="doneList"><i class="fa-regular fa-rectangle-list"></i> Về danh sách</button>' +
-            '<button type="button" class="btn btn-light" id="doneNew"><i class="fa-solid fa-plus"></i> Tạo bản đồ khác</button></div>';
-        showPreview('done');
-        $('#doneView').onclick = function () { openDetail(f.mapName); };
-        $('#doneList').onclick = function () { showTab('list'); };
+        S.step = 'done'; S.fetched = null;
+        $('#view-done').innerHTML = '<svg class="done-mark" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="27"/><path d="M18 31l9 9 16-19"/></svg>' +
+            '<div class="d-head"><h2 tabindex="-1">Đã tạo ' + esc(f.mapName) + '</h2><p>Bản đồ đã nằm trong kho, dự án khác gọi API là lấy được.' + (r.backedUp ? ' Bản cũ được giữ ở <code>' + esc(r.backedUp) + '</code>.' : '') + '</p></div>' +
+            '<div class="d-actions"><button type="button" class="btn btn-sm btn-act" data-goto="map/' + esc(f.mapName) + '">' + icon('map') + ' Xem bản đồ</button><button type="button" class="btn btn-sm btn-soft" id="doneNew">' + icon('plus') + ' Tạo bản đồ khác</button></div>' +
+            '<ul class="written">' + r.written.map(function (w) { return '<li><code>' + esc(w.path) + '</code><small>' + fmtSize(w.size) + '</small></li>'; }).join('') + '</ul>';
         $('#doneNew').onclick = resetCreate;
-        toast('Đã tạo bản đồ ' + f.mapName + '.');
+        if (cur === 'preview') { showView('done'); $('#view-done h2').focus({ preventScroll: true }); }
     }
-    // resetCreate: xoá sạch lựa chọn để bắt đầu tạo bản đồ khác.
-    function resetCreate() {
-        S.selected = []; S.fetched = null; S.nameTouched = false; $('#mapName').value = '';
-        onSelectionChange(); showPreview('empty'); if (S.province) cbCommune.focus(); else cbProvince.focus();
-    }
-
-    // ================================================================= Danh sách bản đồ
-    // IntersectionObserver: báo khi một phần tử đi vào vùng nhìn thấy. Dùng để "tải lười" (lazy load):
-    // chỉ gọi API xem trước hình thu nhỏ cho những thẻ bản đồ sắp hiện ra màn hình (rootMargin 200px = tải trước 200px).
-    // Trình duyệt quá cũ không có IntersectionObserver -> null và tải hết ngay (xem renderList).
-    var thumbObserver = 'IntersectionObserver' in window ? new IntersectionObserver(function (entries) {
-        entries.forEach(function (en) {
-            if (!en.isIntersecting) return;
-            thumbObserver.unobserve(en.target); loadThumb(en.target);
-        });
-    }, { rootMargin: '200px' }) : null;
-
-    // loadThumb: gọi GET /api/maps/<tên>/preview lấy các path rồi vẽ SVG thu nhỏ vào thẻ. encodeURIComponent mã hoá tên cho an toàn khi đặt vào URL.
-    function loadThumb(host) {
-        api.get('/api/maps/' + encodeURIComponent(host.dataset.map) + '/preview').then(function (p) {
-            if (!p.elems.length || !p.width) { host.innerHTML = '<i class="fa-regular fa-circle-question text-muted"></i>'; return; }
-            host.innerHTML = '<svg viewBox="0 0 ' + p.width + ' ' + p.height + '" preserveAspectRatio="xMidYMid meet" aria-hidden="true">' +
-                p.elems.map(function (e) { return '<path d="' + e.d + '"/>'; }).join('') + '</svg>';
-        }).catch(function () { host.innerHTML = '<i class="fa-solid fa-triangle-exclamation text-warning" title="Không đọc được file Mapael"></i>'; });
+    function resetCreate() { S.selected = []; S.fetched = null; S.nameTouched = false; S.step = 'create'; $('#mapName').value = ''; $('#levelSel').value = '18'; showView('create'); stage.setParent(null); S.pick = null; onSelectionChange(); }
+    function openCreate() {
+        S.detail = null; hideMapael(); $('#baseTabs').hidden = true; note(''); stage.setParent(null); stage.setBase('mau'); paintBase('mau');
+        showView(S.step); syncPad();
+        if (S.step === 'create') { S.pick = null; if (!S.province && stage.current()) stage.showCountry(); validateName(); syncPick(); }
+        else if (S.step === 'preview' && S.fetched) stage.showMap(S.fetched.view);
+        else if (S.step === 'done') stage.showCountry();
     }
 
-    // filteredMaps: lọc theo từ khoá (tên bản đồ, tên đơn vị, tên tỉnh; không dấu) rồi sắp xếp theo lựa chọn (tên / số đơn vị / mới cập nhật).
-    function filteredMaps() {
-        var q = norm($('#mapSearch').value.trim()), sort = $('#mapSort').value;
-        var arr = S.maps.filter(function (m) {
-            return !q || norm(m.name).indexOf(q) >= 0 || m.units.some(function (u) { return norm(u).indexOf(q) >= 0; }) ||
-                (m.meta && m.meta.units && m.meta.units.some(function (u) { return norm(u.provinceName).indexOf(q) >= 0; }));
-        });
-        arr.sort(sort === 'name' ? function (a, b) { return a.name.localeCompare(b.name); } :
-            sort === 'units' ? function (a, b) { return b.unitCount - a.unitCount || a.name.localeCompare(b.name); } :
-                function (a, b) { return b.updatedAt - a.updatedAt; });
-        return arr;
-    }
-    // badge: nhãn nhỏ báo file có/thiếu (xanh ✓, đỏ ✗; 'optional' thì thiếu chỉ hiện dấu gạch nhạt).
-    function badge(ok, label, optional) {
-        return '<span class="badge-file' + (ok ? '' : (optional ? ' opt' : ' miss')) + '"><i class="fa-solid ' + (ok ? 'fa-check' : (optional ? 'fa-minus' : 'fa-xmark')) + '"></i> ' + label + '</span>';
-    }
-    // renderList: vẽ lưới thẻ bản đồ từ S.maps (sau khi lọc). Rỗng thì hiện màn hình trống tương ứng.
-    function renderList() {
-        var grid = $('#mapGrid'), empty = $('#mapEmpty'), arr = filteredMaps();
-        $('#mapCount').textContent = S.maps.length;
-        // Vẽ lại danh sách thì phải bỏ theo dõi các thẻ cũ.
-        if (thumbObserver) thumbObserver.disconnect();
-        if (!arr.length) {
-            grid.innerHTML = ''; empty.hidden = false;
-            empty.innerHTML = S.maps.length
-                ? '<div class="illus"><i class="fa-solid fa-magnifying-glass"></i></div><h3>Không có bản đồ khớp</h3><p>Thử từ khoá khác.</p>'
-                : '<div class="illus"><i class="fa-solid fa-draw-polygon"></i></div><h3>Chưa có bản đồ nào</h3><p>Tạo bản đồ đầu tiên từ ranh giới xã/phường trên Vietbando.</p><button type="button" class="btn btn-primary" data-goto="create"><i class="fa-solid fa-plus"></i> Tạo bản đồ mới</button>';
-            return;
-        }
-        empty.hidden = true;
-        grid.innerHTML = arr.map(function (m) {
-            // prov: tên các tỉnh của bản đồ (new Set loại trùng); unitsTxt: dòng mô tả đơn vị.
-            var prov = m.meta && m.meta.units ? Array.from(new Set(m.meta.units.map(function (u) { return u.provinceName; }))).join(', ') : '';
-            var unitsTxt = m.unitCount === 1 ? m.units[0] : (m.unitCount + ' đơn vị: ' + m.units.slice(0, 4).join(', ') + (m.unitCount > 4 ? '…' : ''));
-            return '<article class="map-card" data-name="' + esc(m.name) + '">' +
-                '<button type="button" class="map-thumb" data-open="' + esc(m.name) + '" data-map="' + esc(m.name) + '" aria-label="Xem bản đồ ' + esc(m.name) + '"><div class="thumb-skel"></div><span class="thumb-open"><i class="fa-solid fa-eye"></i> Xem</span></button>' +
-                '<div class="map-body"><h3 class="map-name">' + esc(m.name) + '</h3>' +
-                '<p class="map-units" title="' + esc(m.units.join(', ')) + '">' + esc(unitsTxt) + (prov ? ' <span class="text-muted">· ' + esc(prov) + '</span>' : '') + '</p>' +
-                '<div class="map-meta"><span><i class="fa-solid fa-location-dot"></i>' + fmt(m.points) + ' điểm</span>' +
-                '<span><i class="fa-solid fa-vector-square"></i>' + (+m.width).toFixed(2) + ' × ' + (+m.height).toFixed(2) + '</span>' +
-                '<span><i class="fa-regular fa-clock"></i>' + fmtDate(m.updatedAt) + '</span></div></div>' +
-                '<div class="badges">' + badge(m.files.geojson.exists, 'GeoJSON') + badge(m.files.mapael.exists, 'Mapael') + badge(m.files.convert.exists, 'ConvertToaDo', true) + '</div>' +
-                '<div class="map-actions"><button type="button" class="btn btn-sm btn-outline-primary" data-open="' + esc(m.name) + '"><i class="fa-solid fa-eye"></i> Xem</button>' +
-                '<button type="button" class="btn btn-sm btn-light" data-snippet="' + esc(m.name) + '"><i class="fa-regular fa-copy"></i> Mã nhúng</button>' +
-                // Nút mở trang demo chế độ 3D (demo-3d.html) cho bản đồ này - chỉ hiện khi có file GeoJSON.
-                (m.files.geojson.exists ? '<a class="btn btn-sm btn-light" href="/demo-3d.html?map=' + encodeURIComponent(m.name) + '" target="_blank" rel="noopener" title="Mở chế độ 3D"><i class="fa-solid fa-cube"></i> 3D</a>' : '') +
-                // Nút tải các file của bản đồ (một file .zip giữ nguyên cấu trúc thư mục dự án) - dùng API v1 của tool.
-                (m.files.geojson.exists || m.files.mapael.exists ? '<a class="btn btn-sm btn-light" href="' + zipUrl(m.name) + '" download title="Tải các file bản đồ (.zip, giữ cấu trúc thư mục dự án)"><i class="fa-solid fa-download"></i> Tải</a>' : '') +
-                '</div></article>';
-        }).join('');
-        // Đăng ký từng thẻ vào IntersectionObserver (hoặc tải ngay nếu không hỗ trợ).
-        $$('.map-thumb', grid).forEach(function (h) { thumbObserver ? thumbObserver.observe(h) : loadThumb(h); });
-    }
-    // Đường dẫn tải: cả bản đồ (.zip) / từng file. Do server.js (API v1) phục vụ, cùng nguồn với trang nên tải thẳng được.
-    function zipUrl(name) { return 'download/' + encodeURIComponent(name) + '.zip'; }
-    function fileUrl(name, kind) { return S.layout[kind].replace('{n}', encodeURIComponent(name)); }
-    // Event delegation: bấm 'Xem' (data-open) hoặc 'Mã nhúng' (data-snippet) trên bất kỳ thẻ nào.
-    $('#mapGrid').addEventListener('click', function (e) {
-        var o = e.target.closest('[data-open]'); if (o) return openDetail(o.dataset.open);
-        var s = e.target.closest('[data-snippet]'); if (s) copyText(snippetFor(s.dataset.snippet), 'Đã sao chép mã nhúng.');
-    });
-    // Gõ tìm kiếm (debounce 120ms), đổi cách sắp xếp, quét lại thư mục.
-    $('#mapSearch').addEventListener('input', debounce(renderList, 120));
-    $('#mapSort').addEventListener('change', renderList);
-    $('#btnReloadMaps').addEventListener('click', function () { loadMaps().then(function () { toast('Đã quét lại: ' + S.maps.length + ' bản đồ.'); }); });
-
-    // loadMaps: GET /api/maps -> lưu vào S.maps -> vẽ lại danh sách. Trả về promise để nơi khác chờ được.
-    function loadMaps() {
-        return api.get('/api/maps').then(function (d) { S.maps = d.maps; renderList(); validateName(); }).catch(function (e) { toast(e.message, 'err'); });
-    }
-
-    // ================================================================= Chi tiết bản đồ
-    // Trạng thái màn hình chi tiết (modal Bootstrap): detailModal = đối tượng modal, detailName = bản đồ đang xem, snippetKind = loại mã nhúng.
-    var detailModal = null, detailName = null, snippetKind = 'mapael';
-    // Mô tả hiển thị cho từng loại mã nhúng.
-    var SNIPPET_DESC = {
-        mapael: 'Dán nguyên khối vào trang (cùng thư viện và đường dẫn như dự án này): mỗi xã/phường có màu, màu khi rê chuột và chú thích riêng.',
-        leaflet: 'Dán nguyên khối vào trang (cùng thư viện và đường dẫn như dự án này): nền bản đồ chỉ trong ranh giới, viền vàng phát sáng.'
-    };
-    // Chọn hàm sinh mã theo loại.
-    function snippetFor(name, kind) {
-        return kind === 'leaflet' ? leafletSnippet(name) : mapaelSnippet(name);
-    }
-    /** Làm tối màu hex (màu khi rê chuột). */
-    function shade(hex, k) {
-        // Tách màu #RRGGBB thành 3 kênh bằng dịch bit (>> 16, >> 8), nhân (1 - k) để làm tối, ghép lại. (1 << 24) giữ đủ 6 chữ số hex rồi slice(1) bỏ chữ số thừa.
-        var n = parseInt(hex.slice(1), 16), f = function (v) { return Math.round(v * (1 - k)); };
-        return '#' + ((1 << 24) + (f(n >> 16 & 255) << 16) + (f(n >> 8 & 255) << 8) + f(n & 255)).toString(16).slice(1);
-    }
-    /**
-     * Cấu hình Mapael dùng chung cho chế độ xem Mapael và mã sao chép: viền theo kích thước bản đồ,
-     * mỗi xã/phường (khoá trong file Mapael) có màu, màu khi rê chuột và chú thích riêng.
-     * Bản đồ nhiều đơn vị bật zoom (nút +/−, kéo để di chuyển, con lăn chuột).
-     */
-    function mapaelConfig(m) {
-        // Độ dày viền tỉ lệ với kích thước bản đồ (bản đồ càng lớn viền càng dày), tối thiểu 0.05.
-        var stroke = Math.max(0.05, +((m.width || 400) / 800).toFixed(2));
+    // ================================================================= 11. Danh sách bản đồ
+    // describe: đọc phạm vi của bản đồ ra tên dễ hiểu. 'TinhNgheAn' -> { title: 'Nghệ An', kind: 'province', count: '110 xã, 20 phường' }
+    var KINDS = [['country', 'Cả nước'], ['province', 'Tỉnh, thành phố'], ['commune', 'Xã, phường'], ['group', 'Nhóm xã, phường']];
+    function describe(m) {
+        var u = (m.meta && m.meta.units) || [], sig = (m.meta && m.meta.scope && m.meta.scope.signature) || '', kind = sig.split(':')[0], pid = u.length ? u[0].provinceId : null, pv = u.length ? u[0].provinceName : '', provs = {};
+        u.forEach(function (x) { provs[x.provinceName] = 1; });
+        if (kind === 'provinces' || !KINDS.some(function (k) { return k[0] === kind; })) kind = u.length > 1 && u.every(function (x) { return x.provinceId === 0; }) ? 'country' : m.unitCount === 1 ? 'commune' : 'group';
         return {
-            stroke: stroke,
-            strokeHover: +(stroke * 1.5).toFixed(2),
-            // Chỉ bật zoom khi bản đồ có nhiều đơn vị.
-            zoom: m.unitCount > 1,
-            // Mỗi vùng: màu theo PALETTE, màu khi rê chuột tối hơn 18%, chú thích là tên đơn vị (đã esc).
-            areas: (m.areas || []).map(function (a, i) {
-                var c = PALETTE[i % PALETTE.length];
-                return { key: a.key, name: a.name, fill: c, fillHover: shade(c, 0.18), tooltip: '<strong>' + esc(a.name) + '</strong>' };
-            })
+            kind: kind, pid: kind === 'country' ? null : pid, count: countKinds(m.units),
+            title: kind === 'country' ? 'Việt Nam' : kind === 'province' ? shortProvince(pv) : kind === 'commune' ? (m.units[0] || m.name) : m.name,
+            place: kind === 'commune' || kind === 'group' ? Object.keys(provs).map(shortProvince).join(', ') : ''
         };
     }
-    /**
-     * Zoom của Mapael (tối đa x6). Con lăn của Mapael cần plugin jquery.mousewheel (dự án không có)
-     * nên tắt đi và dùng sự kiện wheel gốc - xem bindMapaelWheel.
-     */
-    // Cấu hình zoom của thư viện Mapael: 3 nút (+, −, về toàn cảnh), tối đa 20 mức. mousewheel:false vì dự án không có plugin con lăn.
-    var MAPAEL_ZOOM = { enabled: true, maxLevel: 20, mousewheel: false, buttons: { 'in': { cssClass: 'zoomButton zoomIn', content: '+', title: 'Phóng to' }, out: { cssClass: 'zoomButton zoomOut', content: '&#8722;', title: 'Thu nhỏ' }, reset: { cssClass: 'zoomButton zoomReset', content: '&#8226;', title: 'Về toàn cảnh' } } };
-    // mapaelOptions: đổi cấu hình thành object đúng định dạng của $.fn.mapael (map / areas) để vẽ trực tiếp trong trang.
-    function mapaelOptions(m) {
-        var c = mapaelConfig(m), areas = {};
-        c.areas.forEach(function (a) {
-            areas[a.key] = { attrs: { fill: a.fill }, attrsHover: { fill: a.fillHover }, tooltip: { content: a.tooltip } };
+    // countKinds: ['Xã A', 'Phường B', ...] -> '110 xã, 20 phường'
+    function countKinds(names) {
+        var c = {}, order = ['tỉnh', 'thành phố', 'xã', 'phường', 'đặc khu'];
+        names.forEach(function (n) { var k = order.find(function (o) { return n.toLowerCase().indexOf(o + ' ') === 0; }) || 'đơn vị'; c[k] = (c[k] || 0) + 1; });
+        return order.concat('đơn vị').filter(function (k) { return c[k]; }).map(function (k) { return fmt(c[k]) + ' ' + k; }).join(', ');
+    }
+    function zipUrl(name) { return STATIC ? 'download/' + encodeURIComponent(name) + '.zip' : '/api/v1/maps/' + encodeURIComponent(name) + '/download'; }
+    function fileUrl(name, kind) { return STATIC ? S.layout[kind].replace('{n}', encodeURIComponent(name)) : '/api/v1/maps/' + encodeURIComponent(name) + '/files/' + kind; }
+    function thumbSvg(t) { return '<svg class="thumb" viewBox="0 0 ' + t.box + ' ' + t.box + '" aria-hidden="true"><path d="' + t.d + '"/>' + (t.f ? '<rect x="' + t.f[0] + '" y="' + t.f[1] + '" width="' + t.f[2] + '" height="' + t.f[3] + '" rx="6"/><path class="far" d="' + t.i + '"/>' : '') + '</svg>'; }
+
+    // matches: các bản đồ khớp từ khoá, kèm những xã khớp bên trong (hits). Khớp tên bản đồ xếp trước.
+    function matches() {
+        var q = norm(clean($('#mapSearch').value)), sort = $('#mapSort').value, out = [];
+        S.maps.forEach(function (m) {
+            if (S.scope !== 'all' && m.info.kind !== S.scope) return;
+            if (!q) return out.push({ m: m, rank: 0, hits: [] });
+            var top = m.find.indexOf(q) >= 0, hits = [];
+            if (m.info.kind !== 'commune') m.keys.forEach(function (k, i) { if (k.indexOf(q) >= 0) hits.push(i); });
+            if (top || hits.length || m.keys.some(function (k) { return k.indexOf(q) >= 0; })) out.push({ m: m, rank: top ? 0 : 1, hits: hits });
         });
-        var map = { name: m.name, defaultArea: { attrs: { stroke: '#fff', 'stroke-width': c.stroke, fill: PALETTE[0] }, attrsHover: { 'stroke-width': c.strokeHover } } };
-        if (c.zoom) map.zoom = MAPAEL_ZOOM;
-        return { map: map, areas: areas };
-    }
-    /** Zoom bằng con lăn quanh vị trí con trỏ (giãn nhịp để touchpad không nhảy quá nhanh). */
-    // bindMapaelWheel: tự xử lý con lăn chuột để zoom quanh con trỏ. passive:false cho phép preventDefault (chặn cuộn trang khi lăn trên bản đồ).
-    function bindMapaelWheel(container) {
-        var $c = jQuery(container), last = 0;
-        $c.find('.map')[0].addEventListener('wheel', function (e) {
-            var mp = $c.data('mapael');
-            if (!mp) return;
-            e.preventDefault();
-            // Giãn nhịp 120ms để touchpad (bắn sự kiện liên tục) không zoom quá nhanh.
-            var now = Date.now();
-            if (now - last < 120) return;
-            last = now;
-            // Đổi toạ độ chuột trên trang sang toạ độ trên bản đồ, rồi phát lệnh zoom lên/xuống 1 mức (deltaY < 0 = lăn lên = phóng to).
-            var p = mp.mapPagePositionToXY(e.pageX, e.pageY);
-            $c.trigger('zoom', { fixedCenter: true, level: mp.zoomData.zoomLevel + (e.deltaY < 0 ? 1 : -1), x: p.x, y: p.y });
-        }, { passive: false });
-    }
-    /** Mã Mapael chạy được ngay: thư viện, file bản đồ, CSS chú thích, khung và lệnh vẽ có cấu hình riêng từng xã/phường. */
-    // mapaelSnippet: SINH RA đoạn mã HTML/JS hoàn chỉnh để người dùng dán vào trang của họ.
-    // Đây là chuỗi ký tự: ghép từ nhiều dòng bằng mảng [...].join('\n'). Chú ý: '<\/script>' phải viết '<\/' để không đóng thẻ
-    // script đang chạy sớm (trình duyệt gặp '</script>' trong chuỗi sẽ coi là hết thẻ).
-    // Các phần: danh sách thư viện -> CSS -> khung HTML -> lệnh .mapael({...}) có cấu hình riêng từng vùng -> (nếu có) mã zoom con lăn.
-    function mapaelSnippet(name) {
-        // Lấy thông tin bản đồ từ S.maps; chưa có thì tạo object tối thiểu.
-        var m = S.maps.find(function (x) { return x.name === name; }) || { name: name };
-        var c = mapaelConfig(m), id = 'banDo' + name;
-        // Đường dẫn file Mapael: lấy mẫu từ server (S.layout) rồi thay {n} bằng tên.
-        var file = (S.layout && S.layout.mapael ? S.layout.mapael : 'lib/jQuery-Mapael-2.2.0/js/maps/{n}.js').replace('{n}', name);
-        // q(v): JSON.stringify gọn - biến giá trị thành chuỗi JS có dấu nháy và escape đúng.
-        var q = function (v) { return JSON.stringify(v); };
-        // Sinh khối cấu hình cho từng xã/phường (một mảng dòng chữ, nối bằng xuống dòng).
-        var areas = c.areas.map(function (a) {
-            // Mỗi vùng: các dòng text của khối attrs/attrsHover/tooltip.
-            return [
-                '            // ' + a.name.replace(/[\r\n]/g, ' '),
-                '            ' + q(a.key) + ': {',
-                '                attrs: { fill: ' + q(a.fill) + ' },',
-                '                attrsHover: { fill: ' + q(a.fillHover) + ' },',
-                '                tooltip: { content: ' + q(a.tooltip) + ' }',
-                '                // , href: "/duong-dan-trang-xa", value: 0',
-                '            }'
-            ].join('\n');
-        }).join(',\n');
-        // Nếu bản đồ có zoom thì thêm CSS cho các nút và con trỏ kéo; không thì mảng rỗng [] (concat ghép các mảng lại).
-        var zoomCss = c.zoom ? [
-            '    #' + id + ' .map svg { cursor: grab; }',
-            '    #' + id + ' .zoomButton { position: absolute; left: 10px; z-index: 1; width: 30px; height: 30px; line-height: 28px; text-align: center; font-size: 18px; color: #1c2733; background: #fff; border: 1px solid #cfd8dc; border-radius: 6px; cursor: pointer; user-select: none; box-shadow: 0 1px 3px rgba(0,0,0,.12); }',
-            '    #' + id + ' .zoomButton:hover { background: #eef3f5; }',
-            '    #' + id + ' .zoomIn { top: 10px; }',
-            '    #' + id + ' .zoomOut { top: 44px; }',
-            '    #' + id + ' .zoomReset { top: 78px; }'
-        ] : [];
-        // Mã JS xử lý con lăn (giống bindMapaelWheel nhưng ở dạng chuỗi để dán ra ngoài).
-        var zoomJs = c.zoom ? [
-            '',
-            '    // Zoom bằng con lăn quanh vị trí con trỏ (Mapael cần plugin jquery.mousewheel nên tự xử lý)',
-            '    (function () {',
-            "        var $c = $('#" + id + "'), last = 0;",
-            "        $c.find('.map')[0].addEventListener('wheel', function (e) {",
-            "            var mp = $c.data('mapael');",
-            '            if (!mp) return;',
-            '            e.preventDefault();',
-            '            var now = Date.now();',
-            '            if (now - last < 120) return;',
-            '            last = now;',
-            '            var p = mp.mapPagePositionToXY(e.pageX, e.pageY);',
-            "            $c.trigger('zoom', { fixedCenter: true, level: mp.zoomData.zoomLevel + (e.deltaY < 0 ? 1 : -1), x: p.x, y: p.y });",
-            '        }, { passive: false });',
-            '    })();'
-        ] : [];
-        // Cấu hình zoom dạng chuỗi (dùng lại tiêu đề nút từ MAPAEL_ZOOM).
-        var z = MAPAEL_ZOOM.buttons;
-        // Khối tuỳ chọn zoom đưa vào lệnh mapael({...}).
-        var zoomOpt = c.zoom ? [
-            '            // Zoom: nút +/−, kéo để di chuyển, chụm 2 ngón (con lăn xử lý riêng bên dưới)',
-            '            zoom: {',
-            '                enabled: true, maxLevel: ' + MAPAEL_ZOOM.maxLevel + ', mousewheel: false,',
-            '                buttons: {',
-            '                    "in": { cssClass: "zoomButton zoomIn", content: "+", title: ' + q(z['in'].title) + ' },',
-            '                    out: { cssClass: "zoomButton zoomOut", content: "&#8722;", title: ' + q(z.out.title) + ' },',
-            '                    reset: { cssClass: "zoomButton zoomReset", content: "&#8226;", title: ' + q(z.reset.title) + ' }',
-            '                }',
-            '            },'
-        ] : [];
-        // Ghép toàn bộ đoạn mã cuối cùng theo thứ tự: thư viện, <style> (+ CSS zoom), khung HTML, <script> .mapael(...) (+ zoom, + mã con lăn).
-        return [
-            '<!-- Thư viện (bỏ qua dòng nào trang đã nạp) -->',
-            '<script src="/lib/jquery/dist/jquery.min.js"><\/script>',
-            '<script src="/lib/jQuery-Mapael-2.2.0/raphael.min.js"><\/script>',
-            '<script src="/lib/jQuery-Mapael-2.2.0/js/jquery.mapael.js"><\/script>',
-            '<!-- Bản đồ ' + name + ' -->',
-            '<script src="/' + file + '"><\/script>',
-            '',
-            '<style>',
-            '    #' + id + ' .map { position: relative; }',
-            '    #' + id + ' .mapTooltip { position: absolute; display: none; z-index: 1000; max-width: 240px; padding: 6px 10px; border-radius: 8px; background: #1c2733; opacity: .92; color: #fff; font-size: 13px; pointer-events: none; }'
-        ].concat(zoomCss, [
-            '</style>',
-            '',
-            '<div class="mapcontainer" id="' + id + '"><div class="map"></div></div>',
-            '',
-            '<script>',
-            "    $('#" + id + "').mapael({",
-            '        map: {',
-            '            name: ' + q(name) + ','
-        ], zoomOpt, [
-            '            defaultArea: {',
-            '                attrs: { stroke: "#fff", "stroke-width": ' + c.stroke + ', fill: ' + q(PALETTE[0]) + ' },',
-            '                attrsHover: { "stroke-width": ' + c.strokeHover + ' }',
-            '            }',
-            '        },',
-            '        // Riêng từng xã/phường (khoá = tên vùng trong file Mapael)',
-            '        areas: {',
-            areas,
-            '        }',
-            '    });'
-        ], zoomJs, [
-            '<\/script>'
-        ]).join('\n');
-    }
-    /** Mã Leaflet chạy được ngay: thư viện, file GeoJSON, CSS, khung và lệnh vẽ (cùng cách vẽ với bản đồ trong modal). */
-    // leafletSnippet: tương tự mapaelSnippet nhưng cho bản vẽ Leaflet (nền OSM/vệ tinh chỉ hiện trong ranh giới, viền vàng phát sáng).
-    function leafletSnippet(name) {
-        // Thông tin bản đồ; bien = tên biến toàn cục khai báo trong file GeoJSON (có thể khác tên file, vd TpVinh).
-        var m = S.maps.find(function (x) { return x.name === name; }) || {};
-        var geo = (S.layout && S.layout.geojson ? S.layout.geojson : 'js/data-map/{n}.js').replace('{n}', name);
-        var bien = m.geoVar || name, id = 'banDo' + name;
-        // Mảng các dòng mã sẽ ghép lại (join) thành đoạn mã dán được: thư viện Leaflet, file GeoJSON, CSS, khung và lệnh vẽ.
-        return [
-            '<!-- Thư viện (bỏ qua dòng nào trang đã nạp) -->',
-            '<link href="/lib/leaflet/leaflet.css" rel="stylesheet" />',
-            '<script src="/lib/leaflet/leaflet.js"><\/script>',
-            '<script src="/js/BoundaryCanvas.js"><\/script>',
-            '<!-- Ranh giới ' + name + ' (khai báo biến ' + bien + ') -->',
-            '<script src="/' + geo + '"><\/script>',
-            '',
-            '<style>',
-            '    #' + id + ' { height: 520px; border-radius: 10px; background: #1d3326; }',
-            '    #' + id + ' .ranh-gioi-sang { filter: blur(3px); }',
-            '    #' + id + ' .ranh-gioi-vien { filter: drop-shadow(0 0 4px rgba(247,201,90,.85)) drop-shadow(0 2px 6px rgba(0,0,0,.35)); }',
-            '    #' + id + ' .leaflet-tile-pane { filter: drop-shadow(0 6px 14px rgba(0,0,0,.35)); }',
-            '</style>',
-            '',
-            '<div id="' + id + '"></div>',
-            '',
-            '<script>',
-            '    (function () {',
-            '        var ranhGioi = ' + bien + ';',
-            "        var map = L.map('" + id + "', { attributionControl: false, zoomSnap: 0.25, zoomDelta: 0.5, maxBoundsViscosity: 1 });",
-            '',
-            '        // Nền bản đồ / vệ tinh chỉ vẽ bên trong ranh giới',
-            '        var nen = {',
-            "            'Bản đồ': L.TileLayer.boundaryCanvas('" + URL_DUONG + "', { boundary: ranhGioi, maxZoom: 19 }),",
-            "            'Vệ tinh': L.TileLayer.boundaryCanvas('" + URL_VE_TINH + "', { boundary: ranhGioi, maxZoom: 20, subdomains: '0123' })",
-            '        };',
-            "        nen['Bản đồ'].addTo(map);",
-            "        L.control.layers(nen, null, { position: 'topright' }).addTo(map);",
-            '',
-            '        // Viền phát sáng + viền vàng lúa quanh địa bàn',
-            "        L.geoJSON(ranhGioi, { interactive: false, style: { color: '#f7c95a', weight: 14, opacity: .25, fill: false, className: 'ranh-gioi-sang' } }).addTo(map);",
-            "        var vien = L.geoJSON(ranhGioi, { interactive: false, style: { color: '#f2b632', weight: 3.5, opacity: 1, fill: false, lineJoin: 'round', className: 'ranh-gioi-vien' } }).addTo(map);",
-            '',
-            '        // Rê chuột: tô nhẹ đơn vị và hiện tên',
-            "        var nhieu = ranhGioi.type === 'FeatureCollection' && ranhGioi.features.length > 1;",
-            '        L.geoJSON(ranhGioi, {',
-            "            style: { color: '#f2b632', weight: nhieu ? 1.5 : 0, opacity: .9, dashArray: '5 4', fillColor: '#f2b632', fillOpacity: 0 },",
-            '            onEachFeature: function (f, layer) {',
-            "                var ten = document.createElement('strong');",
-            "                ten.textContent = (f.properties && f.properties.Name) || '';",
-            "                if (ten.textContent) layer.bindTooltip(ten, { sticky: true, direction: 'top' });",
-            "                layer.on('mouseover', function () { layer.setStyle({ fillOpacity: .22 }); });",
-            "                layer.on('mouseout', function () { layer.setStyle({ fillOpacity: 0 }); });",
-            '            }',
-            '        }).addTo(map);',
-            '        vien.bringToFront();',
-            '',
-            '        // Nhìn trọn địa bàn, không kéo ra quá xa',
-            '        var gioiHan = vien.getBounds(), le = L.point(24, 24);',
-            '        map.fitBounds(gioiHan, { padding: le });',
-            '        map.setMinZoom(Math.floor(map.getBoundsZoom(gioiHan, false, le.multiplyBy(2)) * 4) / 4 - 0.5);',
-            '        map.setMaxBounds(gioiHan.pad(0.3));',
-            '    })();',
-            '<\/script>'
-        ].join('\n');
-    }
-    // renderSnippet: hiện mã nhúng của loại đang chọn (Mapael / Leaflet) trong khung có cuộn.
-    function renderSnippet() {
-        $$('.snippet-tab').forEach(function (b) {
-            var on = b.dataset.kind === snippetKind;
-            b.classList.toggle('active', on); b.setAttribute('aria-selected', on);
+        var lv = { country: 0, province: 1, commune: 2, group: 3 }, byName = function (a, b) { return a.m.info.title.localeCompare(b.m.info.title, 'vi'); };
+        out.sort(function (a, b) {
+            return a.rank - b.rank || (sort === 'recent' ? b.m.updatedAt - a.m.updatedAt : sort === 'units' ? b.m.unitCount - a.m.unitCount : sort === 'name' ? 0 : lv[a.m.info.kind] - lv[b.m.info.kind]) || byName(a, b);
         });
-        $('#snippetDesc').textContent = SNIPPET_DESC[snippetKind];
-        $('#detailSnippet').textContent = snippetFor(detailName, snippetKind);
-        $('#detailSnippet').scrollTop = 0;
+        return { q: q, list: out, grouped: sort === 'level' && !q && S.scope === 'all' };
     }
-    // Địa chỉ ô nền bản đồ ({s} {x} {y} {z} được Leaflet thay: máy chủ phụ, cột, hàng, mức zoom). Bản đồ đường: OpenStreetMap.
-    var URL_DUONG = 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png';
-    // Ô nền vệ tinh (Google).
-    var URL_VE_TINH = 'https://mt{s}.google.com/vt/lyrs=y&hl=vi&x={x}&y={y}&z={z}';
-    // detailMap: đối tượng bản đồ Leaflet đang mở. detailSeq: số thứ tự 'phiên vẽ' - xem destroyDetailMap. detailView: chế độ xem đang chọn.
-    var detailMap = null, detailSeq = 0, detailView = 'leaflet';
-    /** Đọc file GeoJSON của bản đồ (dạng "var Ten = {...}", tên biến có thể khác tên file như TpVinh). */
-    // loadGeoJson: file GeoJSON của dự án là file JS dạng 'var Ten = {...};' (không phải JSON thuần) nên:
-    // tải về dạng chữ -> cắt bỏ BOM và phần 'var Ten =' ở đầu, dấu ';' ở cuối -> JSON.parse.
-    // ?v=<mtime> thêm vào URL để trình duyệt không dùng bản cũ trong cache sau khi file thay đổi.
-    function loadGeoJson(name, mtime) {
-        return fetch(S.layout.geojson.replace('{n}', name) + '?v=' + (mtime || Date.now()), { cache: 'no-store' }).then(function (r) {
-            if (!r.ok) throw new Error('Không nạp được file GeoJSON của ' + name);
-            return r.text();
-        }).then(function (t) {
-            t = t.replace(/^﻿/, '').replace(/^\s*var\s+[A-Za-z_$][\w$]*\s*=\s*/, '').replace(/;?\s*$/, '');
-            try { return JSON.parse(t); } catch (e) { throw new Error('File GeoJSON của ' + name + ' sai định dạng: ' + e.message); }
-        });
+    function rowHtml(x, q) {
+        var m = x.m, f = m.info, lack = ['geojson', 'mapael'].filter(function (k) { return !m.files[k].exists; }).map(function (k) { return FILE_LABELS[k]; }), one = m.unitCount === 1;
+        var sub = lack.length ? '<span class="lack">' + icon('triangle-exclamation') + ' Thiếu file ' + lack.join(', ') + '</span>' : esc((f.place ? f.place + ', ' : '') + 'file ' + m.name);
+        return '<article class="mrow" data-name="' + esc(m.name) + '" data-pid="' + (f.pid || '') + '"><a class="mrow-open" href="#map/' + esc(m.name) + '" aria-label="Xem bản đồ ' + esc(f.title) + '"></a>' +
+            (m.view ? thumbSvg(m.view.thumb) : '<div class="thumb-wait" data-wait="' + esc(m.name) + '"></div>') +
+            '<div><h3>' + mark(f.title, q) + '</h3><p>' + sub + '</p></div>' +
+            '<div class="mrow-num"><b>' + fmt(one ? m.points : m.unitCount) + '</b>' + (one ? 'điểm' : f.kind === 'country' ? 'tỉnh, thành' : 'xã, phường') + '</div>' +
+            '<div class="mrow-act">' +
+            (m.files.geojson.exists || m.files.mapael.exists ? '<a class="btn btn-sm btn-soft keep" href="' + zipUrl(m.name) + '" download title="Tải các file của bản đồ ' + esc(f.title) + ' (.zip)">' + icon('download') + ' <span>Tải</span></a>' : '') +
+            (m.files.geojson.exists && !STATIC ? '<a class="btn btn-sm btn-soft" href="/demo-3d.html?map=' + encodeURIComponent(m.name) + '" target="_blank" rel="noopener" title="Mở chế độ 3D ở tab mới">' + icon('cube') + ' <span>3D</span></a>' : '') + '</div>' +
+            (q && x.hits.length ? '<div class="mrow-hits">' + x.hits.slice(0, 4).map(function (i) { return '<a class="hit" href="#map/' + esc(m.name) + '/' + ((m.meta && m.meta.units && m.meta.units[i] || {}).id || i) + '">' + icon('location-dot') + '<span>' + mark(m.units[i], q) + '</span></a>'; }).join('') + (x.hits.length > 4 ? '<a class="hit" href="#map/' + esc(m.name) + '">và ' + fmt(x.hits.length - 4) + ' đơn vị khác</a>' : '') + '</div>' : '') + '</article>';
     }
-    // destroyDetailMap: dọn bản đồ cũ trước khi vẽ cái mới (gỡ Leaflet, huỷ Mapael, xoá HTML).
-    // detailSeq++ làm mọi phiên vẽ đang chờ tải dở trở nên 'lỗi thời': khi chúng xong sẽ so seq và tự bỏ (tránh vẽ đè lên bản đồ mới).
-    function destroyDetailMap() {
-        detailSeq++;
-        if (detailMap) { detailMap.remove(); detailMap = null; }
-        var mp = jQuery('#detailMapContainer').data('mapael');
-        if (mp) mp.destroy();
-        $('#detailMapContainer').innerHTML = '';
-    }
-    /** Bản đồ ghép nhiều đơn vị có 2 chế độ xem: Leaflet và Mapael (cần đủ file). */
-    // Chỉ bản đồ ghép nhiều đơn vị và có đủ 2 file mới cho chọn qua lại giữa Leaflet và Mapael.
-    function canChooseView(m) { return m.unitCount > 1 && m.files.geojson.exists && m.files.mapael.exists; }
-    // renderDetailView: chọn chế độ xem hợp lệ (nếu chỉ có 1 loại file thì dùng loại đó) rồi gọi hàm vẽ tương ứng.
-    function renderDetailView(m) {
-        var view = canChooseView(m) ? detailView : (m.files.geojson.exists ? 'leaflet' : 'mapael');
-        $('#detailViewBar').hidden = !canChooseView(m);
-        $$('.view-tab').forEach(function (b) {
-            var on = b.dataset.view === view;
-            b.classList.toggle('active', on); b.setAttribute('aria-selected', on);
-        });
-        if (view === 'mapael') renderMapaelMap(m); else renderDetailMap(m);
-    }
-    // loadMapScript: nạp file Mapael bằng cách tạo thẻ <script> động (file đó đăng ký bản đồ vào jQuery.mapael.maps khi chạy).
-    // Xoá bản cũ trong jQuery.mapael.maps trước để không dùng nhầm dữ liệu cũ. Trả Promise: onload -> resolve, onerror -> reject.
-    function loadMapScript(name, mtime) {
-        return new Promise(function (resolve, reject) {
-            if (jQuery.mapael && jQuery.mapael.maps) delete jQuery.mapael.maps[name];
-            var s = document.createElement('script');
-            s.src = S.layout.mapael.replace('{n}', name) + '?v=' + (mtime || Date.now());
-            s.onload = function () { s.remove(); resolve(); };
-            s.onerror = function () { s.remove(); reject(new Error('Không nạp được file Mapael của ' + name)); };
-            document.head.appendChild(s);
-        });
-    }
-    /** Vẽ bằng đúng file Mapael trong dự án với cấu hình giống mã sao chép (màu, chú thích từng xã/phường). */
-    // renderMapaelMap: vẽ bằng thư viện Mapael từ file Mapael trong dự án (cùng cấu hình với mã nhúng).
-    function renderMapaelMap(m) {
-        destroyDetailMap();
-        // Ghi nhớ số phiên: nếu trong lúc chờ tải mà người dùng đóng/đổi bản đồ thì seq !== detailSeq và ta thôi.
-        var seq = detailSeq, box = $('#detailMapContainer');
-        box.className = 'detail-mapael mapcontainer';
-        if (!m.files.mapael.exists) { $('#detailMapNote').textContent = 'Thiếu file Mapael nên chưa vẽ được bản đồ.'; return; }
-        $('#detailMapNote').textContent = 'Đang nạp file Mapael…';
-        loadMapScript(m.name, m.files.mapael.mtime).then(function () {
-            // Phiên vẽ này đã lỗi thời -> bỏ.
-            if (seq !== detailSeq) return;
-            // Mapael co theo chiều rộng: bản đồ dáng cao thì thu hẹp để cao không quá ~520px
-            // Giới hạn chiều rộng để bản đồ dáng cao không vượt quá ~520px chiều cao.
-            var maxW = m.width && m.height ? Math.round(520 * m.width / m.height) : 0;
-            box.innerHTML = '<div class="map"' + (maxW ? ' style="max-width:' + maxW + 'px"' : '') + '></div>';
-            var opts = mapaelOptions(m);
-            // Gọi plugin Mapael (jQuery) để vẽ.
-            jQuery(box).mapael(opts);
-            if (opts.map.zoom) bindMapaelWheel(box);
-            $('#detailMapNote').textContent = 'Vẽ bằng đúng file Mapael trong dự án, cùng cấu hình với mã sao chép - rê chuột để xem tên đơn vị' +
-                (opts.map.zoom ? ', lăn chuột hoặc bấm +/− để zoom, kéo để di chuyển.' : '.');
-        }).catch(function (e) { if (seq === detailSeq) $('#detailMapNote').textContent = 'Lỗi khi vẽ bằng Mapael: ' + e.message; });
-    }
-    // Chuyển chế độ xem Leaflet <-> Mapael.
-    $('#detailViewTabs').addEventListener('click', function (e) {
-        var b = e.target.closest('.view-tab'), m = S.maps.find(function (x) { return x.name === detailName; });
-        if (!b || !m || b.dataset.view === detailView) return;
-        detailView = b.dataset.view; renderDetailView(m);
-    });
-    // openDetail: mở cửa sổ chi tiết bản đồ (modal Bootstrap): đổ thông tin, danh sách đơn vị, trạng thái file, mã nhúng, rồi vẽ bản đồ.
-    // Chỉ vẽ sau sự kiện 'shown.bs.modal' (modal đã hiện xong) vì Leaflet cần biết kích thước thật của khung chứa.
-    function openDetail(name) {
-        // Tìm bản đồ theo tên; không thấy thì thoát.
-        var m = S.maps.find(function (x) { return x.name === name; }); if (!m) return;
-        detailName = name;
-        $('#detailTitle').textContent = m.name;
-        $('#detailSub').textContent = m.unitCount + ' đơn vị · ' + fmt(m.points) + ' điểm · cập nhật ' + fmtDate(m.updatedAt) + (m.meta && m.meta.version ? ' · phiên bản ' + m.meta.version : '');
-        $('#detailUnits').innerHTML = m.units.map(function (u, i) { return '<li><span class="swatch" style="background:' + PALETTE[i % PALETTE.length] + '"></span>' + esc(u) + '</li>'; }).join('');
-        // Danh sách 3 file: biểu tượng có/thiếu, đường dẫn, dung lượng, nút sao chép đường dẫn (thuộc tính data-copy).
-        $('#detailFiles').innerHTML = [['geojson', 'GeoJSON'], ['mapael', 'Mapael'], ['convert', 'ConvertToaDo']].map(function (a) {
-            var f = m.files[a[0]];
-            return '<li><i class="fa-solid ' + (f.exists ? 'fa-circle-check ok' : 'fa-circle-xmark bad') + '"></i><code>' + esc(f.path) + '</code>' +
-                (f.exists ? '<small class="text-muted">' + fmtSize(f.size) + '</small><button type="button" data-copy="' + esc(f.path) + '" title="Sao chép đường dẫn"><i class="fa-regular fa-copy"></i></button>' +
-                    '<a class="dl" href="' + fileUrl(m.name, a[0]) + '" download title="Tải file này"><i class="fa-solid fa-download"></i></a>' : '<small class="text-danger">thiếu</small>') + '</li>';
+    function renderList() {
+        var r = matches(), arr = r.list, empty = $('#mapEmpty'), last = null, q = clean($('#mapSearch').value);
+        $('#mapCount').textContent = fmt(S.maps.length);
+        $('#scopeTabs').innerHTML = [['all', 'Tất cả']].concat(KINDS).map(function (k) {
+            var n = k[0] === 'all' ? S.maps.length : S.maps.filter(function (m) { return m.info.kind === k[0]; }).length;
+            return n && (k[0] !== 'country' || n > 1) ? '<button type="button" class="seg-btn" data-scope="' + k[0] + '" aria-pressed="' + (S.scope === k[0]) + '">' + k[1].replace(' phố', '').replace(' xã, phường', '') + ' <small>' + fmt(n) + '</small></button>' : '';
         }).join('');
-        renderSnippet();
-        $('#btnRegen').hidden = !(m.meta && m.meta.units && m.meta.units.length);
-        // Nút 'Tải tất cả file (.zip)' ở chân cửa sổ chi tiết.
-        $('#btnDownloadZip').href = zipUrl(m.name);
-        $('#btnDownloadZip').hidden = !(m.files.geojson.exists || m.files.mapael.exists);
-        $('#detailMapNote').textContent = '';
-        destroyDetailMap();
-        // Lần đầu mới tạo đối tượng modal; khi đóng (hidden.bs.modal) thì dọn bản đồ.
-        if (!detailModal) {
-            var el = $('#detailModal'); detailModal = new bootstrap.Modal(el);
-            el.addEventListener('hidden.bs.modal', destroyDetailMap);
-        }
-        detailModal.show();
-        // Hàm 'once' tự gỡ bộ lắng nghe sau lần chạy đầu (kỹ thuật chạy 1 lần).
-        $('#detailModal').addEventListener('shown.bs.modal', function once() {
-            $('#detailModal').removeEventListener('shown.bs.modal', once); renderDetailView(m);
-        });
-        // Nếu modal đã đang hiện sẵn thì vẽ ngay, không chờ sự kiện.
-        if ($('#detailModal').classList.contains('show')) renderDetailView(m);
+        $('#listCount').textContent = r.q ? (arr.length ? fmt(arr.length) + ' kết quả' : 'Không có kết quả') : fmt(arr.length) + ' bản đồ';
+        $('#mapList').innerHTML = arr.map(function (x) {
+            var h = ''; if (r.grouped && x.m.info.kind !== last) { last = x.m.info.kind; h = '<h2 class="mgroup">' + KINDS.find(function (k) { return k[0] === last; })[1] + '</h2>'; }
+            return h + rowHtml(x, r.q);
+        }).join('');
+        empty.hidden = !!arr.length;
+        if (!arr.length) empty.innerHTML = !S.maps.length ? '<h3>Kho chưa có bản đồ nào</h3><p>Lấy ranh giới một xã, một tỉnh hoặc cả nước từ Vietbando để bắt đầu.</p>' + (STATIC ? '' : '<button type="button" class="btn btn-sm btn-act" data-goto="create">' + icon('plus') + ' Tạo bản đồ mới</button>')
+            : '<h3>Không tìm thấy “' + esc(q) + '”</h3><p>Thử bớt chữ, hoặc gõ không dấu.' + (STATIC ? '' : ' Nếu kho chưa có, bạn có thể tạo mới.') + '</p>' + (STATIC ? '' : '<button type="button" class="btn btn-sm btn-soft" data-goto="create">' + icon('plus') + ' Tạo bản đồ mới</button>');
+        waitThumbs(); aim(r);
     }
-    /**
-     * Vẽ bản đồ bằng Leaflet giống bản đồ trang công khai (CMS.BanDoXa): nền bản đồ chỉ vẽ trong ranh giới (BoundaryCanvas),
-     * viền phát sáng + viền vàng lúa quanh địa bàn; nhiều đơn vị thì có thêm ranh giới từng đơn vị, rê chuột để xem tên.
-     */
-    // renderDetailMap: vẽ bằng Leaflet. Các lớp từ dưới lên trên:
-    //   1. Nền (OSM/vệ tinh) chỉ vẽ trong ranh giới - nhờ plugin BoundaryCanvas (file js/BoundaryCanvas.js)
-    //   2. Viền phát sáng mờ (nét rất dày, mờ)   3. Viền vàng đậm   4. Lớp ranh giới từng đơn vị + chú thích khi rê chuột
-    //   Cuối cùng: thu phóng vừa khít khu vực và giới hạn không kéo bản đồ đi quá xa.
-    function renderDetailMap(m) {
-        if (!m.files.geojson.exists) { $('#detailMapNote').textContent = 'Thiếu file GeoJSON nên chưa vẽ được bản đồ.'; return; }
-        destroyDetailMap();
-        $('#detailMapContainer').className = 'detail-leaflet';
-        // Số phiên (xem destroyDetailMap) để bỏ qua kết quả nếu đã có phiên mới.
-        var seq = detailSeq;
-        $('#detailMapNote').textContent = 'Đang nạp ranh giới…';
-        loadGeoJson(m.name, m.files.geojson.mtime).then(function (geo) {
-            if (seq !== detailSeq) return;
-            // L = đối tượng toàn cục của thư viện Leaflet. Tạo bản đồ trong khung #detailMapContainer.
-            var map = detailMap = L.map($('#detailMapContainer'), { attributionControl: false, zoomSnap: 0.25, zoomDelta: 0.5, maxBoundsViscosity: 1 });
-            // Hai lớp nền để người dùng đổi qua control.layers: bản đồ thường và vệ tinh.
-            var nen = {
-                'Bản đồ': L.TileLayer.boundaryCanvas(URL_DUONG, { boundary: geo, maxZoom: 19 }),
-                'Vệ tinh': L.TileLayer.boundaryCanvas(URL_VE_TINH, { boundary: geo, maxZoom: 20, subdomains: '0123' })
-            };
-            nen['Bản đồ'].addTo(map);
-            L.control.layers(nen, null, { position: 'topright' }).addTo(map);
-
-            // Viền phát sáng + viền vàng lúa quanh địa bàn
-            // Viền phát sáng: nét dày 14, độ mờ 25%, CSS blur.
-            L.geoJSON(geo, { interactive: false, style: { color: '#f7c95a', weight: 14, opacity: .25, fill: false, className: 'ranh-gioi-sang' } }).addTo(map);
-            // Viền vàng nét 3.5; giữ lại biến vien để lấy khung bao (getBounds) và đưa lên trên cùng.
-            var vien = L.geoJSON(geo, { interactive: false, style: { color: '#f2b632', weight: 3.5, opacity: 1, fill: false, lineJoin: 'round', className: 'ranh-gioi-vien' } }).addTo(map);
-
-            // Từng đơn vị: tô nhẹ khi rê chuột, chú thích tên (nhiều đơn vị thì có ranh giới nét đứt giữa các đơn vị)
-            // nhieu: true nếu là FeatureCollection nhiều đơn vị (khi đó hiện đường nét đứt phân chia giữa các đơn vị).
-            var nhieu = geo.type === 'FeatureCollection' && geo.features.length > 1, i = 0;
-            // Lớp tương tác: tô nhẹ khi rê chuột (mouseover/mouseout đổi fillOpacity) và bindTooltip hiện tên đơn vị.
-            L.geoJSON(geo, {
-                style: function () {
-                    return { color: '#f2b632', weight: nhieu ? 1.5 : 0, opacity: .9, dashArray: '5 4', fillColor: PALETTE[i++ % PALETTE.length], fillOpacity: 0 };
-                },
-                onEachFeature: function (f, layer) {
-                    var ten = (f.properties && f.properties.Name) || '';
-                    if (ten) layer.bindTooltip('<strong>' + esc(ten) + '</strong>', { sticky: true, direction: 'top', className: 'detail-tooltip' });
-                    layer.on('mouseover', function () { layer.setStyle({ fillOpacity: .22 }); });
-                    layer.on('mouseout', function () { layer.setStyle({ fillOpacity: 0 }); });
-                }
-            }).addTo(map);
-            // Đưa viền vàng lên trên các lớp khác.
-            vien.bringToFront();
-
-            // gioiHan = khung bao của ranh giới; fitBounds = phóng vừa khít; setMinZoom/setMaxBounds = giới hạn thu nhỏ & kéo.
-            var gioiHan = vien.getBounds(), le = L.point(24, 24);
-            map.fitBounds(gioiHan, { padding: le });
-            map.setMinZoom(Math.floor(map.getBoundsZoom(gioiHan, false, le.multiplyBy(2)) * 4) / 4 - 0.5);
-            map.setMaxBounds(gioiHan.pad(0.3));
-            $('#detailMapNote').textContent = 'Vẽ từ file GeoJSON trong dự án - rê chuột để xem tên đơn vị, đổi lớp nền ở góc phải.';
-        }).catch(function (e) { if (seq === detailSeq) $('#detailMapNote').textContent = 'Lỗi khi vẽ bản đồ: ' + e.message; });
+    // waitThumbs: bản đồ chưa có hình thu nhỏ (lần đầu chạy, hoặc vừa kéo từ Git về) thì xin máy chủ tính, xong thì thay vào chỗ chờ.
+    var seen = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { seen.unobserve(e.target); askThumb(e.target); } }); }, { rootMargin: '240px' }) : null;
+    function waitThumbs() { if (seen) seen.disconnect(); $$('[data-wait]', $('#mapList')).forEach(function (n) { if (seen) seen.observe(n); else askThumb(n); }); }
+    function askThumb(n) {
+        var m = findMap(n.dataset.wait); if (!m || !m.files.geojson.exists) return;
+        api.get(viewUrl(m, 'thumb')).then(function (t) { m.view = t; if (n.isConnected) n.outerHTML = thumbSvg(t.thumb); }).catch(function () { n.title = 'Không đọc được file GeoJSON của bản đồ này'; });
     }
-    // Bấm nút sao chép đường dẫn (event delegation).
+    // aim: tìm kiếm thu hẹp còn vài tỉnh thì bản đồ sáng các tỉnh đó và bay tới; xoá từ khoá thì về cả nước.
+    var aimed = false;
+    var aimLater = debounce(function (list) {
+        if (cur !== 'list' || !stage.hasCountry()) return;
+        var v = stage.countryView(); stage.markCountry(list);
+        if (list.length && list.length <= 6) { var b = v.latLngBounds(v.units[list[0]]); list.forEach(function (i) { b.extend(v.latLngBounds(v.units[i])); }); aimed = true; stage.fit(b, { maxZoom: 8 }); }
+        else if (aimed) { aimed = false; stage.home(); }
+    }, 320);
+    function aim(r) { var set = {}; if (r.q) r.list.forEach(function (x) { var i = atlas.at[x.m.info.pid]; if (i !== undefined) set[i] = 1; }); aimLater(Object.keys(set).map(Number)); }
+    // Dòng trong danh sách và tỉnh trên bản đồ sáng theo nhau.
+    function rowOf(pid) { $$('.mrow.on').forEach(function (r) { r.classList.remove('on'); }); var r = pid && $('.mrow[data-pid="' + pid + '"]'); if (r) r.classList.add('on'); }
+    $('#mapList').addEventListener('mouseover', function (e) { var r = e.target.closest('.mrow'); if (!r || cur !== 'list') return; var i = atlas.at[r.dataset.pid]; stage.highlight(i === undefined ? null : i); });
+    $('#mapList').addEventListener('mouseleave', function () { stage.highlight(null); });
+    $('#mapSearch').addEventListener('input', debounce(renderList, 90));
+    $('#mapSearch').addEventListener('keydown', function (e) { if (e.key === 'Escape' && this.value) { e.preventDefault(); this.value = ''; renderList(); } if (e.key === 'Enter') { var f = $('#mapList .hit') || $('#mapList .mrow-open'); if (clean(this.value) && f) go(f.getAttribute('href')); } });
+    $('#scopeTabs').addEventListener('click', function (e) { var b = e.target.closest('[data-scope]'); if (!b) return; S.scope = b.dataset.scope; renderList(); });
+    $('#mapSort').addEventListener('change', function () { try { localStorage.setItem('kbd.sort', this.value); } catch (e) { /* bỏ qua */ } renderList(); });
+    $('#btnReloadMaps').addEventListener('click', function () { var i = $('i', this); i.classList.add('spin'); loadMaps().then(function () { i.classList.remove('spin'); toast('Đã quét lại: ' + fmt(S.maps.length) + ' bản đồ.'); }); });
+    // Phím "/" nhảy thẳng vào ô tìm kiếm.
+    document.addEventListener('keydown', function (e) {
+        if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) return;
+        e.preventDefault(); if (cur !== 'list') go('#list'); setTimeout(function () { $('#mapSearch').focus(); }, 0);
+    });
+    function loadMaps() {
+        return api.get('/api/maps').then(function (d) {
+            S.maps = d.maps;
+            S.maps.forEach(function (m) { m.info = describe(m); m.keys = m.units.map(norm); m.find = norm(m.info.title + ' ' + m.info.place + ' ' + m.name); });
+            renderList(); validateName(); return loadAtlas();
+        }).catch(function (e) { toast(e.message, 'err'); });
+    }
+    function openList() {
+        S.detail = null; pickSeq++; S.pick = null; hideMapael(); $('#baseTabs').hidden = true; note(''); stage.setBase('mau'); paintBase('mau');
+        showView('list'); syncPad(); stage.markCountry([]); rowOf(null);
+        if (stage.current()) stage.showCountry(); else stage.setParent(null);
+        if (clean($('#mapSearch').value)) aim(matches()); else if (!stage.hasCountry()) loadAtlas();
+    }
+
+    // ================================================================= 12. Chi tiết bản đồ
+    var openSeq = 0, snippetKind = 'mapael', pane = 'units';
+    var SNIPPET_DESC = {
+        mapael: 'Dán nguyên khối vào trang dùng cùng thư viện và đường dẫn như dự án này. Mỗi xã, phường có màu, màu khi rê chuột và chú thích riêng.',
+        leaflet: 'Dán nguyên khối vào trang dùng cùng thư viện và đường dẫn như dự án này. Nền bản đồ chỉ hiện trong ranh giới, viền vàng phát sáng.'
+    };
+    // openMap: mở một bản đồ. unitId: id xã (hoặc số thứ tự) cần phóng tới ngay, dùng cho kết quả tìm kiếm.
+    function openMap(name, unitId) {
+        var m = findMap(name);
+        if (!m) { toast('Kho không có bản đồ “' + name + '”.', 'err'); history.replaceState(null, '', '#list'); return openList(); }
+        if (S.detail === m && cur === 'detail') return unitId == null ? null : focusById(m, unitId);
+        S.detail = m; pickSeq++; S.pick = null; note(''); renderDetail(m); showView('detail'); pageTitle(); syncPad();
+        showOnStage(m, unitId);
+        $('#detailTitle').focus({ preventScroll: true }); slideInk($('#detailTabs'));
+    }
+    function showOnStage(m, unitId) {
+        var seq = ++openSeq, box = m.view && m.view.bbox;
+        stage.setFocus(atlas.at[m.info.pid]);
+        hideMapael(); $('#baseTabs').hidden = !m.files.geojson.exists; $('#baseMapael').hidden = !m.files.mapael.exists;
+        if (!m.files.geojson.exists) { note('Thiếu file GeoJSON nên chưa vẽ được bản đồ này.'); if (m.files.mapael.exists) showMapael(m); return; }
+        // Nhiều đơn vị thì mở nền Màu cho dễ phân biệt; một xã thì mở nền Bản đồ cho dễ nhận ra. Đã tự chọn thì giữ lựa chọn đó.
+        var b = S.base || (m.unitCount > 1 ? 'mau' : 'duong'); stage.setBase(b); paintBase(b);
+        if (box && unitId == null) stage.fit(bounds(box));        // biết trước khung thì bay ngay, dữ liệu nạp song song
+        // Bản đồ xã: lấy bản đồ tỉnh trong kho làm nền mờ để thấy các xã lân cận.
+        var pm = (m.info.kind === 'commune' || m.info.kind === 'group') && provinceMap(m.info.pid);
+        if (pm && pm.files.geojson.exists) loadView(pm, 'fit').then(function (v) { if (seq === openSeq && S.detail === m) stage.setParent(v); }); else stage.setParent(null);
+        loadView(m, 'fit').then(function (v) {
+            if (seq !== openSeq || S.detail !== m) return;
+            var layer = stage.showMap(v, { stay: !!box || unitId != null }); paintDabs(v);
+            if (unitId != null) focusById(m, unitId, v);
+            // Bản đủ điểm nạp sau khi bay xong, để phóng sâu vẫn thấy đúng từng khúc ranh.
+            afterFlight(function () { if (S.detail === m) loadView(m, 'full').then(function (f) { if (seq === openSeq && S.detail === m) stage.upgrade(layer, f); }).catch(function () { /* mức fit vẫn xem được */ }); });
+        }).catch(function (e) { if (seq === openSeq) note(esc(e.message)); });
+    }
+    function focusById(m, id, v) {
+        var i = ((m.meta && m.meta.units) || []).findIndex(function (u) { return u.id === id; }); if (i < 0) i = id < m.unitCount ? id : -1;
+        if (i < 0) return; setPane('units'); $('#unitSearch').value = ''; renderUnits(); markUnit(i, true); stage.focusUnit(i);
+    }
+    function renderDetail(m) {
+        var f = m.info, meta = m.meta || {}, zip = ['geojson', 'convert', 'mapael'].reduce(function (a, k) { return a + (m.files[k].size || 0); }, 0);
+        $('#detailTitle').textContent = f.title;
+        $('#detailSub').textContent = (f.kind === 'commune' ? (f.place ? 'Thuộc ' + f.place + '. ' : '') : 'Gồm ' + f.count + (f.place ? ' của ' + f.place : '') + '. ') + 'Tên file: ' + m.name + '.';
+        $('#detailFacts').innerHTML = facts([['Số điểm', fmt(m.points)], ['Độ chi tiết', meta.level ? 'level ' + esc(meta.level) : 'làm tay'], ['Phiên bản', esc(meta.version || 1)], ['Cập nhật', fmtDate(m.updatedAt)]]);
+        $('#btnDownloadZip').href = zipUrl(m.name); $('#btnDownloadZip').hidden = !zip;
+        $('#btnOpen3d').href = '/demo-3d.html?map=' + encodeURIComponent(m.name); $('#btnOpen3d').hidden = STATIC || !m.files.geojson.exists;
+        $('#unitCount').textContent = fmt(m.unitCount); $('#unitSearch').value = ''; $('#unitFindBox').hidden = m.unitCount < 13;
+        $('#detailFiles').innerHTML = [['geojson', 'cho Leaflet, API'], ['mapael', 'cho jQuery Mapael'], ['convert', 'mã chuyển đổi toạ độ']].map(function (a) {
+            var x = m.files[a[0]];
+            return '<li><span><b>' + FILE_LABELS[a[0]] + '</b><small' + (x.exists ? '>' + fmtSize(x.size) + ', ' + a[1] : ' class="miss">chưa có file') + '</small></span><code>' + esc(x.path) + '</code>' +
+                (x.exists ? '<span class="f-act"><button type="button" class="btn btn-sm btn-ghost" data-copy="' + esc(x.path) + '" title="Sao chép đường dẫn" aria-label="Sao chép đường dẫn file ' + FILE_LABELS[a[0]] + '">' + icon('copy', 'fa-regular') + '</button><a class="btn btn-sm btn-ghost" href="' + fileUrl(m.name, a[0]) + '" download title="Tải file này" aria-label="Tải file ' + FILE_LABELS[a[0]] + '">' + icon('download') + '</a></span>' : '') + '</li>';
+        }).join('');
+        $('#btnRegen').hidden = STATIC || !(meta.units && meta.units.length);
+        renderUnits(); renderSnippet(); setPane(pane === 'units' && m.unitCount === 1 ? 'files' : pane);
+    }
+    // Danh sách đơn vị: rê chuột thì sáng trên bản đồ, bấm thì bay tới.
+    function renderUnits() {
+        var m = S.detail, q = norm(clean($('#unitSearch').value)), v = stage.current() && stage.current().view;
+        var li = m.units.map(function (n, i) { return q && m.keys[i].indexOf(q) < 0 ? '' : '<li data-i="' + i + '"><button type="button">' + dab(v && v.units.length === m.units.length && v.units[i] ? v.units[i].tint : 0) + '<span>' + mark(n, q) + '</span></button></li>'; }).join('');
+        $('#detailUnits').innerHTML = li || '<li class="none">Bản đồ này không có “' + esc(clean($('#unitSearch').value)) + '”.</li>';
+    }
+    function paintDabs(v) { $$('#detailUnits li[data-i]').forEach(function (li) { var u = v.units[+li.dataset.i]; if (u) $('.dab', li).style.setProperty('--c', 'var(--map-t' + u.tint + ')'); }); }
+    function markUnit(i, scroll) { $$('#detailUnits .on').forEach(function (n) { n.classList.remove('on'); }); var n = i >= 0 && $('#detailUnits li[data-i="' + i + '"]'); if (n) { n.classList.add('on'); if (scroll && !PHONE.matches) n.scrollIntoView({ block: 'nearest' }); } }
+    function hoverUnit(i) { markUnit(i); }
+    $('#unitSearch').addEventListener('input', debounce(renderUnits, 80));
+    $('#detailUnits').addEventListener('mouseover', function (e) { var n = e.target.closest('li[data-i]'); if (n) stage.highlight(+n.dataset.i); });
+    $('#detailUnits').addEventListener('mouseleave', function () { stage.highlight(null); });
+    $('#detailUnits').addEventListener('click', function (e) { var n = e.target.closest('li[data-i]'); if (!n) return; markUnit(+n.dataset.i); stage.focusUnit(+n.dataset.i); if (PHONE.matches) window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+    function setPane(name) {
+        pane = name; $$('#detailTabs .tab').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.pane === name); });
+        ['units', 'files', 'embed'].forEach(function (k) { $('#pane-' + k).hidden = k !== name; }); slideInk($('#detailTabs'));
+    }
+    $('#detailTabs').addEventListener('click', function (e) { var b = e.target.closest('.tab'); if (b) setPane(b.dataset.pane); });
     $('#detailFiles').addEventListener('click', function (e) { var b = e.target.closest('[data-copy]'); if (b) copyText(b.dataset.copy, 'Đã sao chép đường dẫn.'); });
-    // Chọn loại mã nhúng / sao chép mã nhúng.
-    $('#snippetTabs').addEventListener('click', function (e) { var b = e.target.closest('.snippet-tab'); if (b) { snippetKind = b.dataset.kind; renderSnippet(); } });
-    $('#btnCopySnippet').addEventListener('click', function () { copyText(snippetFor(detailName, snippetKind), 'Đã sao chép mã nhúng ' + (snippetKind === 'leaflet' ? 'Leaflet' : 'Mapael') + '.'); });
-    // 'Tạo lại từ Vietbando': nạp lại đúng lựa chọn đã lưu trong meta của bản đồ vào form tạo mới
-    // (chuyển tab, chọn lại tỉnh/đơn vị/level/tên) để người dùng bấm 'Lấy ranh giới' cập nhật dữ liệu.
+    function renderSnippet() {
+        $$('#snippetTabs .seg-btn').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.kind === snippetKind); });
+        $('#snippetDesc').textContent = SNIPPET_DESC[snippetKind]; $('#detailSnippet').textContent = window.EmbedCode.code(S.detail.name, snippetKind); $('#detailSnippet').scrollTop = 0;
+    }
+    function copySnippet() { copyText(window.EmbedCode.code(S.detail.name, snippetKind), 'Đã sao chép mã nhúng ' + (snippetKind === 'leaflet' ? 'Leaflet' : 'Mapael') + '.'); }
+    $('#snippetTabs').addEventListener('click', function (e) { var b = e.target.closest('.seg-btn'); if (b) { snippetKind = b.dataset.kind; renderSnippet(); } });
+    $('#btnCopySnippet').addEventListener('click', copySnippet); $('#btnQuickSnippet').addEventListener('click', copySnippet);
+    // Tạo lại từ Vietbando: nạp đúng lựa chọn đã lưu của bản đồ vào form tạo mới, người dùng chỉ việc bấm lấy ranh giới.
     $('#btnRegen').addEventListener('click', function () {
-        var m = S.maps.find(function (x) { return x.name === detailName; }); if (!m || !m.meta) return;
-        detailModal.hide(); showTab('create'); showPreview('empty');
-        // kind 'P' = đơn vị cấp tỉnh (bản đồ cả nước; bản cũ chưa lưu kind thì nhận ra qua provinceId = 0).
-        S.selected = m.meta.units.map(function (u) { return { id: u.id, adminId: u.adminId, name: u.name, provinceId: u.provinceId, provinceName: u.provinceName, kind: u.kind || (u.provinceId === 0 ? 'P' : 'W') }; });
-        S.nameTouched = true; $('#mapName').value = m.name;
-        var p = S.units && S.units.provinces.find(function (x) { return x.id === S.selected[0].provinceId; });
-        if (p) setProvince(p);
-        if (m.meta.level) $('#levelSel').value = String(m.meta.level);
-        onSelectionChange(); toast('Đã nạp lại lựa chọn của "' + m.name + '". Bấm "Lấy ranh giới" để cập nhật.');
+        var m = S.detail, u; if (!m || !m.meta) return; u = m.meta.units;
+        S.selected = u.map(function (x) { return { id: x.id, adminId: x.adminId, name: x.name, provinceId: x.provinceId, provinceName: x.provinceName, kind: x.kind || (x.provinceId === 0 ? 'P' : 'W') }; });
+        S.nameTouched = true; S.step = 'create'; S.fetched = null; $('#mapName').value = m.name; if (m.meta.level) $('#levelSel').value = String(m.meta.level);
+        var p = S.units && S.units.provinces.find(function (x) { return x.id === u[0].provinceId; });
+        S.province = p || null; cbProvince.setValue(p ? { label: p.name, data: p } : null);
+        go('#create'); onSelectionChange(); toast('Đã nạp lại lựa chọn của ' + m.info.title + '. Bấm "Lấy ranh giới" để cập nhật.');
     });
 
-    // ================================================================= Danh sách đơn vị hành chính
-    // loadUnits: tải data/vietbando-admin-units.json (file tĩnh do server.js phục vụ) -> điền combobox tỉnh.
-    // Nếu đang chọn tỉnh thì cập nhật lại đối tượng tỉnh (dữ liệu có thể vừa được làm mới).
+    // ---- Xem bằng đúng file Mapael trong dự án (thư viện chỉ nạp khi cần)
+    var mapaelSeq = 0;
+    function hideMapael() {
+        mapaelSeq++; if ($('#mapaelBox').hidden) return;
+        var mp = window.jQuery && jQuery('#detailMapContainer').data('mapael'); if (mp) mp.destroy();
+        $('#detailMapContainer').innerHTML = ''; $('#mapaelBox').hidden = true; $('#zoomBox').hidden = false; stage.redraw();
+    }
+    function showMapael(m) {
+        hideMapael(); var seq = mapaelSeq, box = $('#detailMapContainer'), say = function (t) { $('#detailMapNote').textContent = t; }, lib = ROOT + 'lib/';
+        paintBase('mapael'); $('#mapaelBox').hidden = false; $('#zoomBox').hidden = true;       // Mapael có nút phóng to riêng
+        say('Đang nạp file Mapael (' + fmtSize(m.files.mapael.size) + ')…');
+        loadScript(lib + 'jquery/dist/jquery.min.js').then(function () { return loadScript(lib + 'jQuery-Mapael-2.2.0/raphael.min.js'); }).then(function () { return loadScript(lib + 'jQuery-Mapael-2.2.0/js/jquery.mapael.js'); })
+            .then(function () { if (jQuery.mapael.maps) delete jQuery.mapael.maps[m.name]; var src = ROOT + S.layout.mapael.replace('{n}', m.name) + '?v=' + Math.round(m.files.mapael.mtime); delete scripts[src]; return loadScript(src); })
+            .then(function () {
+                if (seq !== mapaelSeq) return;
+                // Mapael co theo chiều rộng: thu hẹp khung để bản đồ dáng cao không tràn ra ngoài.
+                var w = Math.min(box.clientWidth, Math.floor(box.clientHeight * m.width / m.height)); box.innerHTML = '<div class="map" style="max-width:' + w + 'px"></div>';
+                var opt = window.EmbedCode.options(m); jQuery(box).mapael(opt); if (opt.map.zoom) window.EmbedCode.bindWheel(box);
+                say('Vẽ bằng đúng file Mapael trong dự án, cùng cấu hình với mã nhúng.');
+            }).catch(function (e) { if (seq === mapaelSeq) say('Không vẽ được bằng Mapael: ' + e.message); });
+    }
+
+    // ================================================================= 13. Danh sách đơn vị hành chính
     function loadUnits() {
-        return fetch('/data/vietbando-admin-units.json', { cache: 'no-store' }).then(function (r) {
-            if (!r.ok) throw new Error('Thiếu data/vietbando-admin-units.json - bấm "Cập nhật danh sách đơn vị".'); return r.json();
-        }).then(function (d) {
+        return fetch('/data/vietbando-admin-units.json', { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error('Chưa có danh sách tỉnh, xã. Bấm nút bên dưới để tải từ Vietbando.'); return r.json(); }).then(function (d) {
             S.units = d; cbProvince.setItems(provinceItems());
-            $('#unitsMeta').textContent = d.provinceCount + ' tỉnh/thành · ' + fmt(d.communeCount) + ' xã/phường · dữ liệu ngày ' + d.capturedAt;
-            if (S.province) { var p = d.provinces.find(function (x) { return x.id === S.province.id; }); if (p) S.province = p; }
+            $('#unitsMeta').textContent = fmt(d.provinceCount) + ' tỉnh, thành phố và ' + fmt(d.communeCount) + ' xã, phường, theo dữ liệu ngày ' + String(d.capturedAt).split('-').reverse().join('/') + '.';
+            if (S.province) S.province = d.provinces.find(function (x) { return x.id === S.province.id; }) || S.province;
             syncCommuneBox(); syncCountryBtn();
         }).catch(function (e) { $('#unitsMeta').textContent = e.message; });
     }
-    // Nút 'Cập nhật danh sách đơn vị từ Vietbando': POST /api/units/refresh (server gọi Vietbando ~35 lần nên khá lâu) rồi tải lại danh sách. this = nút bị bấm.
     $('#btnRefreshUnits').addEventListener('click', function () {
-        var b = this; b.disabled = true; b.innerHTML = '<span class="spinner-border spinner-border-sm"></span> Đang tải từ Vietbando (35 yêu cầu)…';
+        var b = this, html = b.innerHTML; b.disabled = true; b.innerHTML = icon('rotate', 'spin fa-solid') + ' Đang tải từ Vietbando…';
         api.post('/api/units/refresh').then(function (r) {
-            toast('Đã cập nhật: ' + r.provinceCount + ' tỉnh, ' + fmt(r.communeCount) + ' đơn vị' + (r.previousCommuneCount != null ? ' (trước: ' + fmt(r.previousCommuneCount) + ')' : '') + '.');
-            return loadUnits();
-        }).catch(function (e) { toast(e.message, 'err'); }).then(function () {
-            b.disabled = false; b.innerHTML = '<i class="fa-solid fa-rotate"></i> Cập nhật danh sách đơn vị từ Vietbando';
-        });
+            toast('Đã cập nhật: ' + fmt(r.provinceCount) + ' tỉnh, ' + fmt(r.communeCount) + ' xã, phường' + (r.previousCommuneCount != null ? ' (trước đó ' + fmt(r.previousCommuneCount) + ')' : '') + '.'); return loadUnits();
+        }).catch(function (e) { toast(e.message, 'err'); }).then(function () { b.disabled = false; b.innerHTML = html; });
     });
 
-    // ================================================================= Khởi động
-    // setServer: hiện chấm trạng thái xanh/đỏ và biểu ngữ 'mất kết nối' tuỳ server.js có đang chạy không.
-    function setServer(ok, text) {
-        var s = $('#serverStatus'); s.className = 'server-status ' + (ok ? 'ok' : 'bad'); $('.txt', s).textContent = text;
-        $('#offlineBanner').hidden = ok;
-    }
-    // init: KHỞI ĐỘNG. Gọi GET /api/health:
-    //   thành công -> nhận S.layout (mẫu đường dẫn file) -> tải song song danh sách bản đồ và danh sách tỉnh/xã (Promise.all)
-    //   thất bại (server.js chưa chạy) -> hiện trạng thái 'Chưa kết nối máy chủ'; nút 'Thử lại' gọi lại init.
+    // ================================================================= 14. Khởi động
+    function setServer(ok, text) { var s = $('#serverStatus'); s.className = 'server ' + (ok ? 'ok' : 'bad'); $('.txt', s).textContent = text; $('#offlineBanner').hidden = ok; }
     function init() {
         return api.get('/api/health').then(function (h) {
-            S.layout = h.layout; setServer(true, 'Máy chủ sẵn sàng');
-            $('#serverStatus').title = 'Thư mục dự án: ' + h.root + '\nNguồn: ' + h.vietbando + '\nNode ' + h.node;
-            return Promise.all([loadMaps(), loadUnits()]);
-        }).then(function () { validateName(); }).catch(function () {
-            setServer(false, 'Chưa kết nối máy chủ'); renderList();
-        });
+            S.layout = h.layout;
+            if (STATIC) { setServer(true, 'Cập nhật ' + h.built); return loadMaps(); }      // bản công khai: không tạo mới nên không cần danh sách đơn vị
+            setServer(true, 'Máy chủ sẵn sàng');
+            $('#serverStatus').title = 'Thư mục dự án: ' + h.root + '\nNguồn ranh giới: ' + h.vietbando + '\nNode ' + h.node;
+            loadUnits(); return loadMaps();
+        }).then(function () { route(); }, function () { S.layout = null; setServer(false, 'Mất kết nối máy chủ'); showView('list'); });
     }
     $('#btnRetryServer').addEventListener('click', init);
-    // Người dùng đổi #hash trên thanh địa chỉ (hoặc bấm Back) thì chuyển tab theo.
-    window.addEventListener('hashchange', function () { showTab(location.hash.slice(1)); });
-    // ---- BA DÒNG KHỞI ĐỘNG cuối cùng (chạy ngay khi file được nạp) ----
-    // Mở đúng tab theo #hash của URL (mặc định 'list')
-    showTab(location.hash.slice(1) || 'list');
-    // Hiện sẵn danh sách 3 file với tên giữ chỗ
-    renderFilePlan('{TenBanDo}');
-    // Gọi server để lấy dữ liệu (bất đồng bộ - trang vẫn dùng được trong lúc chờ)
+    // Điện thoại: thanh nắm ở đầu bảng để kéo bảng lên hết cỡ hoặc hạ xuống xem bản đồ.
+    $('#btnGrip').addEventListener('click', function () { var up = window.scrollY < 40; window.scrollTo({ top: up ? $('#panel').getBoundingClientRect().top - $('.top').offsetHeight : 0, behavior: 'smooth' }); });
+    PHONE.addEventListener('change', function () { syncPad(); slideInk($('#tabs')); slideInk($('#detailTabs')); });
+    window.addEventListener('resize', debounce(function () { syncPad(); slideInk($('#tabs')); slideInk($('#detailTabs')); }, 120));
+    try { var so = localStorage.getItem('kbd.sort'); if (so && $('#mapSort option[value="' + so.replace(/[^a-z]/g, '') + '"]')) $('#mapSort').value = so; } catch (e) { /* bỏ qua */ }
+    paintTheme(); renderFilePlan('{TenBanDo}'); syncPad();
+    // Phông chữ về sau thì đo lại nhãn trên bản đồ và vạch dưới tab.
+    if (document.fonts && document.fonts.ready) Promise.all([document.fonts.load('700 12px "National Park"'), document.fonts.load('400 12px "National Park"')]).then(function () { stage.reflow(); slideInk($('#tabs')); slideInk($('#detailTabs')); });
     init();
 })();
