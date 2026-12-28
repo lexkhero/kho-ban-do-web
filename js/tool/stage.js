@@ -247,15 +247,17 @@
             drawMarks(g, l, z);
             f = place(g, v);
             var many = v.units.length > 1;
+            // Đơn vị nhỏ li ti trên màn hình (điện thoại, tỉnh có đảo ở xa): nét ranh và vầng sáng mảnh bớt để không bết thành một mảng.
+            var m = v.main, mw = (m.x1 - m.x0) * f.k, mh = (m.y1 - m.y0) * f.k, thin = clamp(Math.sqrt(mw * mh / v.units.length) / 24, .3, 1), halo = clamp(Math.min(mw, mh) / 150, .4, 1);
             // Ranh trong: trên nền ảnh thì dùng nét vàng mảnh cho nổi, trên nền màu thì nét sẫm.
             if (many) {
-                if (l.tint > .01) { g.globalAlpha = l.alpha * l.tint; strokeArcs(g, v, f, z, false, 1, C.inner); }
-                if (onTiles > .01) { g.globalAlpha = l.alpha * onTiles * .9; strokeArcs(g, v, f, z, false, 2.4, 'rgba(10,30,38,.35)'); strokeArcs(g, v, f, z, false, 1.1, C.edge); }
+                if (l.tint > .01) { g.globalAlpha = l.alpha * l.tint * (.4 + .6 * thin); strokeArcs(g, v, f, z, false, 1, C.inner); }
+                if (onTiles > .01) { g.globalAlpha = l.alpha * onTiles * .9 * thin; strokeArcs(g, v, f, z, false, 2.4 * thin, 'rgba(10,30,38,.35)'); strokeArcs(g, v, f, z, false, .5 + .6 * thin, C.edge); }
             }
             // Bờ ngoài: ba nét chồng nhau tạo cảm giác phát sáng (nhẹ hơn nhiều so với bộ lọc blur của CSS).
-            g.globalAlpha = l.alpha * .16; strokeArcs(g, v, f, z, true, 13, C.edge);
-            g.globalAlpha = l.alpha * .28; strokeArcs(g, v, f, z, true, 6.5, C.edge);
-            g.globalAlpha = l.alpha; strokeArcs(g, v, f, z, true, 2.2, C.edge); strokeDots(g, v, f, z, 3, C.edge);
+            g.globalAlpha = l.alpha * .16; strokeArcs(g, v, f, z, true, 13 * halo, C.edge);
+            g.globalAlpha = l.alpha * .28; strokeArcs(g, v, f, z, true, 6.5 * halo, C.edge);
+            g.globalAlpha = l.alpha; strokeArcs(g, v, f, z, true, 1.2 + halo, C.edge); strokeDots(g, v, f, z, 3, C.edge);
             g.globalAlpha = 1;
         }
         // Phần đang rê chuột, đang chọn, đang loang màu.

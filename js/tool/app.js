@@ -438,9 +438,10 @@
     function note(html) { var n = $('#stageNote'); if (n.dataset.h === (html || '')) return; n.dataset.h = html || ''; n.hidden = !html; if (html) { n.innerHTML = html; n.style.animation = 'none'; void n.offsetWidth; n.style.animation = ''; } }
     // syncPad: phần bản đồ bị che (điện thoại: thanh trên và bảng dưới) để khi bay tới đâu thì hình nằm giữa phần còn thấy.
     function syncPad() {
-        // Phần tạo mới có dòng hướng dẫn nổi ở mép trên bản đồ nên chừa thêm chỗ cho nó.
-        if (PHONE.matches) stage.setPad({ t: $('.top').offsetHeight + (cur === 'create' ? 44 : 0), b: Math.max(0, $('#stage').offsetHeight - $('#panel').offsetTop) });
-        else stage.setPad({ t: 14 });
+        // Chừa thêm chỗ cho dòng hướng dẫn nổi ở mép trên (tạo mới) và thanh chọn nền ở mép dưới (chi tiết), để hai thanh này không che bản đồ.
+        if (PHONE.matches) stage.setPad({ t: $('.top').offsetHeight + (cur === 'create' ? 44 : 0), b: Math.max(0, $('#stage').offsetHeight - $('#panel').offsetTop) + (cur === 'detail' ? 44 : 0) });
+        // Điện thoại cầm ngang: bản đồ thấp nên thanh chọn nền ở trên và nút thu phóng bên phải chiếm chỗ đáng kể, cũng chừa ra.
+        else { var thap = $('#stage').offsetHeight < 480; stage.setPad({ t: thap && cur !== 'list' ? 54 : 14, r: thap ? 48 : 0 }); }
     }
     // loadView: nạp bản hiển thị nhẹ của một bản đồ, nhớ vài bản gần nhất.
     var geo = {}, geoKeys = [];

@@ -436,5 +436,7 @@ input[type="search"]::-webkit-search-cancel-button { cursor: pointer; }
     .brand { display: contents; } .brand-text, #themeText, .top .tab i { display: none; } .brand-mark { width: 30px; height: 30px; }
     .top .tabs { flex: 1; margin: 0; padding: 0; gap: 16px; border: 0; } #btnTheme { order: 2; }
     .view { padding-inline: 14px; } .find { position: static; margin-inline: -14px; padding: 8px 14px 6px; } .mrow, .ulist, .submit-bar { margin-inline: -14px; } .mrow { padding-inline: 14px; }
+    .tabs-sub { margin-inline: -14px; padding-inline: 14px; } #btnReloadMaps span { display: none; }
+    .facts { column-gap: 11px; } .facts dt { white-space: nowrap; }
     .foot { padding-inline: 14px; }
 }

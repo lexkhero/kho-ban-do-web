@@ -1,4 +1,4 @@
-/* static-shim.js - sinh tự động bởi tools/build-pages.js (2026-12-28 08:40). Bản xem trên GitHub Pages. */
+/* static-shim.js - sinh tự động bởi tools/build-pages.js (2026-12-28 08:54). Bản xem trên GitHub Pages. */
 (function () {
     'use strict';
     window.KHO_STATIC = true;
